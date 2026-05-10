@@ -1,0 +1,57 @@
+population_group_id,population_group_name,measure_id,measure_name,location_id,location_name,sex_id,sex_name,age_id,age_name,cause_id,cause_name,metric_id,metric_name,year,val,upper,lower
+1,All Population,6,Incidence,6,China,2,Female,8,15-19 years,630,Low back pain,1,Number,2023,633438.1720001706,853744.065061166,454363.07582565496
+1,All Population,6,Incidence,6,China,2,Female,8,15-19 years,630,Low back pain,3,Rate,2023,1690.5411751567099,2278.50097898929,1212.61951380144
+1,All Population,6,Incidence,6,China,2,Female,9,20-24 years,630,Low back pain,1,Number,2023,530522.023819216,744510.2336395707,360313.1331223931
+1,All Population,6,Incidence,6,China,2,Female,9,20-24 years,630,Low back pain,3,Rate,2023,1610.2572878235799,2259.76109520739,1093.63385959372
+1,All Population,6,Incidence,6,China,2,Female,10,25-29 years,630,Low back pain,1,Number,2023,507853.3666332826,710777.2859509287,340119.1908084176
+1,All Population,6,Incidence,6,China,2,Female,10,25-29 years,630,Low back pain,3,Rate,2023,1394.15907055088,1951.22581724573,933.69520827925
+1,All Population,6,Incidence,6,China,2,Female,11,30-34 years,630,Low back pain,1,Number,2023,843436.5555055229,1211700.1250036266,555149.3206114839
+1,All Population,6,Incidence,6,China,2,Female,11,30-34 years,630,Low back pain,3,Rate,2023,1654.06544105383,2376.26800570418,1088.7046569823
+1,All Population,6,Incidence,6,China,2,Female,12,35-39 years,630,Low back pain,1,Number,2023,1303035.475353056,1831681.743566878,905725.827727591
+1,All Population,6,Incidence,6,China,2,Female,12,35-39 years,630,Low back pain,3,Rate,2023,2269.72476375192,3190.5604193620297,1577.6610685184999
+1,All Population,6,Incidence,6,China,2,Female,13,40-44 years,630,Low back pain,1,Number,2023,1260573.8850255285,1746474.0346466391,880131.8259476908
+1,All Population,6,Incidence,6,China,2,Female,13,40-44 years,630,Low back pain,3,Rate,2023,2850.0750796236302,3948.66352737057,1989.92047488462
+1,All Population,6,Incidence,6,China,2,Female,14,45-49 years,630,Low back pain,1,Number,2023,1932654.084665976,2632436.287757543,1380340.9839779125
+1,All Population,6,Incidence,6,China,2,Female,14,45-49 years,630,Low back pain,3,Rate,2023,3940.0995402370604,5366.7446696181305,2814.09949120911
+1,All Population,6,Incidence,6,China,2,Female,8,15-19 years,631,Neck pain,1,Number,2023,107808.13365283188,204921.85964915188,48808.351974111785
+1,All Population,6,Incidence,6,China,2,Female,8,15-19 years,631,Neck pain,3,Rate,2023,287.72198615915,546.90237617458,130.26137727575
+1,All Population,6,Incidence,6,China,2,Female,9,20-24 years,631,Neck pain,1,Number,2023,147166.39755619137,251129.86354278997,61939.40554171913
+1,All Population,6,Incidence,6,China,2,Female,9,20-24 years,631,Neck pain,3,Rate,2023,446.68412157823997,762.23733380335,188.00044993231
+1,All Population,6,Incidence,6,China,2,Female,10,25-29 years,631,Neck pain,1,Number,2023,197088.27689154027,347190.42589966406,83168.132238607
+1,All Population,6,Incidence,6,China,2,Female,10,25-29 years,631,Neck pain,3,Rate,2023,541.0467410093901,953.1071629696601,228.31315800837
+1,All Population,6,Incidence,6,China,2,Female,11,30-34 years,631,Neck pain,1,Number,2023,329344.97256575787,600833.7971008536,146803.30624692148
+1,All Population,6,Incidence,6,China,2,Female,11,30-34 years,631,Neck pain,3,Rate,2023,645.87921136443,1178.2965928077601,287.89631408605
+1,All Population,6,Incidence,6,China,2,Female,12,35-39 years,631,Neck pain,1,Number,2023,496105.7540371521,827790.0134654818,221500.94218945596
+1,All Population,6,Incidence,6,China,2,Female,12,35-39 years,631,Neck pain,3,Rate,2023,864.15415134638,1441.90663131414,385.82692734867
+1,All Population,6,Incidence,6,China,2,Female,13,40-44 years,631,Neck pain,1,Number,2023,521920.3483745843,913431.1145842824,263347.75066491734
+1,All Population,6,Incidence,6,China,2,Female,13,40-44 years,631,Neck pain,3,Rate,2023,1180.0277604678101,2065.20798784974,595.41203444002
+1,All Population,6,Incidence,6,China,2,Female,14,45-49 years,631,Neck pain,1,Number,2023,617774.9798841171,1110468.067577922,295348.20201575686
+1,All Population,6,Incidence,6,China,2,Female,14,45-49 years,631,Neck pain,3,Rate,2023,1259.45710281209,2263.90990360176,602.12602151887
+1,All Population,6,Incidence,1,Global,2,Female,8,15-19 years,630,Low back pain,1,Number,2023,6887918.273934578,9266524.79270417,4953491.895283524
+1,All Population,6,Incidence,1,Global,2,Female,8,15-19 years,630,Low back pain,3,Rate,2023,2192.91619253759,2950.19648293014,1577.0501557600398
+1,All Population,6,Incidence,1,Global,2,Female,9,20-24 years,630,Low back pain,1,Number,2023,7449881.474280504,10339628.993412971,5109082.741681872
+1,All Population,6,Incidence,1,Global,2,Female,9,20-24 years,630,Low back pain,3,Rate,2023,2512.56053634295,3487.16202518991,1723.0985107585798
+1,All Population,6,Incidence,1,Global,2,Female,10,25-29 years,630,Low back pain,1,Number,2023,8624027.986000367,11770267.78303852,5852716.0970017845
+1,All Population,6,Incidence,1,Global,2,Female,10,25-29 years,630,Low back pain,3,Rate,2023,2977.78092827393,4064.1425308342796,2020.87776159183
+1,All Population,6,Incidence,1,Global,2,Female,11,30-34 years,630,Low back pain,1,Number,2023,10536522.068343133,14681253.875886664,7174700.31231916
+1,All Population,6,Incidence,1,Global,2,Female,11,30-34 years,630,Low back pain,3,Rate,2023,3578.7989301115203,4986.58431339297,2436.9340884070502
+1,All Population,6,Incidence,1,Global,2,Female,12,35-39 years,630,Low back pain,1,Number,2023,12602840.72377623,17433530.875460945,9021256.445945706
+1,All Population,6,Incidence,1,Global,2,Female,12,35-39 years,630,Low back pain,3,Rate,2023,4371.7316716591795,6047.42381083304,3129.3351544542297
+1,All Population,6,Incidence,1,Global,2,Female,13,40-44 years,630,Low back pain,1,Number,2023,13065321.872529564,17871497.664838262,9266797.185601892
+1,All Population,6,Incidence,1,Global,2,Female,13,40-44 years,630,Low back pain,3,Rate,2023,5120.57910265888,7004.2221974031,3631.85602927547
+1,All Population,6,Incidence,1,Global,2,Female,14,45-49 years,630,Low back pain,1,Number,2023,13799215.325199822,18577507.522203304,9929879.165594514
+1,All Population,6,Incidence,1,Global,2,Female,14,45-49 years,630,Low back pain,3,Rate,2023,5881.61776299671,7918.26170255183,4232.39672027699
+1,All Population,6,Incidence,1,Global,2,Female,8,15-19 years,631,Neck pain,1,Number,2023,1166109.740368494,2207299.184217924,540170.1880846804
+1,All Population,6,Incidence,1,Global,2,Female,8,15-19 years,631,Neck pain,3,Rate,2023,371.25599204723,702.74093424768,171.9747396916
+1,All Population,6,Incidence,1,Global,2,Female,9,20-24 years,631,Neck pain,1,Number,2023,1470319.949991237,2506325.799704035,600599.0868732441
+1,All Population,6,Incidence,1,Global,2,Female,9,20-24 years,631,Neck pain,3,Rate,2023,495.88277275277005,845.28798441893,202.55913722264998
+1,All Population,6,Incidence,1,Global,2,Female,10,25-29 years,631,Neck pain,1,Number,2023,1651958.184144646,2938932.505647932,715081.0312929576
+1,All Population,6,Incidence,1,Global,2,Female,10,25-29 years,631,Neck pain,3,Rate,2023,570.40278429492,1014.78070096819,246.90952541100998
+1,All Population,6,Incidence,1,Global,2,Female,11,30-34 years,631,Neck pain,1,Number,2023,2000363.1671280728,3514958.980861992,888474.7147805233
+1,All Population,6,Incidence,1,Global,2,Female,11,30-34 years,631,Neck pain,3,Rate,2023,679.43648918662,1193.87890600915,301.77627285961
+1,All Population,6,Incidence,1,Global,2,Female,12,35-39 years,631,Neck pain,1,Number,2023,2579798.5638351734,4298019.378742145,1126121.768074635
+1,All Population,6,Incidence,1,Global,2,Female,12,35-39 years,631,Neck pain,3,Rate,2023,894.8924560112699,1490.91683813821,390.63432662041
+1,All Population,6,Incidence,1,Global,2,Female,13,40-44 years,631,Neck pain,1,Number,2023,2885462.55751262,4964510.129479063,1498768.7977364943
+1,All Population,6,Incidence,1,Global,2,Female,13,40-44 years,631,Neck pain,3,Rate,2023,1130.87449491538,1945.69770817495,587.39954976102
+1,All Population,6,Incidence,1,Global,2,Female,14,45-49 years,631,Neck pain,1,Number,2023,2512429.350717388,4449970.760427892,1140861.5142088542
+1,All Population,6,Incidence,1,Global,2,Female,14,45-49 years,631,Neck pain,3,Rate,2023,1070.86879574,1896.70401197031,486.26760210316

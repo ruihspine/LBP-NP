@@ -1,0 +1,113 @@
+population_group_id,population_group_name,measure_id,measure_name,location_id,location_name,sex_id,sex_name,age_id,age_name,cause_id,cause_name,metric_id,metric_name,year,val,upper,lower
+1,All Population,6,Incidence,6,China,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,9279485.568,10815281.52,7676478.636
+1,All Population,6,Incidence,1,Global,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,52720146.71,60861398.75,44293009.96
+1,All Population,6,Incidence,44636,Low-middle SDI,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,6447396.814,7452602.368,5407131.335
+1,All Population,6,Incidence,44639,Middle SDI,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,5055635.575,5851632.336,4226423.149
+1,All Population,6,Incidence,44637,Low SDI,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,6638730.246,7649760.657,5562848.967
+1,All Population,6,Incidence,44634,High-middle SDI,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,10043264.48,11609855.68,8395261.319
+1,All Population,6,Incidence,44635,High SDI,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,24480085.3,28360919.65,20613832.67
+1,All Population,6,Incidence,6,China,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,7011513.563,8296255.303,5861903.338
+1,All Population,6,Incidence,44634,High-middle SDI,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,13627877.98,15912204.38,11398675.47
+1,All Population,6,Incidence,44636,Low-middle SDI,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,11253467.07,13099499.47,9398839.236
+1,All Population,6,Incidence,44637,Low SDI,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,14734090.44,17059521.4,12303679.14
+1,All Population,6,Incidence,44639,Middle SDI,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,8547626.229,9967628.94,7132822.696
+1,All Population,6,Incidence,1,Global,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,72965727.72,84705425.6,61252585.99
+1,All Population,6,Incidence,44635,High SDI,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,24739953.91,28589754.79,21032801.82
+1,All Population,6,Incidence,6,China,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2872.31002,3347.690047,2376.125955
+1,All Population,6,Incidence,1,Global,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,3935.859399,4543.65026,3306.725615
+1,All Population,6,Incidence,44636,Low-middle SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,3782.976794,4372.775963,3172.606394
+1,All Population,6,Incidence,44639,Middle SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,3323.68999,3846.996393,2778.546853
+1,All Population,6,Incidence,44637,Low SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,3674.84037,4234.491874,3079.290948
+1,All Population,6,Incidence,44634,High-middle SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,3351.647269,3874.451493,2801.674169
+1,All Population,6,Incidence,44635,High SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,4572.326205,5297.178277,3850.197666
+1,All Population,6,Incidence,6,China,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,2272.593864,2689.008404,1899.978577
+1,All Population,6,Incidence,44634,High-middle SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,3351.106266,3912.823984,2802.943559
+1,All Population,6,Incidence,44636,Low-middle SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,3601.886006,4192.74376,3008.277122
+1,All Population,6,Incidence,44637,Low SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,3389.416028,3924.355933,2830.326544
+1,All Population,6,Incidence,44639,Middle SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,3478.308901,4056.154485,2902.579033
+1,All Population,6,Incidence,1,Global,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,3698.809903,4293.923693,3105.042309
+1,All Population,6,Incidence,44635,High SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,4327.910505,5001.379574,3679.39586
+1,All Population,6,Incidence,6,China,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,2229065.277,2964024.72,1591114.845
+1,All Population,6,Incidence,1,Global,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,9119762.653,12063772.01,6594336.486
+1,All Population,6,Incidence,44636,Low-middle SDI,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,1004750.582,1317148.074,724430.8177
+1,All Population,6,Incidence,44639,Middle SDI,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,1104934.617,1449700.772,791969.4589
+1,All Population,6,Incidence,44637,Low SDI,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,1060324.059,1392815.88,760341.9201
+1,All Population,6,Incidence,44634,High-middle SDI,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,2092776.949,2743793.183,1500601.928
+1,All Population,6,Incidence,44635,High SDI,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,3848296.909,5132860.534,2761392.737
+1,All Population,6,Incidence,6,China,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,2417208.863,3264495.813,1770037.437
+1,All Population,6,Incidence,44634,High-middle SDI,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,3075980.731,4075965.289,2249794.409
+1,All Population,6,Incidence,44636,Low-middle SDI,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,1967880.529,2585092.002,1441480.696
+1,All Population,6,Incidence,44637,Low SDI,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,2719251.589,3584212.193,1959364.71
+1,All Population,6,Incidence,44639,Middle SDI,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,2033674.362,2668724.57,1498654
+1,All Population,6,Incidence,44635,High SDI,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,4458348.837,5943809.428,3264085.909
+1,All Population,6,Incidence,1,Global,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,14266441.51,18889697.94,10532629.58
+1,All Population,6,Incidence,6,China,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,689.9699863,917.4644263,492.5030682
+1,All Population,6,Incidence,1,Global,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,680.8422547,900.6293309,492.3047992
+1,All Population,6,Incidence,44636,Low-middle SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,589.5322168,772.8298324,425.0560422
+1,All Population,6,Incidence,44639,Middle SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,726.4091865,953.0663104,520.6587627
+1,All Population,6,Incidence,44637,Low SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,586.9377897,770.9871967,420.8839762
+1,All Population,6,Incidence,44634,High-middle SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,698.4034085,915.6611323,500.782227
+1,All Population,6,Incidence,44635,High SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,718.7748157,958.7022445,515.7657016
+1,All Population,6,Incidence,6,China,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,783.4733515,1058.098667,573.7101102
+1,All Population,6,Incidence,44634,High-middle SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,756.3861606,1002.283176,553.2262729
+1,All Population,6,Incidence,44636,Low-middle SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,629.8575627,827.4078246,461.3732921
+1,All Population,6,Incidence,44637,Low SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,625.5340265,824.5087339,450.7303778
+1,All Population,6,Incidence,44639,Middle SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,827.5686661,1085.991383,609.8513679
+1,All Population,6,Incidence,44635,High SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,779.9260597,1039.78671,571.006387
+1,All Population,6,Incidence,1,Global,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,723.20056,957.5646536,533.9245673
+1,All Population,5,Prevalence,6,China,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,21072137.78,24943621.32,17667462.9
+1,All Population,5,Prevalence,44634,High-middle SDI,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,23284292.55,27113313.55,19624124.21
+1,All Population,5,Prevalence,44636,Low-middle SDI,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,15008986.69,17466856.44,12700042.86
+1,All Population,5,Prevalence,1,Global,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,123538701.9,143444655.8,105194578.6
+1,All Population,5,Prevalence,44637,Low SDI,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,15613680.75,18266205.81,13332309.86
+1,All Population,5,Prevalence,44639,Middle SDI,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,11829580.4,13826341.05,10041701.48
+1,All Population,5,Prevalence,44635,High SDI,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,57669109.62,66607779.36,49487565.3
+1,All Population,5,Prevalence,6,China,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,15661919.03,18474484.4,12957909.6
+1,All Population,5,Prevalence,1,Global,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,170298603.3,197085072.6,145208244.4
+1,All Population,5,Prevalence,44637,Low SDI,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,34238028.55,39934432.92,29250692.05
+1,All Population,5,Prevalence,44639,Middle SDI,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,20200574.12,23539916.2,17049199.79
+1,All Population,5,Prevalence,44635,High SDI,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,58212462.7,66305665.17,49881182.82
+1,All Population,5,Prevalence,44634,High-middle SDI,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,31495301.46,36722289.81,26632547.18
+1,All Population,5,Prevalence,44636,Low-middle SDI,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,26002173.31,30624631.61,21969669.56
+1,All Population,5,Prevalence,6,China,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,6522.528867,7720.882038,5468.668533
+1,All Population,5,Prevalence,44634,High-middle SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,7770.455082,9048.279419,6548.980405
+1,All Population,5,Prevalence,44636,Low-middle SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,8806.445454,10248.58784,7451.684579
+1,All Population,5,Prevalence,1,Global,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,9222.868133,10708.96103,7853.374788
+1,All Population,5,Prevalence,44637,Low SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,8642.885341,10111.1791,7380.042369
+1,All Population,5,Prevalence,44639,Middle SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,7777.035625,9089.751557,6601.643293
+1,All Population,5,Prevalence,44635,High SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,10771.28523,12440.82654,9243.15781
+1,All Population,5,Prevalence,6,China,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,5076.390535,5988.008083,4199.95848
+1,All Population,5,Prevalence,1,Global,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,8632.849695,9990.720861,7360.958483
+1,All Population,5,Prevalence,44637,Low SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,7876.083236,9186.478631,6728.801132
+1,All Population,5,Prevalence,44639,Middle SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,8220.274835,9579.162431,6937.877465
+1,All Population,5,Prevalence,44635,High SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,10183.45991,11599.25301,8726.018486
+1,All Population,5,Prevalence,44634,High-middle SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,7744.720215,9030.040895,6548.964986
+1,All Population,5,Prevalence,44636,Low-middle SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,8322.489738,9801.995365,7031.810275
+1,All Population,5,Prevalence,6,China,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,8886088.363,12042503.74,6354164.47
+1,All Population,5,Prevalence,44634,High-middle SDI,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,8580213.561,11566086.59,5970689.152
+1,All Population,5,Prevalence,44636,Low-middle SDI,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,4213285.576,5542619.401,2951432.554
+1,All Population,5,Prevalence,1,Global,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,39717439.14,52555625.56,27816982.46
+1,All Population,5,Prevalence,44637,Low SDI,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,4485029.455,5906321.99,3133650.909
+1,All Population,5,Prevalence,44639,Middle SDI,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,4613322.789,6077026.551,3227644.208
+1,All Population,5,Prevalence,44635,High SDI,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,17786377,23451954.99,12554820.7
+1,All Population,5,Prevalence,6,China,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,9975205.87,13960134.74,7217844.367
+1,All Population,5,Prevalence,1,Global,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,63051844.04,84299071.87,45420989.08
+1,All Population,5,Prevalence,44637,Low SDI,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,11622596.89,15313471.6,8123966.415
+1,All Population,5,Prevalence,44639,Middle SDI,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,8861980.177,11827925.38,6338885.275
+1,All Population,5,Prevalence,44635,High SDI,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,21006411.76,28203474.02,15115913.92
+1,All Population,5,Prevalence,44634,High-middle SDI,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,13108132.41,17604008.83,9409836.227
+1,All Population,5,Prevalence,44636,Low-middle SDI,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,8400695.01,11168868.61,5927951.091
+1,All Population,5,Prevalence,6,China,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2750.540475,3727.556222,1966.825655
+1,All Population,5,Prevalence,44634,High-middle SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2863.396598,3859.844835,1992.543762
+1,All Population,5,Prevalence,44636,Low-middle SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2472.123559,3252.103318,1731.737813
+1,All Population,5,Prevalence,1,Global,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2965.133178,3923.576958,2076.696267
+1,All Population,5,Prevalence,44637,Low SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2482.668626,3269.418952,1734.618886
+1,All Population,5,Prevalence,44639,Middle SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,3032.90349,3995.175685,2121.926826
+1,All Population,5,Prevalence,44635,High SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,3322.092902,4380.294719,2344.956521
+1,All Population,5,Prevalence,6,China,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3233.195151,4524.80285,2339.470454
+1,All Population,5,Prevalence,1,Global,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3196.251068,4273.324636,2302.500221
+1,All Population,5,Prevalence,44637,Low SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,2673.651037,3522.696315,1868.829439
+1,All Population,5,Prevalence,44639,Middle SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3606.229813,4813.170001,2579.499909
+1,All Population,5,Prevalence,44635,High SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3674.779286,4933.80513,2644.318697
+1,All Population,5,Prevalence,44634,High-middle SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3223.300408,4328.840071,2313.886372
+1,All Population,5,Prevalence,44636,Low-middle SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,2688.802092,3574.808663,1897.353407

@@ -1,0 +1,21 @@
+SDI   21
+LBP-incidence rate  p=0  r=0.6725651 
+LBP-YLDS rate p-value: 0      (R): 0.6781329 
+NP-incidence rate  -0.06489303  p-value: 0.08313502
+NP-YLDS rate p-value: 1.774777e-05   0.1600562 
+
+
+204 SDI
+NP-incidence  rate (R): -0.006718449   p-value: 0.9239614 
+
+NP YLDS  Spearman's Correlation Coefficient (R): 0.2956485 
+>   cat("p-value:", p, "\n")
+p-value: 1.921982e-05 
+
+LBP YLDS Spearman's Correlation Coefficient (R): 0.652539 
+>   cat("p-value:", p, "\n")
+p-value: 0 
+
+LBP   incidence  Spearman's Correlation Coefficient (R): 0.6636592 
+>   cat("p-value:", p, "\n")
+p-value: 0 

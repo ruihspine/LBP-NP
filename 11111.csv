@@ -1,0 +1,761 @@
+population_group_id,population_group_name,measure_id,measure_name,location_id,location_name,sex_id,sex_name,age_id,age_name,cause_id,cause_name,metric_id,metric_name,year,val,upper,lower
+1,All Population,3,YLDs (Years Lived with Disability),42,Central Europe,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,470739.5704,653363.8173,321742.5167
+1,All Population,3,YLDs (Years Lived with Disability),42,Central Europe,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.157811284,0.188157206,0.130912691
+1,All Population,3,YLDs (Years Lived with Disability),42,Central Europe,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,1835.604421,2547.730395,1254.604506
+1,All Population,3,YLDs (Years Lived with Disability),42,Central Europe,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,90887.83877,141559.7552,56408.19395
+1,All Population,3,YLDs (Years Lived with Disability),42,Central Europe,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.030449482,0.041430094,0.021111814
+1,All Population,3,YLDs (Years Lived with Disability),42,Central Europe,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,354.4085289,551.9988731,219.9584159
+1,All Population,3,YLDs (Years Lived with Disability),138,North Africa and Middle East,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,1934251.205,2652705.68,1327661.126
+1,All Population,3,YLDs (Years Lived with Disability),138,North Africa and Middle East,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.084637645,0.098939886,0.06980727
+1,All Population,3,YLDs (Years Lived with Disability),138,North Africa and Middle East,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,1204.85721,1652.387009,827.0084444
+1,All Population,3,YLDs (Years Lived with Disability),138,North Africa and Middle East,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,938838.4002,1456218.158,590217.7849
+1,All Population,3,YLDs (Years Lived with Disability),138,North Africa and Middle East,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.041029826,0.055644144,0.028650475
+1,All Population,3,YLDs (Years Lived with Disability),138,North Africa and Middle East,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,584.8083293,907.087426,367.6503609
+1,All Population,3,YLDs (Years Lived with Disability),104,Caribbean,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,102289.0311,139980.5244,71142.73495
+1,All Population,3,YLDs (Years Lived with Disability),104,Caribbean,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.061314076,0.073767945,0.050331376
+1,All Population,3,YLDs (Years Lived with Disability),104,Caribbean,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,840.8322375,1150.662356,584.8046889
+1,All Population,3,YLDs (Years Lived with Disability),104,Caribbean,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,40560.75831,61533.70672,24620.10871
+1,All Population,3,YLDs (Years Lived with Disability),104,Caribbean,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.024274733,0.032957906,0.016978973
+1,All Population,3,YLDs (Years Lived with Disability),104,Caribbean,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,333.4159372,505.8169361,202.3812414
+1,All Population,3,YLDs (Years Lived with Disability),120,Andean Latin America,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,126121.9841,169951.0742,86040.24701
+1,All Population,3,YLDs (Years Lived with Disability),120,Andean Latin America,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.057624801,0.068673919,0.047004031
+1,All Population,3,YLDs (Years Lived with Disability),120,Andean Latin America,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,728.9800029,982.3103837,497.3091725
+1,All Population,3,YLDs (Years Lived with Disability),120,Andean Latin America,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,57714.66364,87509.71209,34673.15709
+1,All Population,3,YLDs (Years Lived with Disability),120,Andean Latin America,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.026332036,0.036108581,0.018131857
+1,All Population,3,YLDs (Years Lived with Disability),120,Andean Latin America,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,333.5884381,505.8026216,200.4094556
+1,All Population,3,YLDs (Years Lived with Disability),70,Australasia,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,143916.1594,197722.308,100317.032
+1,All Population,3,YLDs (Years Lived with Disability),70,Australasia,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.12882231,0.151584402,0.10549816
+1,All Population,3,YLDs (Years Lived with Disability),70,Australasia,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,1936.869977,2661.010437,1350.098893
+1,All Population,3,YLDs (Years Lived with Disability),70,Australasia,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,12508.30398,19272.7116,7661.835998
+1,All Population,3,YLDs (Years Lived with Disability),70,Australasia,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.01119328,0.015420616,0.007714315
+1,All Population,3,YLDs (Years Lived with Disability),70,Australasia,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,168.3407794,259.3783536,103.115454
+1,All Population,3,YLDs (Years Lived with Disability),174,Eastern Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,908688.6442,1249117.327,624179.8486
+1,All Population,3,YLDs (Years Lived with Disability),174,Eastern Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.065091246,0.078692239,0.05208397
+1,All Population,3,YLDs (Years Lived with Disability),174,Eastern Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,798.8995319,1098.197116,548.7655118
+1,All Population,3,YLDs (Years Lived with Disability),174,Eastern Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,275182.3825,422249.6284,167875.9605
+1,All Population,3,YLDs (Years Lived with Disability),174,Eastern Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.019678515,0.026483785,0.013346197
+1,All Population,3,YLDs (Years Lived with Disability),174,Eastern Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,241.9344381,371.2328008,147.5929375
+1,All Population,3,YLDs (Years Lived with Disability),100,High-income North America,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,1213515.859,1584636.03,855472.7477
+1,All Population,3,YLDs (Years Lived with Disability),100,High-income North America,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.091271115,0.101027061,0.080135629
+1,All Population,3,YLDs (Years Lived with Disability),100,High-income North America,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,1439.013955,1879.096465,1014.438512
+1,All Population,3,YLDs (Years Lived with Disability),100,High-income North America,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,290923.5083,459982.7767,177725.698
+1,All Population,3,YLDs (Years Lived with Disability),100,High-income North America,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.02185985,0.030831783,0.014940453
+1,All Population,3,YLDs (Years Lived with Disability),100,High-income North America,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,344.983533,545.457754,210.751065
+1,All Population,3,YLDs (Years Lived with Disability),134,Tropical Latin America,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,777421.5049,1071651.119,532503.88
+1,All Population,3,YLDs (Years Lived with Disability),134,Tropical Latin America,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.090746675,0.107370371,0.073945816
+1,All Population,3,YLDs (Years Lived with Disability),134,Tropical Latin America,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,1351.740898,1863.332357,925.8906117
+1,All Population,3,YLDs (Years Lived with Disability),134,Tropical Latin America,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,224865.7862,337516.8146,136963.4042
+1,All Population,3,YLDs (Years Lived with Disability),134,Tropical Latin America,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.026208191,0.036705387,0.017905998
+1,All Population,3,YLDs (Years Lived with Disability),134,Tropical Latin America,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,390.9851705,586.8570384,238.1449879
+1,All Population,3,YLDs (Years Lived with Disability),32,Central Asia,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,280813.1212,389952.75,190262.8259
+1,All Population,3,YLDs (Years Lived with Disability),32,Central Asia,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.104315948,0.124139058,0.083544789
+1,All Population,3,YLDs (Years Lived with Disability),32,Central Asia,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,1143.190642,1587.498236,774.5602524
+1,All Population,3,YLDs (Years Lived with Disability),32,Central Asia,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,76830.16395,118174.5062,46189.12525
+1,All Population,3,YLDs (Years Lived with Disability),32,Central Asia,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.028508637,0.038006684,0.019467627
+1,All Population,3,YLDs (Years Lived with Disability),32,Central Asia,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,312.7757139,481.0885939,188.0359989
+1,All Population,3,YLDs (Years Lived with Disability),9,Southeast Asia,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,1533897.739,2102327.033,1047876.063
+1,All Population,3,YLDs (Years Lived with Disability),9,Southeast Asia,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.078832343,0.09351046,0.063517113
+1,All Population,3,YLDs (Years Lived with Disability),9,Southeast Asia,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,825.98266,1132.073952,564.2667279
+1,All Population,3,YLDs (Years Lived with Disability),9,Southeast Asia,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,548571.5071,854433.3088,336899.4721
+1,All Population,3,YLDs (Years Lived with Disability),9,Southeast Asia,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.02813925,0.040148643,0.019570804
+1,All Population,3,YLDs (Years Lived with Disability),9,Southeast Asia,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,295.3981489,460.1004874,181.4156936
+1,All Population,3,YLDs (Years Lived with Disability),192,Southern Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,173132.3372,235727.7661,119593.3025
+1,All Population,3,YLDs (Years Lived with Disability),192,Southern Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.04935319,0.059883538,0.039677801
+1,All Population,3,YLDs (Years Lived with Disability),192,Southern Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,707.3983176,963.1558603,488.6441341
+1,All Population,3,YLDs (Years Lived with Disability),192,Southern Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,99748.25087,149171.9779,63797.18273
+1,All Population,3,YLDs (Years Lived with Disability),192,Southern Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.028391904,0.038034741,0.019929832
+1,All Population,3,YLDs (Years Lived with Disability),192,Southern Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,407.5595928,609.4991144,260.667767
+1,All Population,3,YLDs (Years Lived with Disability),159,South Asia,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,4789334.576,6565602.172,3270839.307
+1,All Population,3,YLDs (Years Lived with Disability),159,South Asia,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.072873215,0.087391305,0.058233685
+1,All Population,3,YLDs (Years Lived with Disability),159,South Asia,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,951.1885698,1303.965225,649.6069367
+1,All Population,3,YLDs (Years Lived with Disability),159,South Asia,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,934146.512,1489360.227,592432.7405
+1,All Population,3,YLDs (Years Lived with Disability),159,South Asia,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.014188232,0.019448451,0.009768733
+1,All Population,3,YLDs (Years Lived with Disability),159,South Asia,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,185.5267095,295.7952513,117.6604478
+1,All Population,3,YLDs (Years Lived with Disability),21,Oceania,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,27743.79936,38237.39661,18341.10968
+1,All Population,3,YLDs (Years Lived with Disability),21,Oceania,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.069224199,0.083985111,0.055128999
+1,All Population,3,YLDs (Years Lived with Disability),21,Oceania,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,765.6623452,1055.260471,506.1706534
+1,All Population,3,YLDs (Years Lived with Disability),21,Oceania,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,9756.327909,14944.79368,5959.482085
+1,All Population,3,YLDs (Years Lived with Disability),21,Oceania,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.02429008,0.033718568,0.017042891
+1,All Population,3,YLDs (Years Lived with Disability),21,Oceania,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,269.2512591,412.4404749,164.4674174
+1,All Population,3,YLDs (Years Lived with Disability),243,Middle East & North Africa - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,727216.6163,1131470.719,455242.6728
+1,All Population,3,YLDs (Years Lived with Disability),243,Middle East & North Africa - WB,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.041547789,0.056474431,0.029199793
+1,All Population,3,YLDs (Years Lived with Disability),243,Middle East & North Africa - WB,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,589.9509416,917.9001156,369.3134033
+1,All Population,3,YLDs (Years Lived with Disability),199,Western Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,933208.3456,1267658.607,630483.8486
+1,All Population,3,YLDs (Years Lived with Disability),199,Western Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.055762545,0.066796401,0.045596732
+1,All Population,3,YLDs (Years Lived with Disability),199,Western Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,726.3832967,986.7100333,490.7510082
+1,All Population,3,YLDs (Years Lived with Disability),199,Western Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,554387.1808,835340.0993,337912.6084
+1,All Population,3,YLDs (Years Lived with Disability),199,Western Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.033067898,0.043769526,0.022981871
+1,All Population,3,YLDs (Years Lived with Disability),199,Western Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,431.5194886,650.2053888,263.0217311
+1,All Population,3,YLDs (Years Lived with Disability),73,Western Europe,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,1183003.803,1612602.925,821931.7108
+1,All Population,3,YLDs (Years Lived with Disability),73,Western Europe,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.092027659,0.107330936,0.075909078
+1,All Population,3,YLDs (Years Lived with Disability),73,Western Europe,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,1247.308089,1700.25884,866.6092785
+1,All Population,3,YLDs (Years Lived with Disability),73,Western Europe,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,398080.3729,595241.8908,248775.2223
+1,All Population,3,YLDs (Years Lived with Disability),73,Western Europe,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.030951532,0.040975886,0.021748289
+1,All Population,3,YLDs (Years Lived with Disability),73,Western Europe,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,419.7187433,627.597328,262.2978443
+1,All Population,3,YLDs (Years Lived with Disability),254,Northern Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,657732.4504,905891.1938,445916.2354
+1,All Population,3,YLDs (Years Lived with Disability),254,Northern Africa,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.089421607,0.105190486,0.073334032
+1,All Population,3,YLDs (Years Lived with Disability),254,Northern Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,1208.362959,1664.271487,819.2216476
+1,All Population,3,YLDs (Years Lived with Disability),5,East Asia,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,1910663.064,2555816.914,1287012.328
+1,All Population,3,YLDs (Years Lived with Disability),5,East Asia,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.058627258,0.07102209,0.047264611
+1,All Population,3,YLDs (Years Lived with Disability),5,East Asia,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,595.9040864,797.1168607,401.3977764
+1,All Population,3,YLDs (Years Lived with Disability),5,East Asia,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,1053722.07,1658863.964,650516.967
+1,All Population,3,YLDs (Years Lived with Disability),5,East Asia,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.032246194,0.045586459,0.02227901
+1,All Population,3,YLDs (Years Lived with Disability),5,East Asia,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,328.6384185,517.3721277,202.8854413
+1,All Population,3,YLDs (Years Lived with Disability),96,Southern Latin America,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,277044.6494,372278.8239,188174.2649
+1,All Population,3,YLDs (Years Lived with Disability),96,Southern Latin America,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.113746591,0.132295371,0.093552125
+1,All Population,3,YLDs (Years Lived with Disability),96,Southern Latin America,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,1526.541942,2051.291155,1036.857808
+1,All Population,3,YLDs (Years Lived with Disability),96,Southern Latin America,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,52336.4274,80099.56232,31625.32946
+1,All Population,3,YLDs (Years Lived with Disability),96,Southern Latin America,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.021482108,0.0288564,0.01443511
+1,All Population,3,YLDs (Years Lived with Disability),96,Southern Latin America,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,288.3786122,441.3560834,174.2585246
+1,All Population,3,YLDs (Years Lived with Disability),239,East Asia & Pacific - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,4177819.594,5692769.213,2840111.173
+1,All Population,3,YLDs (Years Lived with Disability),239,East Asia & Pacific - WB,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.07313137,0.087167117,0.059276064
+1,All Population,3,YLDs (Years Lived with Disability),239,East Asia & Pacific - WB,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,762.3592672,1038.803919,518.257197
+1,All Population,3,YLDs (Years Lived with Disability),239,East Asia & Pacific - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,1725255.633,2689379.65,1066899.154
+1,All Population,3,YLDs (Years Lived with Disability),239,East Asia & Pacific - WB,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.030131828,0.042751998,0.020864809
+1,All Population,3,YLDs (Years Lived with Disability),239,East Asia & Pacific - WB,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,314.8208271,490.7520426,194.6853949
+1,All Population,3,YLDs (Years Lived with Disability),44564,Region of the Americas,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,3329268.405,4498228.216,2327670.882
+1,All Population,3,YLDs (Years Lived with Disability),44564,Region of the Americas,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.088209313,0.1002925,0.073636415
+1,All Population,3,YLDs (Years Lived with Disability),44564,Region of the Americas,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,1289.361451,1742.077044,901.4620457
+1,All Population,3,YLDs (Years Lived with Disability),44564,Region of the Americas,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,913765.7873,1392204.031,562112.0164
+1,All Population,3,YLDs (Years Lived with Disability),44564,Region of the Americas,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.024179383,0.033009291,0.016770248
+1,All Population,3,YLDs (Years Lived with Disability),44564,Region of the Americas,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,353.8838683,539.1737737,217.6951441
+1,All Population,3,YLDs (Years Lived with Disability),254,Northern Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,310491.8469,480576.8019,195145.5005
+1,All Population,3,YLDs (Years Lived with Disability),254,Northern Africa,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.042174724,0.057351809,0.029186805
+1,All Population,3,YLDs (Years Lived with Disability),254,Northern Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,570.424717,882.8988231,358.5144602
+1,All Population,3,YLDs (Years Lived with Disability),44536,Commonwealth Middle Income,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,5824092.923,7994840.6,3976057.784
+1,All Population,3,YLDs (Years Lived with Disability),44536,Commonwealth Middle Income,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.069066593,0.082935324,0.055430051
+1,All Population,3,YLDs (Years Lived with Disability),44536,Commonwealth Middle Income,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,897.1739166,1231.56731,612.4928606
+1,All Population,3,YLDs (Years Lived with Disability),44536,Commonwealth Middle Income,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,1500090.786,2316930.382,938529.696
+1,All Population,3,YLDs (Years Lived with Disability),44536,Commonwealth Middle Income,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.017759595,0.023956534,0.012349135
+1,All Population,3,YLDs (Years Lived with Disability),44536,Commonwealth Middle Income,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,231.0818772,356.9121463,144.5760523
+1,All Population,3,YLDs (Years Lived with Disability),44567,Eastern Mediterranean Region,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,2189656.874,2978233.266,1497987.336
+1,All Population,3,YLDs (Years Lived with Disability),44567,Eastern Mediterranean Region,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.083576534,0.098339568,0.068109156
+1,All Population,3,YLDs (Years Lived with Disability),44567,Eastern Mediterranean Region,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,1158.120011,1575.201844,792.2926792
+1,All Population,3,YLDs (Years Lived with Disability),44567,Eastern Mediterranean Region,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,844521.0984,1297283.399,533624.5334
+1,All Population,3,YLDs (Years Lived with Disability),44567,Eastern Mediterranean Region,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.032203363,0.043354767,0.022508104
+1,All Population,3,YLDs (Years Lived with Disability),44567,Eastern Mediterranean Region,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,446.6712552,686.1394051,282.2365724
+1,All Population,3,YLDs (Years Lived with Disability),44576,World Bank Upper Middle Income,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,5994861.791,8200209.79,4081914.715
+1,All Population,3,YLDs (Years Lived with Disability),44576,World Bank Upper Middle Income,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.074952493,0.088433574,0.060718919
+1,All Population,3,YLDs (Years Lived with Disability),44576,World Bank Upper Middle Income,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,880.2474344,1204.066729,599.362434
+1,All Population,3,YLDs (Years Lived with Disability),44576,World Bank Upper Middle Income,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,2511128.391,3833740.183,1573022.683
+1,All Population,3,YLDs (Years Lived with Disability),44576,World Bank Upper Middle Income,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.031336919,0.043796049,0.021931589
+1,All Population,3,YLDs (Years Lived with Disability),44576,World Bank Upper Middle Income,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,368.7181457,562.9220619,230.9726612
+1,All Population,3,YLDs (Years Lived with Disability),44638,North America,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,1213457.264,1584557.204,855430.6766
+1,All Population,3,YLDs (Years Lived with Disability),44638,North America,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.091269361,0.101025368,0.080134069
+1,All Population,3,YLDs (Years Lived with Disability),44638,North America,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,1438.961354,1879.025036,1014.400524
+1,All Population,3,YLDs (Years Lived with Disability),44638,North America,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,290927.274,459990.8272,177728.6124
+1,All Population,3,YLDs (Years Lived with Disability),44638,North America,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.021860767,0.03083311,0.014940968
+1,All Population,3,YLDs (Years Lived with Disability),44638,North America,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,344.9920458,545.4736997,210.7569935
+1,All Population,3,YLDs (Years Lived with Disability),244,South Asia - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,4922816.323,6750490.217,3363776.089
+1,All Population,3,YLDs (Years Lived with Disability),244,South Asia - WB,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.07278164,0.087272068,0.058219765
+1,All Population,3,YLDs (Years Lived with Disability),244,South Asia - WB,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,951.022473,1304.104699,649.8366881
+1,All Population,3,YLDs (Years Lived with Disability),244,South Asia - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,989098.6954,1567188.019,627038.0911
+1,All Population,3,YLDs (Years Lived with Disability),244,South Asia - WB,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.014597541,0.019979397,0.010071213
+1,All Population,3,YLDs (Years Lived with Disability),244,South Asia - WB,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,191.0806794,302.7598285,121.1353983
+1,All Population,3,YLDs (Years Lived with Disability),124,Central Latin America,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,842670.2349,1158137.172,574382.0495
+1,All Population,3,YLDs (Years Lived with Disability),124,Central Latin America,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.086552664,0.102097908,0.070407438
+1,All Population,3,YLDs (Years Lived with Disability),124,Central Latin America,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,1205.805407,1657.217741,821.9027469
+1,All Population,3,YLDs (Years Lived with Disability),124,Central Latin America,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,251245.1845,383334.5528,154916.1606
+1,All Population,3,YLDs (Years Lived with Disability),124,Central Latin America,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.025767818,0.034843813,0.018168425
+1,All Population,3,YLDs (Years Lived with Disability),124,Central Latin America,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,359.515252,548.5264072,221.674786
+1,All Population,3,YLDs (Years Lived with Disability),65,High-income Asia Pacific,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,601831.6995,829557.485,412784.2144
+1,All Population,3,YLDs (Years Lived with Disability),65,High-income Asia Pacific,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.144879707,0.169083946,0.119701235
+1,All Population,3,YLDs (Years Lived with Disability),65,High-income Asia Pacific,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,1655.529309,2281.961437,1135.494135
+1,All Population,3,YLDs (Years Lived with Disability),65,High-income Asia Pacific,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,116113.2203,181051.3934,71724.113
+1,All Population,3,YLDs (Years Lived with Disability),65,High-income Asia Pacific,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.027916518,0.039918754,0.01944099
+1,All Population,3,YLDs (Years Lived with Disability),65,High-income Asia Pacific,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,319.406305,498.0393828,197.2999616
+1,All Population,3,YLDs (Years Lived with Disability),94365,Central Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,326841.2408,449727.3783,224353.7361
+1,All Population,3,YLDs (Years Lived with Disability),94365,Central Africa,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.057291058,0.068296278,0.046123201
+1,All Population,3,YLDs (Years Lived with Disability),94365,Central Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,780.2324539,1073.58513,535.5752096
+1,All Population,3,YLDs (Years Lived with Disability),94365,Central Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,142108.6977,210636.9336,87233.80223
+1,All Population,3,YLDs (Years Lived with Disability),94365,Central Africa,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.024872953,0.032760861,0.01702709
+1,All Population,3,YLDs (Years Lived with Disability),94365,Central Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,339.2405977,502.8305826,208.2437437
+1,All Population,3,YLDs (Years Lived with Disability),44568,Western Pacific Region,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,3853048.882,5265280.365,2612462.927
+1,All Population,3,YLDs (Years Lived with Disability),44568,Western Pacific Region,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.073413832,0.087654093,0.059276865
+1,All Population,3,YLDs (Years Lived with Disability),44568,Western Pacific Region,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,763.4409428,1043.259696,517.631938
+1,All Population,3,YLDs (Years Lived with Disability),44568,Western Pacific Region,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,1598013.066,2496821.652,988916.3755
+1,All Population,3,YLDs (Years Lived with Disability),44568,Western Pacific Region,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.03037961,0.043126213,0.021107702
+1,All Population,3,YLDs (Years Lived with Disability),44568,Western Pacific Region,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,316.6294119,494.7188407,195.9433356
+1,All Population,3,YLDs (Years Lived with Disability),44577,World Bank Lower Middle Income,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,7425032.373,10218169.52,5056897.067
+1,All Population,3,YLDs (Years Lived with Disability),44577,World Bank Lower Middle Income,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.071780415,0.085854263,0.05762714
+1,All Population,3,YLDs (Years Lived with Disability),44577,World Bank Lower Middle Income,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,913.577702,1257.245944,622.2017858
+1,All Population,3,YLDs (Years Lived with Disability),44577,World Bank Lower Middle Income,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,2092325.481,3206311.512,1305697.855
+1,All Population,3,YLDs (Years Lived with Disability),44577,World Bank Lower Middle Income,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.020195399,0.027246264,0.014119044
+1,All Population,3,YLDs (Years Lived with Disability),44577,World Bank Lower Middle Income,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,257.4402116,394.5053106,160.6533663
+1,All Population,3,YLDs (Years Lived with Disability),44563,African Region,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,2383169.133,3260171.936,1621498.272
+1,All Population,3,YLDs (Years Lived with Disability),44563,African Region,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.059677606,0.072090617,0.048470419
+1,All Population,3,YLDs (Years Lived with Disability),44563,African Region,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,774.3145501,1059.261187,526.8403686
+1,All Population,3,YLDs (Years Lived with Disability),44563,African Region,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,1100048.796,1654692.462,680132.2237
+1,All Population,3,YLDs (Years Lived with Disability),44563,African Region,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.027503716,0.036023706,0.019258199
+1,All Population,3,YLDs (Years Lived with Disability),44563,African Region,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,357.4164237,537.6254801,220.9814945
+1,All Population,3,YLDs (Years Lived with Disability),248,Eastern Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,847805.5131,1166134.31,580668.9871
+1,All Population,3,YLDs (Years Lived with Disability),248,Eastern Africa,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.068648868,0.082685358,0.054833729
+1,All Population,3,YLDs (Years Lived with Disability),248,Eastern Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,836.7230073,1150.890613,573.0784875
+1,All Population,3,YLDs (Years Lived with Disability),248,Eastern Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,275539.2432,419056.4252,169144.7206
+1,All Population,3,YLDs (Years Lived with Disability),248,Eastern Africa,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.022273034,0.029626956,0.015456057
+1,All Population,3,YLDs (Years Lived with Disability),248,Eastern Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,271.9373968,413.5785235,166.9336624
+1,All Population,3,YLDs (Years Lived with Disability),263,Western Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,827584.9019,1123645.699,558305.1555
+1,All Population,3,YLDs (Years Lived with Disability),263,Western Africa,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.055288642,0.066797419,0.045104754
+1,All Population,3,YLDs (Years Lived with Disability),263,Western Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,721.3766254,979.4423996,486.65495
+1,All Population,3,YLDs (Years Lived with Disability),263,Western Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,498779.0701,755612.2448,304686.4424
+1,All Population,3,YLDs (Years Lived with Disability),263,Western Africa,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.033261947,0.043983837,0.023218095
+1,All Population,3,YLDs (Years Lived with Disability),263,Western Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,434.7681568,658.6405938,265.5844459
+1,All Population,3,YLDs (Years Lived with Disability),261,Southern Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,385421.5267,529371.931,263880.2723
+1,All Population,3,YLDs (Years Lived with Disability),261,Southern Africa,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.053392252,0.064680344,0.043229808
+1,All Population,3,YLDs (Years Lived with Disability),261,Southern Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,740.8194513,1017.506798,507.2047745
+1,All Population,3,YLDs (Years Lived with Disability),261,Southern Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,169738.3717,247504.5419,106201.2253
+1,All Population,3,YLDs (Years Lived with Disability),261,Southern Africa,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.023488392,0.03151032,0.016329002
+1,All Population,3,YLDs (Years Lived with Disability),261,Southern Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,326.2544478,475.728952,204.1295776
+1,All Population,3,YLDs (Years Lived with Disability),241,Latin America & Caribbean - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,2122026.802,2902411.922,1450223.667
+1,All Population,3,YLDs (Years Lived with Disability),241,Latin America & Caribbean - WB,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.086468421,0.101609605,0.070554012
+1,All Population,3,YLDs (Years Lived with Disability),241,Latin America & Caribbean - WB,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,1215.396762,1662.364513,830.6196452
+1,All Population,3,YLDs (Years Lived with Disability),241,Latin America & Caribbean - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,625330.5851,947466.8308,387549.1791
+1,All Population,3,YLDs (Years Lived with Disability),241,Latin America & Caribbean - WB,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.025445744,0.034519582,0.017545575
+1,All Population,3,YLDs (Years Lived with Disability),241,Latin America & Caribbean - WB,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,358.1598345,542.6642666,221.9698719
+1,All Population,3,YLDs (Years Lived with Disability),56,Eastern Europe,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,760917.5984,1039916.814,512824.0774
+1,All Population,3,YLDs (Years Lived with Disability),56,Eastern Europe,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.122292484,0.146423999,0.099251417
+1,All Population,3,YLDs (Years Lived with Disability),56,Eastern Europe,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,1544.943341,2111.414641,1041.222
+1,All Population,3,YLDs (Years Lived with Disability),56,Eastern Europe,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,189541.5704,295076.2326,118579.6144
+1,All Population,3,YLDs (Years Lived with Disability),56,Eastern Europe,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.030426453,0.041794233,0.021253057
+1,All Population,3,YLDs (Years Lived with Disability),56,Eastern Europe,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,384.8392884,599.1135726,240.7603479
+1,All Population,3,YLDs (Years Lived with Disability),44575,World Bank High Income,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,4414857.961,6006604.024,3076933.291
+1,All Population,3,YLDs (Years Lived with Disability),44575,World Bank High Income,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.104410312,0.120079533,0.087477368
+1,All Population,3,YLDs (Years Lived with Disability),44575,World Bank High Income,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,1426.529761,1940.855058,994.2192822
+1,All Population,3,YLDs (Years Lived with Disability),44575,World Bank High Income,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,1162866.585,1786221.565,725586.633
+1,All Population,3,YLDs (Years Lived with Disability),44575,World Bank High Income,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.027478653,0.037768648,0.019335602
+1,All Population,3,YLDs (Years Lived with Disability),44575,World Bank High Income,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,375.7456765,577.1642586,234.4516936
+1,All Population,3,YLDs (Years Lived with Disability),167,Central Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,270533.8598,373770.7178,183978.2334
+1,All Population,3,YLDs (Years Lived with Disability),167,Central Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.055846734,0.066414149,0.045046928
+1,All Population,3,YLDs (Years Lived with Disability),167,Central Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,783.0165244,1081.818921,532.4952558
+1,All Population,3,YLDs (Years Lived with Disability),167,Central Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,111981.1579,165388.6812,69352.72259
+1,All Population,3,YLDs (Years Lived with Disability),167,Central Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.023086485,0.030699361,0.015640401
+1,All Population,3,YLDs (Years Lived with Disability),167,Central Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,324.1113595,478.6908019,200.7302444
+1,All Population,3,YLDs (Years Lived with Disability),240,Europe & Central Asia - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,2906430.864,3977022.29,1997985.87
+1,All Population,3,YLDs (Years Lived with Disability),240,Europe & Central Asia - WB,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.106101992,0.125087409,0.087015069
+1,All Population,3,YLDs (Years Lived with Disability),240,Europe & Central Asia - WB,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,1367.16585,1870.764974,939.8393349
+1,All Population,3,YLDs (Years Lived with Disability),240,Europe & Central Asia - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,874943.556,1341469.905,551505.0969
+1,All Population,3,YLDs (Years Lived with Disability),240,Europe & Central Asia - WB,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.031915998,0.043062944,0.022516416
+1,All Population,3,YLDs (Years Lived with Disability),240,Europe & Central Asia - WB,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,411.5676603,631.0185683,259.4243489
+1,All Population,3,YLDs (Years Lived with Disability),44578,World Bank Low Income,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,1409883.166,1918107.675,970046.4575
+1,All Population,3,YLDs (Years Lived with Disability),44578,World Bank Low Income,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.063706509,0.076108532,0.051080679
+1,All Population,3,YLDs (Years Lived with Disability),44578,World Bank Low Income,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,839.635497,1142.301242,577.6971163
+1,All Population,3,YLDs (Years Lived with Disability),44578,World Bank Low Income,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,556378.4035,835583.8609,346584.6162
+1,All Population,3,YLDs (Years Lived with Disability),44578,World Bank Low Income,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.025102093,0.033119614,0.017472928
+1,All Population,3,YLDs (Years Lived with Disability),44578,World Bank Low Income,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,331.3430989,497.6198646,206.4034477
+1,All Population,3,YLDs (Years Lived with Disability),243,Middle East & North Africa - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,1509275.34,2077158.459,1033823.483
+1,All Population,3,YLDs (Years Lived with Disability),243,Middle East & North Africa - WB,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.086327626,0.100773725,0.071030178
+1,All Population,3,YLDs (Years Lived with Disability),243,Middle East & North Africa - WB,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,1224.392276,1685.084693,838.6842705
+1,All Population,3,YLDs (Years Lived with Disability),44565,South-East Asia Region,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,4478942.748,6129089.644,3067890.3
+1,All Population,3,YLDs (Years Lived with Disability),44565,South-East Asia Region,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.071235005,0.085557604,0.057116038
+1,All Population,3,YLDs (Years Lived with Disability),44565,South-East Asia Region,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,916.1311524,1253.65522,627.5119005
+1,All Population,3,YLDs (Years Lived with Disability),44535,Commonwealth High Income,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,483865.8943,657029.2014,335518.482
+1,All Population,3,YLDs (Years Lived with Disability),44535,Commonwealth High Income,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.095549053,0.111050934,0.078674767
+1,All Population,3,YLDs (Years Lived with Disability),44535,Commonwealth High Income,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,1408.433886,1912.476582,976.6251456
+1,All Population,3,YLDs (Years Lived with Disability),44566,European Region,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,2936378.376,4018709.876,2018809.871
+1,All Population,3,YLDs (Years Lived with Disability),44566,European Region,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.106022144,0.124976894,0.086907787
+1,All Population,3,YLDs (Years Lived with Disability),44566,European Region,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,1365.69849,1869.086782,938.9408447
+1,All Population,3,YLDs (Years Lived with Disability),44566,European Region,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,884542.4283,1355676.532,558037.5882
+1,All Population,3,YLDs (Years Lived with Disability),44566,European Region,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.031913361,0.043042678,0.022514492
+1,All Population,3,YLDs (Years Lived with Disability),44566,European Region,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,411.397342,630.5200339,259.5411743
+1,All Population,3,YLDs (Years Lived with Disability),44535,Commonwealth High Income,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,125558.0923,189845.0235,77429.13814
+1,All Population,3,YLDs (Years Lived with Disability),44535,Commonwealth High Income,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.024779681,0.033588797,0.016980461
+1,All Population,3,YLDs (Years Lived with Disability),44535,Commonwealth High Income,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,365.4737273,552.5997336,225.3802618
+1,All Population,3,YLDs (Years Lived with Disability),242,Sub-Saharan Africa - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,2392809.105,3265621.368,1630583.838
+1,All Population,3,YLDs (Years Lived with Disability),242,Sub-Saharan Africa - WB,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.059308143,0.071561496,0.048244047
+1,All Population,3,YLDs (Years Lived with Disability),242,Sub-Saharan Africa - WB,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,769.9907594,1050.856198,524.7115139
+1,All Population,3,YLDs (Years Lived with Disability),242,Sub-Saharan Africa - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,1089926.501,1638911.2,673424.1
+1,All Population,3,YLDs (Years Lived with Disability),242,Sub-Saharan Africa - WB,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.026972533,0.035384623,0.018844922
+1,All Population,3,YLDs (Years Lived with Disability),242,Sub-Saharan Africa - WB,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,350.7314195,527.391206,216.7035946
+1,All Population,3,YLDs (Years Lived with Disability),44537,Commonwealth Low Income,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,261207.7285,357542.5913,179196.8677
+1,All Population,3,YLDs (Years Lived with Disability),44537,Commonwealth Low Income,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.061044667,0.073315795,0.048877149
+1,All Population,3,YLDs (Years Lived with Disability),44537,Commonwealth Low Income,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,785.5228012,1075.227978,538.8938004
+1,All Population,3,YLDs (Years Lived with Disability),44537,Commonwealth Low Income,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,84056.77082,127898.604,51006.74736
+1,All Population,3,YLDs (Years Lived with Disability),44537,Commonwealth Low Income,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.019617149,0.026186762,0.01327897
+1,All Population,3,YLDs (Years Lived with Disability),44537,Commonwealth Low Income,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,252.7816097,384.6259461,153.3911852
+1,All Population,3,YLDs (Years Lived with Disability),44565,South-East Asia Region,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,952268.6475,1502848.763,597809.6912
+1,All Population,3,YLDs (Years Lived with Disability),44565,South-East Asia Region,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.015116667,0.020836279,0.010411277
+1,All Population,3,YLDs (Years Lived with Disability),44565,South-East Asia Region,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,194.7787731,307.3954382,122.2770891
+1,All Population,6,Incidence,100,High-income North America,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,4632676.527,5223381.92,4033252.693
+1,All Population,6,Incidence,100,High-income North America,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.008727059,0.01017002,0.007243856
+1,All Population,6,Incidence,100,High-income North America,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,5493.530326,6194.001851,4782.720281
+1,All Population,6,Incidence,100,High-income North America,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,603384.6983,819506.8288,431313.8863
+1,All Population,6,Incidence,100,High-income North America,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001137381,0.001629645,0.00078721
+1,All Population,6,Incidence,100,High-income North America,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,715.5069255,971.7893296,511.4615494
+1,All Population,6,Incidence,21,Oceania,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,106829.3093,123926.7614,88012.59889
+1,All Population,6,Incidence,21,Oceania,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.005487089,0.006651821,0.004426932
+1,All Population,6,Incidence,21,Oceania,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,2948.232809,3420.081494,2428.936715
+1,All Population,6,Incidence,21,Oceania,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,22589.13384,29965.14591,16674.28572
+1,All Population,6,Incidence,21,Oceania,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001163241,0.001613412,0.000822018
+1,All Population,6,Incidence,21,Oceania,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,623.4059354,826.9661843,460.1703084
+1,All Population,6,Incidence,9,Southeast Asia,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,1291191.73,1722950.203,938928.3914
+1,All Population,6,Incidence,9,Southeast Asia,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001431875,0.002054816,0.000915263
+1,All Population,6,Incidence,9,Southeast Asia,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,695.2888404,927.7847904,505.5999175
+1,All Population,6,Incidence,9,Southeast Asia,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,5736436.124,6715179.039,4791228.834
+1,All Population,6,Incidence,9,Southeast Asia,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.006340914,0.007830093,0.004610242
+1,All Population,6,Incidence,9,Southeast Asia,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,3088.991299,3616.030785,2580.010282
+1,All Population,6,Incidence,32,Central Asia,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,1063715.489,1255927.321,895229.8422
+1,All Population,6,Incidence,32,Central Asia,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.010739448,0.01360094,0.00815001
+1,All Population,6,Incidence,32,Central Asia,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,4330.387367,5112.882025,3644.482044
+1,All Population,6,Incidence,32,Central Asia,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,162791.7736,215791.063,116105.9923
+1,All Population,6,Incidence,32,Central Asia,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001647409,0.002399954,0.00108112
+1,All Population,6,Incidence,32,Central Asia,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,662.725557,878.4857443,472.6676705
+1,All Population,6,Incidence,42,Central Europe,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,1656135.526,1953558.842,1388916.811
+1,All Population,6,Incidence,42,Central Europe,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.014723174,0.019646355,0.010343945
+1,All Population,6,Incidence,42,Central Europe,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,6457.943805,7617.717891,5415.949709
+1,All Population,6,Incidence,42,Central Europe,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,194718.5508,262669.4829,142725.8597
+1,All Population,6,Incidence,42,Central Europe,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.0017357,0.002605206,0.001043822
+1,All Population,6,Incidence,42,Central Europe,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,759.2865677,1024.254799,556.5459876
+1,All Population,6,Incidence,70,Australasia,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,521580.538,606020.0677,438695.9237
+1,All Population,6,Incidence,70,Australasia,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.011614825,0.014156296,0.009477611
+1,All Population,6,Incidence,70,Australasia,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,7019.598696,8156.013055,5904.110889
+1,All Population,6,Incidence,70,Australasia,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,25963.01841,35050.7923,18592.45979
+1,All Population,6,Incidence,70,Australasia,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.000578604,0.000819487,0.000397288
+1,All Population,6,Incidence,70,Australasia,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,349.4186552,471.7248402,250.2233059
+1,All Population,6,Incidence,5,East Asia,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,7415052.277,8728500.547,6252100.561
+1,All Population,6,Incidence,5,East Asia,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.006085049,0.007487882,0.004785369
+1,All Population,6,Incidence,5,East Asia,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,2312.631691,2722.274399,1949.92636
+1,All Population,6,Incidence,5,East Asia,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,2502323.698,3378322.09,1831710.054
+1,All Population,6,Incidence,5,East Asia,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.002052808,0.002883365,0.001393602
+1,All Population,6,Incidence,5,East Asia,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,780.4332148,1053.642569,571.2799536
+1,All Population,6,Incidence,73,Western Europe,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,4477357.29,5189399.113,3730780.535
+1,All Population,6,Incidence,73,Western Europe,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.009390407,0.011225306,0.007544228
+1,All Population,6,Incidence,73,Western Europe,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,4720.73205,5471.47818,3933.573782
+1,All Population,6,Incidence,73,Western Europe,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,675999.8845,910595.3,493559.4502
+1,All Population,6,Incidence,73,Western Europe,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001419355,0.002027281,0.000988046
+1,All Population,6,Incidence,73,Western Europe,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,712.7450669,960.0923356,520.3877565
+1,All Population,6,Incidence,104,Caribbean,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,394320.0537,459285.0558,333556.5541
+1,All Population,6,Incidence,104,Caribbean,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.006590135,0.007876913,0.005345411
+1,All Population,6,Incidence,104,Caribbean,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,3241.374071,3775.396805,2741.88836
+1,All Population,6,Incidence,104,Caribbean,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,85869.14211,114490.2066,62912.62854
+1,All Population,6,Incidence,104,Caribbean,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001436136,0.001982375,0.000989282
+1,All Population,6,Incidence,104,Caribbean,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,705.8581172,941.1278564,517.1518946
+1,All Population,6,Incidence,192,Southern Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,686672.1683,802961.64,573528.9777
+1,All Population,6,Incidence,192,Southern Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.004393554,0.005374263,0.003408106
+1,All Population,6,Incidence,192,Southern Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,2805.661522,3280.806593,2343.371784
+1,All Population,6,Incidence,192,Southern Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,237561.8244,312977.698,171479.4479
+1,All Population,6,Incidence,192,Southern Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001522166,0.002181917,0.001033346
+1,All Population,6,Incidence,192,Southern Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,970.6496064,1278.789974,700.644807
+1,All Population,6,Incidence,138,North Africa and Middle East,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,7001314.252,8127544.082,5900778.2
+1,All Population,6,Incidence,138,North Africa and Middle East,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.00937117,0.011472975,0.007148526
+1,All Population,6,Incidence,138,North Africa and Middle East,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,4361.16257,5062.698196,3675.631759
+1,All Population,6,Incidence,138,North Africa and Middle East,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,2025612.324,2698553.835,1443846.792
+1,All Population,6,Incidence,138,North Africa and Middle East,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.002714419,0.003762661,0.001810384
+1,All Population,6,Incidence,138,North Africa and Middle East,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,1261.766624,1680.946113,899.3812247
+1,All Population,6,Incidence,96,Southern Latin America,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,1036732.057,1209702.027,876558.7079
+1,All Population,6,Incidence,96,Southern Latin America,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.009718044,0.011836214,0.007384003
+1,All Population,6,Incidence,96,Southern Latin America,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,5712.490643,6665.57136,4829.920501
+1,All Population,6,Incidence,96,Southern Latin America,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,100917.4502,138002.3232,71608.74537
+1,All Population,6,Incidence,96,Southern Latin America,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.000946684,0.001342153,0.000650752
+1,All Population,6,Incidence,96,Southern Latin America,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,556.0645935,760.405714,394.5708875
+1,All Population,6,Incidence,167,Central Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,1056029.026,1230517.196,885061.5697
+1,All Population,6,Incidence,167,Central Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.005282286,0.006520928,0.004094666
+1,All Population,6,Incidence,167,Central Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,3056.505305,3561.533106,2561.66764
+1,All Population,6,Incidence,167,Central Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,254529.5538,337792.9816,182429.8658
+1,All Population,6,Incidence,167,Central Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001275093,0.001791031,0.000830357
+1,All Population,6,Incidence,167,Central Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,736.6946478,977.6871798,528.0137562
+1,All Population,6,Incidence,56,Eastern Europe,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,2818751.94,3405586.77,2353604.121
+1,All Population,6,Incidence,56,Eastern Europe,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.010171848,0.013555013,0.007459757
+1,All Population,6,Incidence,56,Eastern Europe,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,5723.105958,6914.597079,4778.684346
+1,All Population,6,Incidence,56,Eastern Europe,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,427393.5159,592794.7785,305389.4805
+1,All Population,6,Incidence,56,Eastern Europe,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001545987,0.002254266,0.000984793
+1,All Population,6,Incidence,56,Eastern Europe,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,867.7664546,1203.592015,620.0532692
+1,All Population,6,Incidence,124,Central Latin America,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,3102765.844,3600192.138,2589380.046
+1,All Population,6,Incidence,124,Central Latin America,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.008403206,0.009963916,0.006861941
+1,All Population,6,Incidence,124,Central Latin America,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,4439.852834,5151.636982,3705.231692
+1,All Population,6,Incidence,124,Central Latin America,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,556014.1624,721841.9797,407540.7374
+1,All Population,6,Incidence,124,Central Latin America,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001508113,0.002089937,0.001059299
+1,All Population,6,Incidence,124,Central Latin America,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,795.6195146,1032.90816,583.1638573
+1,All Population,6,Incidence,120,Andean Latin America,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,489891.1237,567157.6022,411263.5255
+1,All Population,6,Incidence,120,Andean Latin America,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.004712139,0.005790739,0.003764987
+1,All Population,6,Incidence,120,Andean Latin America,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,2831.551022,3278.148164,2377.086661
+1,All Population,6,Incidence,120,Andean Latin America,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,121655.2253,162079.9599,89293.94255
+1,All Population,6,Incidence,120,Andean Latin America,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001171505,0.001625664,0.000813232
+1,All Population,6,Incidence,120,Andean Latin America,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,703.1623165,936.8156594,516.115402
+1,All Population,6,Incidence,65,High-income Asia Pacific,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,2166732.115,2529682.867,1821873.228
+1,All Population,6,Incidence,65,High-income Asia Pacific,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.011234856,0.013532383,0.009034065
+1,All Population,6,Incidence,65,High-income Asia Pacific,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,5960.285115,6958.696478,5011.641175
+1,All Population,6,Incidence,65,High-income Asia Pacific,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,234163.816,315413.6726,169320.4599
+1,All Population,6,Incidence,65,High-income Asia Pacific,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001215674,0.001749506,0.000815756
+1,All Population,6,Incidence,65,High-income Asia Pacific,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,644.1419763,867.6455225,465.7697229
+1,All Population,6,Incidence,239,East Asia & Pacific - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,15793783.53,18570958.23,13268782.43
+1,All Population,6,Incidence,239,East Asia & Pacific - WB,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.006681192,0.0080686,0.005452041
+1,All Population,6,Incidence,239,East Asia & Pacific - WB,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,2882.014642,3388.787331,2421.258033
+1,All Population,6,Incidence,239,East Asia & Pacific - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,4041029.665,5432462.647,2955120.56
+1,All Population,6,Incidence,239,East Asia & Pacific - WB,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001711913,0.002437057,0.001192343
+1,All Population,6,Incidence,239,East Asia & Pacific - WB,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,737.3981439,991.303753,539.2438554
+1,All Population,6,Incidence,240,Europe & Central Asia - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,10779215.38,12677745,9027753.621
+1,All Population,6,Incidence,240,Europe & Central Asia - WB,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.010073903,0.012192125,0.008083078
+1,All Population,6,Incidence,240,Europe & Central Asia - WB,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,5070.471603,5963.527374,4246.595578
+1,All Population,6,Incidence,240,Europe & Central Asia - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,1711688.69,2297575.184,1257830.331
+1,All Population,6,Incidence,240,Europe & Central Asia - WB,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001602501,0.002252686,0.001096895
+1,All Population,6,Incidence,240,Europe & Central Asia - WB,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,805.1670356,1080.764166,591.6750661
+1,All Population,6,Incidence,241,Latin America & Caribbean - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,7858146.585,9125298.153,6569718.499
+1,All Population,6,Incidence,241,Latin America & Caribbean - WB,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.007744525,0.009213782,0.006372265
+1,All Population,6,Incidence,241,Latin America & Caribbean - WB,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,4500.775346,5226.539936,3762.824571
+1,All Population,6,Incidence,241,Latin America & Caribbean - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,1368499.729,1792628.18,996324.277
+1,All Population,6,Incidence,241,Latin America & Caribbean - WB,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001350667,0.001878988,0.000962586
+1,All Population,6,Incidence,241,Latin America & Caribbean - WB,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,783.8120317,1026.732784,570.647505
+1,All Population,6,Incidence,254,Northern Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,2358836.824,2738497.337,1977465.628
+1,All Population,6,Incidence,254,Northern Africa,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.010272034,0.012791829,0.007747125
+1,All Population,6,Incidence,254,Northern Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,4333.572173,5031.071135,3632.930406
+1,All Population,6,Incidence,254,Northern Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,653573.0322,869258.002,467602.5617
+1,All Population,6,Incidence,254,Northern Africa,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.002848253,0.003970889,0.00185988
+1,All Population,6,Incidence,254,Northern Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,1200.721422,1596.970274,859.0630046
+1,All Population,6,Incidence,199,Western Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,3649779.208,4218481.409,3059746.404
+1,All Population,6,Incidence,199,Western Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.005295375,0.006540061,0.004154282
+1,All Population,6,Incidence,199,Western Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,2840.886138,3283.548039,2381.621092
+1,All Population,6,Incidence,199,Western Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,1278678.14,1668055.593,911767.0092
+1,All Population,6,Incidence,199,Western Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001857187,0.002549539,0.001253666
+1,All Population,6,Incidence,199,Western Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,995.2873302,1298.367858,709.6939596
+1,All Population,6,Incidence,242,Sub-Saharan Africa - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,9282634.053,10702053.07,7782340.618
+1,All Population,6,Incidence,242,Sub-Saharan Africa - WB,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.005358975,0.006596667,0.004172945
+1,All Population,6,Incidence,242,Sub-Saharan Africa - WB,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,2987.092631,3443.852648,2504.30774
+1,All Population,6,Incidence,242,Sub-Saharan Africa - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,2540372.211,3309323.26,1824670.118
+1,All Population,6,Incidence,242,Sub-Saharan Africa - WB,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001468259,0.002004555,0.000981614
+1,All Population,6,Incidence,242,Sub-Saharan Africa - WB,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,817.4756291,1064.919189,587.1672449
+1,All Population,6,Incidence,243,Middle East & North Africa - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,5451532.907,6331977.351,4577900.779
+1,All Population,6,Incidence,243,Middle East & North Africa - WB,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.00983293,0.012086065,0.007480234
+1,All Population,6,Incidence,243,Middle East & North Africa - WB,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,4422.529545,5136.785817,3713.799733
+1,All Population,6,Incidence,243,Middle East & North Africa - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,1572432.822,2103848.347,1124645.087
+1,All Population,6,Incidence,243,Middle East & North Africa - WB,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.002839697,0.003943863,0.001894593
+1,All Population,6,Incidence,243,Middle East & North Africa - WB,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,1275.628476,1706.736735,912.3628543
+1,All Population,6,Incidence,244,South Asia - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,19105130.86,22293949.43,15898032.04
+1,All Population,6,Incidence,244,South Asia - WB,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.007876688,0.009713412,0.005943646
+1,All Population,6,Incidence,244,South Asia - WB,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,3690.856535,4306.893763,3071.287807
+1,All Population,6,Incidence,244,South Asia - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,2417685.082,3174292.041,1769526.608
+1,All Population,6,Incidence,244,South Asia - WB,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.000997747,0.001376796,0.000671649
+1,All Population,6,Incidence,244,South Asia - WB,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,467.0645206,613.2308965,341.848946
+1,All Population,6,Incidence,248,Eastern Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,3237454.645,3723056.876,2711876.629
+1,All Population,6,Incidence,248,Eastern Africa,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.005795823,0.007106707,0.004469822
+1,All Population,6,Incidence,248,Eastern Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,3195.134668,3674.389111,2676.427003
+1,All Population,6,Incidence,248,Eastern Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,654628.4458,861232.5005,476060.0364
+1,All Population,6,Incidence,248,Eastern Africa,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001172748,0.00163473,0.00078053
+1,All Population,6,Incidence,248,Eastern Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,646.0711488,849.9744773,469.836984
+1,All Population,6,Incidence,134,Tropical Latin America,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,2848000.866,3347547.127,2388598.774
+1,All Population,6,Incidence,134,Tropical Latin America,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.007570201,0.009095659,0.006329969
+1,All Population,6,Incidence,134,Tropical Latin America,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,4951.958781,5820.544363,4153.173833
+1,All Population,6,Incidence,134,Tropical Latin America,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,506986.5289,683426.9235,364914.7096
+1,All Population,6,Incidence,134,Tropical Latin America,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001350077,0.001897274,0.00093928
+1,All Population,6,Incidence,134,Tropical Latin America,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,881.522342,1188.307909,634.4951021
+1,All Population,6,Incidence,44578,World Bank Low Income,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,5392599.515,6213987.044,4520592.129
+1,All Population,6,Incidence,44578,World Bank Low Income,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.005834681,0.007188085,0.004561977
+1,All Population,6,Incidence,44578,World Bank Low Income,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,3211.484527,3700.649972,2692.17316
+1,All Population,6,Incidence,44578,World Bank Low Income,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,1269711.72,1659575.532,908766.5386
+1,All Population,6,Incidence,44578,World Bank Low Income,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001375575,0.001869875,0.000924561
+1,All Population,6,Incidence,44578,World Bank Low Income,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,756.1584229,988.3361686,541.2027482
+1,All Population,6,Incidence,44536,Commonwealth Middle Income,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,22680425.84,26407082.14,18887397.9
+1,All Population,6,Incidence,44536,Commonwealth Middle Income,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.007183766,0.008827989,0.005475056
+1,All Population,6,Incidence,44536,Commonwealth Middle Income,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,3493.812126,4067.88587,2909.514146
+1,All Population,6,Incidence,44536,Commonwealth Middle Income,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,3635190.633,4750628.861,2668605.451
+1,All Population,6,Incidence,44536,Commonwealth Middle Income,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.00115252,0.001605703,0.00077766
+1,All Population,6,Incidence,44536,Commonwealth Middle Income,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,559.9838912,731.8118646,411.0860242
+1,All Population,6,Incidence,44638,North America,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,4632439.732,5223095.029,4033063.5
+1,All Population,6,Incidence,44638,North America,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.008727096,0.010170089,0.0072438
+1,All Population,6,Incidence,44638,North America,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,5493.313975,6193.734312,4782.552039
+1,All Population,6,Incidence,44638,North America,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,603400.2691,819526.0279,431333.5154
+1,All Population,6,Incidence,44638,North America,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001137473,0.001629773,0.000787285
+1,All Population,6,Incidence,44638,North America,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,715.533784,971.8234974,511.4908267
+1,All Population,6,Incidence,44566,European Region,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,10891460.22,12808892.8,9123242.915
+1,All Population,6,Incidence,44566,European Region,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.010055035,0.012169353,0.00806897
+1,All Population,6,Incidence,44566,European Region,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,5065.577006,5957.367654,4243.185817
+1,All Population,6,Incidence,44566,European Region,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,1726993.441,2318464.807,1269384.214
+1,All Population,6,Incidence,44566,European Region,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001597158,0.00224667,0.001094688
+1,All Population,6,Incidence,44566,European Region,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,803.2181256,1078.309224,590.3858026
+1,All Population,6,Incidence,44563,African Region,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,9237794.488,10660940.84,7733290.512
+1,All Population,6,Incidence,44563,African Region,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.005422358,0.00665758,0.004240882
+1,All Population,6,Incidence,44563,African Region,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,3001.448191,3463.842115,2512.620393
+1,All Population,6,Incidence,44563,African Region,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,2553154.31,3326504.758,1836823.815
+1,All Population,6,Incidence,44563,African Region,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001500436,0.002054792,0.00100417
+1,All Population,6,Incidence,44563,African Region,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,829.5443672,1080.813359,596.8017067
+1,All Population,6,Incidence,159,South Asia,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,18605264.06,21712967.61,15477165.4
+1,All Population,6,Incidence,159,South Asia,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.007899423,0.00974573,0.005946052
+1,All Population,6,Incidence,159,South Asia,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,3695.109254,4312.316519,3073.851405
+1,All Population,6,Incidence,159,South Asia,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,2294477.245,3009054.341,1680446.81
+1,All Population,6,Incidence,159,South Asia,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.00097515,0.001343643,0.000657064
+1,All Population,6,Incidence,159,South Asia,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,455.6959833,597.6149817,333.7461128
+1,All Population,6,Incidence,174,Eastern Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,3499691.929,4026285.933,2930019.512
+1,All Population,6,Incidence,174,Eastern Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.0054659,0.006693355,0.004220489
+1,All Population,6,Incidence,174,Eastern Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,3076.853949,3539.824084,2576.010201
+1,All Population,6,Incidence,174,Eastern Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,663620.0972,876741.498,483640.0231
+1,All Population,6,Incidence,174,Eastern Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001037521,0.001471674,0.000675169
+1,All Population,6,Incidence,174,Eastern Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,583.4405309,770.8122874,425.2059168
+1,All Population,6,Incidence,94365,Central Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,1267698.632,1483872.945,1058110.508
+1,All Population,6,Incidence,94365,Central Africa,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.005000883,0.006040089,0.004009286
+1,All Population,6,Incidence,94365,Central Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,3026.238708,3542.288074,2525.911834
+1,All Population,6,Incidence,94365,Central Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,320203.5492,424317.0512,226692.3868
+1,All Population,6,Incidence,94365,Central Africa,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001264773,0.001739775,0.000857461
+1,All Population,6,Incidence,94365,Central Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,764.3870164,1012.925827,541.1580154
+1,All Population,6,Incidence,44567,Eastern Mediterranean Region,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,8086080.269,9413335.361,6756227.873
+1,All Population,6,Incidence,44567,Eastern Mediterranean Region,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.008919193,0.011169955,0.006741019
+1,All Population,6,Incidence,44567,Eastern Mediterranean Region,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,4276.766596,4978.758173,3573.401292
+1,All Population,6,Incidence,44564,Region of the Americas,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,12466757.25,14283681.64,10645491.28
+1,All Population,6,Incidence,44564,Region of the Americas,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.008083546,0.009481752,0.006679725
+1,All Population,6,Incidence,44564,Region of the Americas,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,4828.134673,5531.79445,4122.793485
+1,All Population,6,Incidence,44564,Region of the Americas,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,1966732.977,2615111.894,1437949.15
+1,All Population,6,Incidence,44564,Region of the Americas,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001276752,0.00175453,0.000909327
+1,All Population,6,Incidence,44564,Region of the Americas,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,761.6777554,1012.782406,556.8899763
+1,All Population,6,Incidence,44576,World Bank Upper Middle Income,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,22479411.07,26336135.91,18895472.24
+1,All Population,6,Incidence,44576,World Bank Upper Middle Income,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.007014776,0.00840475,0.005736429
+1,All Population,6,Incidence,44576,World Bank Upper Middle Income,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,3300.733964,3867.030947,2774.491146
+1,All Population,6,Incidence,44576,World Bank Upper Middle Income,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,5767893.682,7673767.141,4221777.787
+1,All Population,6,Incidence,44576,World Bank Upper Middle Income,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001802484,0.002544673,0.001288266
+1,All Population,6,Incidence,44576,World Bank Upper Middle Income,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,846.9208787,1126.767234,619.8990393
+1,All Population,6,Incidence,44535,Commonwealth High Income,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,1819519.564,2120233.456,1537767.003
+1,All Population,6,Incidence,44535,Commonwealth High Income,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.009652362,0.011630722,0.007829489
+1,All Population,6,Incidence,44535,Commonwealth High Income,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,5296.24642,6171.56258,4476.122788
+1,All Population,6,Incidence,44535,Commonwealth High Income,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,234751.3106,316325.9961,170631.4557
+1,All Population,6,Incidence,44535,Commonwealth High Income,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001246631,0.001784426,0.000866676
+1,All Population,6,Incidence,44535,Commonwealth High Income,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,683.3126794,920.7597752,496.6729977
+1,All Population,6,Incidence,44537,Commonwealth Low Income,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,1006015.994,1161575.993,839226.505
+1,All Population,6,Incidence,44537,Commonwealth Low Income,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.005339291,0.006569047,0.003693229
+1,All Population,6,Incidence,44537,Commonwealth Low Income,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,3025.364166,3493.175463,2523.782733
+1,All Population,6,Incidence,44537,Commonwealth Low Income,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,194913.1131,259801.9414,140002.4139
+1,All Population,6,Incidence,44537,Commonwealth Low Income,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001036131,0.001512286,0.000632838
+1,All Population,6,Incidence,44537,Commonwealth Low Income,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,586.1568318,781.2952165,421.0254
+1,All Population,6,Incidence,261,Southern Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,1512520.747,1757850.17,1263333.194
+1,All Population,6,Incidence,261,Southern Africa,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.004905747,0.006103442,0.003501589
+1,All Population,6,Incidence,261,Southern Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,2907.219011,3378.767164,2428.25514
+1,All Population,6,Incidence,261,Southern Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,400871.7174,533142.8942,289527.0788
+1,All Population,6,Incidence,261,Southern Africa,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001302496,0.001898095,0.000819662
+1,All Population,6,Incidence,261,Southern Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,770.5162923,1024.754973,556.5005503
+1,All Population,6,Incidence,44567,Eastern Mediterranean Region,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,1876746.089,2488032.83,1337317.178
+1,All Population,6,Incidence,44567,Eastern Mediterranean Region,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.002072041,0.002870104,0.001393174
+1,All Population,6,Incidence,44567,Eastern Mediterranean Region,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,992.6199985,1315.932484,707.3134625
+1,All Population,6,Incidence,263,Western Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,3244635.164,3743428.837,2724739.043
+1,All Population,6,Incidence,263,Western Africa,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.005356124,0.006635804,0.004174514
+1,All Population,6,Incidence,263,Western Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,2828.234251,3263.015137,2375.059105
+1,All Population,6,Incidence,44577,World Bank Lower Middle Income,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,28574087.9,33250360.04,23815626.58
+1,All Population,6,Incidence,44577,World Bank Lower Middle Income,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.007379771,0.009067445,0.005680667
+1,All Population,6,Incidence,44577,World Bank Lower Middle Income,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,3515.76239,4091.131997,2930.280207
+1,All Population,6,Incidence,44577,World Bank Lower Middle Income,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,4925513.602,6448320.433,3603330.074
+1,All Population,6,Incidence,44577,World Bank Lower Middle Income,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001273416,0.00176231,0.000871665
+1,All Population,6,Incidence,44577,World Bank Lower Middle Income,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,606.0363339,793.4028388,443.3545665
+1,All Population,6,Incidence,263,Western Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,1156577.839,1509536.78,825928.6896
+1,All Population,6,Incidence,263,Western Africa,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001911384,0.002644872,0.001287255
+1,All Population,6,Incidence,263,Western Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,1008.148187,1315.810071,719.9329635
+1,All Population,6,Incidence,44575,World Bank High Income,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,16456784.57,18915069.93,14054235.56
+1,All Population,6,Incidence,44575,World Bank High Income,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.009709629,0.011570316,0.00797105
+1,All Population,6,Incidence,44575,World Bank High Income,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,5317.519423,6111.841066,4541.207322
+1,All Population,6,Incidence,44575,World Bank High Income,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,2291989.463,3102886.334,1681310.539
+1,All Population,6,Incidence,44575,World Bank High Income,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.00135403,0.00192192,0.00094925
+1,All Population,6,Incidence,44575,World Bank High Income,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,740.58808,1002.605234,543.2653876
+1,All Population,6,Incidence,44565,South-East Asia Region,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,2308769.277,3053243.736,1683316.832
+1,All Population,6,Incidence,44565,South-East Asia Region,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001025319,0.001421605,0.000695033
+1,All Population,6,Incidence,44565,South-East Asia Region,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,472.2398962,624.5160654,344.3087077
+1,All Population,6,Incidence,44568,Western Pacific Region,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,3760606.241,5051034.602,2752651.729
+1,All Population,6,Incidence,44568,Western Pacific Region,2,Female,24,15-49 years,631,Neck pain,2,Percent,2023,0.001735983,0.002467929,0.001207919
+1,All Population,6,Incidence,44568,Western Pacific Region,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,745.1244098,1000.809161,545.4088685
+1,All Population,6,Incidence,44568,Western Pacific Region,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,14547169.5,17118784.49,12198229.79
+1,All Population,6,Incidence,44568,Western Pacific Region,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.006705265,0.008142609,0.005460776
+1,All Population,6,Incidence,44568,Western Pacific Region,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,2882.367999,3391.906351,2416.950404
+1,All Population,6,Incidence,44565,South-East Asia Region,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,17399263.24,20344818.11,14511635.14
+1,All Population,6,Incidence,44565,South-East Asia Region,2,Female,24,15-49 years,630,Low back pain,2,Percent,2023,0.007719845,0.009457481,0.005867786
+1,All Population,6,Incidence,44565,South-East Asia Region,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,3558.877168,4161.366356,2968.236428
+1,All Population,5,Prevalence,5,East Asia,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,16598861.64,19506467.43,13816011.91
+1,All Population,5,Prevalence,5,East Asia,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,5176.909352,6083.743322,4308.984723
+1,All Population,5,Prevalence,5,East Asia,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,10369495.06,14513274.1,7488247.56
+1,All Population,5,Prevalence,5,East Asia,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3234.073342,4526.449223,2335.460085
+1,All Population,5,Prevalence,70,Australasia,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,1281638.033,1501517.624,1080811.458
+1,All Population,5,Prevalence,70,Australasia,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,17248.69701,20207.90729,14545.90835
+1,All Population,5,Prevalence,70,Australasia,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,125320.4631,168773.4896,87658.88518
+1,All Population,5,Prevalence,70,Australasia,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,1686.603113,2271.407925,1179.741481
+1,All Population,5,Prevalence,104,Caribbean,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,909089.7485,1063999.096,771977.9946
+1,All Population,5,Prevalence,104,Caribbean,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,7472.863504,8746.243177,6345.782901
+1,All Population,5,Prevalence,104,Caribbean,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,405391.6213,550094.4414,282627.4837
+1,All Population,5,Prevalence,104,Caribbean,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3332.384131,4521.864515,2323.243235
+1,All Population,5,Prevalence,65,High-income Asia Pacific,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,5237346.189,6059766.466,4451825.604
+1,All Population,5,Prevalence,65,High-income Asia Pacific,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,14406.98475,16669.31303,12246.1608
+1,All Population,5,Prevalence,65,High-income Asia Pacific,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,1143154.998,1598975.163,819522.8545
+1,All Population,5,Prevalence,65,High-income Asia Pacific,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3144.611036,4398.489226,2254.357997
+1,All Population,5,Prevalence,138,North Africa and Middle East,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,9452022.888,12630808.19,6683014.968
+1,All Population,5,Prevalence,138,North Africa and Middle East,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,5887.724354,7867.80966,4162.891949
+1,All Population,5,Prevalence,192,Southern Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,1553419.901,1816163.955,1315630.24
+1,All Population,5,Prevalence,192,Southern Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,6347.090571,7420.631796,5375.51005
+1,All Population,5,Prevalence,192,Southern Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,1009627.41,1344480.777,722823.9833
+1,All Population,5,Prevalence,192,Southern Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,4125.218563,5493.389942,2953.373576
+1,All Population,5,Prevalence,240,Europe & Central Asia - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,25553979.77,29553162.93,21597894.51
+1,All Population,5,Prevalence,240,Europe & Central Asia - WB,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,12020.42303,13901.61233,10159.50669
+1,All Population,5,Prevalence,100,High-income North America,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,10835735.46,11935338.41,9706754.52
+1,All Population,5,Prevalence,100,High-income North America,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,12849.25485,14153.18837,11510.48428
+1,All Population,5,Prevalence,100,High-income North America,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,2921217.477,3968324.405,2083292.815
+1,All Population,5,Prevalence,100,High-income North America,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3464.044318,4705.726881,2470.414714
+1,All Population,5,Prevalence,138,North Africa and Middle East,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,17276248.71,20097475.71,14792593.78
+1,All Population,5,Prevalence,138,North Africa and Middle East,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,10761.4837,12518.8437,9214.399468
+1,All Population,5,Prevalence,199,Western Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,8319207.19,9735127.973,7041371.381
+1,All Population,5,Prevalence,199,Western Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,6475.438387,7577.551555,5480.806704
+1,All Population,5,Prevalence,199,Western Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,5546866.741,7267508.769,3961500.167
+1,All Population,5,Prevalence,199,Western Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,4317.526058,5656.825727,3083.521021
+1,All Population,5,Prevalence,56,Eastern Europe,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,6677766.585,7764730.242,5576895.446
+1,All Population,5,Prevalence,56,Eastern Europe,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,13558.32884,15765.26593,11323.15444
+1,All Population,5,Prevalence,56,Eastern Europe,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,1883332.423,2572136.948,1331300.8
+1,All Population,5,Prevalence,56,Eastern Europe,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3823.859367,5222.386576,2703.03159
+1,All Population,5,Prevalence,42,Central Europe,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,4106316.123,4755301.066,3490886.853
+1,All Population,5,Prevalence,42,Central Europe,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,16012.19125,18542.84664,13612.38303
+1,All Population,5,Prevalence,42,Central Europe,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,897782.4649,1221935.938,634277.9802
+1,All Population,5,Prevalence,42,Central Europe,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3500.817788,4764.823592,2473.306979
+1,All Population,5,Prevalence,96,Southern Latin America,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,2445527.947,2811676.352,2093262.163
+1,All Population,5,Prevalence,96,Southern Latin America,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,13475.08782,15492.59979,11534.07039
+1,All Population,5,Prevalence,96,Southern Latin America,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,520112.9513,700615.0942,356981.6181
+1,All Population,5,Prevalence,96,Southern Latin America,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,2865.871029,3860.454726,1967.002119
+1,All Population,5,Prevalence,21,Oceania,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,243334.8784,284154.2301,205785.0776
+1,All Population,5,Prevalence,21,Oceania,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,6715.459237,7841.975478,5679.174763
+1,All Population,5,Prevalence,21,Oceania,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,96627.38771,132990.9819,68257.85258
+1,All Population,5,Prevalence,21,Oceania,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,2666.684232,3670.232249,1883.75308
+1,All Population,5,Prevalence,174,Eastern Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,8071471.497,9459176.53,6898153.518
+1,All Population,5,Prevalence,174,Eastern Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,7096.264317,8316.304765,6064.708359
+1,All Population,5,Prevalence,174,Eastern Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,2745462.897,3631668.412,1923616.111
+1,All Population,5,Prevalence,174,Eastern Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,2413.75199,3192.884838,1691.201954
+1,All Population,5,Prevalence,134,Tropical Latin America,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,6927717.155,7982223.865,5878798.247
+1,All Population,5,Prevalence,134,Tropical Latin America,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,12045.56157,13879.08411,10221.75482
+1,All Population,5,Prevalence,134,Tropical Latin America,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,2252213.721,3032004.284,1580058.091
+1,All Population,5,Prevalence,134,Tropical Latin America,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3916.034452,5271.894548,2747.324493
+1,All Population,5,Prevalence,159,South Asia,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,42535514.16,49768169.87,35996559.01
+1,All Population,5,Prevalence,159,South Asia,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,8447.790447,9884.236228,7149.117469
+1,All Population,5,Prevalence,159,South Asia,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,9341509.798,12595474.15,6559900.167
+1,All Population,5,Prevalence,159,South Asia,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,1855.275969,2501.531445,1302.832775
+1,All Population,5,Prevalence,32,Central Asia,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,2450010.476,2837151.29,2057775.453
+1,All Population,5,Prevalence,32,Central Asia,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,9973.996361,11550.0472,8377.206988
+1,All Population,5,Prevalence,32,Central Asia,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,756720.9367,993975.9749,521922.2627
+1,All Population,5,Prevalence,32,Central Asia,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3080.61208,4046.4777,2124.746322
+1,All Population,5,Prevalence,124,Central Latin America,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,7498561.687,8776083.912,6358752.496
+1,All Population,5,Prevalence,124,Central Latin America,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,10729.94613,12557.99599,9098.954517
+1,All Population,5,Prevalence,124,Central Latin America,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,2516584.185,3362963.08,1751461.152
+1,All Population,5,Prevalence,124,Central Latin America,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3601.065626,4812.17788,2506.22514
+1,All Population,5,Prevalence,240,Europe & Central Asia - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,8708617.269,11533089.01,6267141.75
+1,All Population,5,Prevalence,240,Europe & Central Asia - WB,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,4096.475949,5425.088769,2948.022017
+1,All Population,5,Prevalence,73,Western Europe,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,10438005.96,12071354.62,8825364.914
+1,All Population,5,Prevalence,73,Western Europe,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,11005.38244,12727.51468,9305.083403
+1,All Population,5,Prevalence,73,Western Europe,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,3966956.603,5247778.808,2855666.239
+1,All Population,5,Prevalence,73,Western Europe,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,4182.587621,5533.031208,3010.891083
+1,All Population,5,Prevalence,44537,Commonwealth Low Income,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,2331816.806,2762077.625,1968114.024
+1,All Population,5,Prevalence,44537,Commonwealth Low Income,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,7012.408401,8306.319899,5918.655049
+1,All Population,5,Prevalence,44537,Commonwealth Low Income,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,843610.2901,1114963.562,587043.9485
+1,All Population,5,Prevalence,44537,Commonwealth Low Income,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,2536.96597,3352.999183,1765.401083
+1,All Population,5,Prevalence,44578,World Bank Low Income,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,12602285.96,14774927.01,10756182.73
+1,All Population,5,Prevalence,44578,World Bank Low Income,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,7505.108856,8798.993758,6405.688816
+1,All Population,5,Prevalence,239,East Asia & Pacific - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,36358763.59,42254765.56,30670077.67
+1,All Population,5,Prevalence,239,East Asia & Pacific - WB,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,6634.66666,7710.55604,5596.607851
+1,All Population,5,Prevalence,239,East Asia & Pacific - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,16982510.28,23505422.06,12241402.33
+1,All Population,5,Prevalence,239,East Asia & Pacific - WB,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3098.930866,4289.217361,2233.783986
+1,All Population,5,Prevalence,242,Sub-Saharan Africa - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,21331661.14,24945638.02,18200700.44
+1,All Population,5,Prevalence,242,Sub-Saharan Africa - WB,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,6864.392956,8027.347741,5856.869704
+1,All Population,5,Prevalence,242,Sub-Saharan Africa - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,10917962.06,14323115.14,7686391.569
+1,All Population,5,Prevalence,242,Sub-Saharan Africa - WB,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3513.330787,4609.087403,2473.431946
+1,All Population,5,Prevalence,120,Andean Latin America,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,1115110.696,1289700.474,950601.7127
+1,All Population,5,Prevalence,120,Andean Latin America,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,6445.295039,7454.416945,5494.439724
+1,All Population,5,Prevalence,120,Andean Latin America,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,573623.2563,778407.2681,400316.1342
+1,All Population,5,Prevalence,120,Andean Latin America,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3315.519385,4499.16275,2313.811179
+1,All Population,5,Prevalence,9,Southeast Asia,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,13348586.3,15522316.34,11260940.84
+1,All Population,5,Prevalence,9,Southeast Asia,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,7188.028601,8358.552085,6063.860472
+1,All Population,5,Prevalence,9,Southeast Asia,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,5399866.272,7302613.32,3801124.314
+1,All Population,5,Prevalence,9,Southeast Asia,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,2907.753101,3932.355999,2046.852728
+1,All Population,5,Prevalence,44567,Eastern Mediterranean Region,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,19544805.54,22935439.27,16507386.28
+1,All Population,5,Prevalence,44567,Eastern Mediterranean Region,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,10337.34129,12130.66371,8730.83569
+1,All Population,5,Prevalence,44567,Eastern Mediterranean Region,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,8497426.518,11302782.57,6003883.69
+1,All Population,5,Prevalence,44567,Eastern Mediterranean Region,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,4494.329598,5978.095857,3175.482849
+1,All Population,5,Prevalence,248,Eastern Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,7522927.801,8807184.163,6453396.547
+1,All Population,5,Prevalence,248,Eastern Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,7424.588159,8692.056733,6369.037807
+1,All Population,5,Prevalence,248,Eastern Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,2747627.478,3619497.775,1939166.052
+1,All Population,5,Prevalence,248,Eastern Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,2711.710517,3572.183734,1913.817291
+1,All Population,5,Prevalence,44566,European Region,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,25817222.59,29853734.96,21822438.81
+1,All Population,5,Prevalence,44566,European Region,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,12007.4927,13884.85936,10149.53386
+1,All Population,5,Prevalence,44566,European Region,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,8803836.003,11654925.15,6334109.508
+1,All Population,5,Prevalence,44566,European Region,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,4094.630868,5420.66166,2945.970405
+1,All Population,5,Prevalence,94365,Central Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,2926544.832,3426875.214,2479304.719
+1,All Population,5,Prevalence,94365,Central Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,6986.221353,8180.605515,5918.573801
+1,All Population,5,Prevalence,94365,Central Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,1426713.474,1853207.29,1013347.602
+1,All Population,5,Prevalence,94365,Central Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3405.837501,4423.959681,2419.054231
+1,All Population,5,Prevalence,44535,Commonwealth High Income,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,4296130.408,4991225.994,3645893.701
+1,All Population,5,Prevalence,44535,Commonwealth High Income,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,12505.15012,14528.4301,10612.44509
+1,All Population,5,Prevalence,44535,Commonwealth High Income,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,1256332.939,1679830.43,901378.8032
+1,All Population,5,Prevalence,44535,Commonwealth High Income,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3656.926235,4889.640143,2623.727908
+1,All Population,5,Prevalence,254,Northern Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,5850188.597,6921067.359,4996090.71
+1,All Population,5,Prevalence,254,Northern Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,10747.76104,12715.14189,9178.642396
+1,All Population,5,Prevalence,254,Northern Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,3114992.916,4194757.546,2199320.383
+1,All Population,5,Prevalence,254,Northern Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,5722.755591,7706.461249,4040.51417
+1,All Population,5,Prevalence,44563,African Region,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,21234658.26,24853335.8,18086400.4
+1,All Population,5,Prevalence,44563,African Region,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,6899.344501,8075.087604,5876.445274
+1,All Population,5,Prevalence,44563,African Region,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,11018761.37,14451456.64,7791296.524
+1,All Population,5,Prevalence,44563,African Region,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3580.101444,4695.417121,2531.467103
+1,All Population,5,Prevalence,167,Central Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,2429132.952,2859292.869,2038485.048
+1,All Population,5,Prevalence,167,Central Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,7030.732651,8275.760993,5900.065444
+1,All Population,5,Prevalence,167,Central Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,1127954.49,1464370.726,808120.7104
+1,All Population,5,Prevalence,167,Central Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3264.681933,4238.384346,2338.974761
+1,All Population,5,Prevalence,241,Latin America & Caribbean - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,18864729.8,21874884.49,16033335.69
+1,All Population,5,Prevalence,241,Latin America & Caribbean - WB,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,10804.82654,12528.90103,9183.137676
+1,All Population,5,Prevalence,241,Latin America & Caribbean - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,6254013.62,8405101.458,4348222.418
+1,All Population,5,Prevalence,241,Latin America & Caribbean - WB,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3582.003721,4814.045273,2490.456502
+1,All Population,5,Prevalence,261,Southern Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,3456441.581,4050868.39,2919044.74
+1,All Population,5,Prevalence,261,Southern Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,6643.632953,7786.181857,5610.701461
+1,All Population,5,Prevalence,261,Southern Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,1714672.438,2284330.956,1203952.649
+1,All Population,5,Prevalence,261,Southern Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3295.775162,4390.716886,2314.119682
+1,All Population,5,Prevalence,44575,World Bank High Income,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,38965236.93,43951406.75,33624778.61
+1,All Population,5,Prevalence,44575,World Bank High Income,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,12590.45492,14201.58708,10864.84499
+1,All Population,5,Prevalence,44638,North America,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,10835202.95,11934716.59,9706219.778
+1,All Population,5,Prevalence,44638,North America,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,12848.77412,14152.61703,11509.9852
+1,All Population,5,Prevalence,44638,North America,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,2921252.007,3968360.772,2083324.799
+1,All Population,5,Prevalence,44638,North America,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3464.125903,4705.825212,2470.481624
+1,All Population,5,Prevalence,44565,South-East Asia Region,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,39727419.67,46555741.09,33493517.13
+1,All Population,5,Prevalence,44565,South-East Asia Region,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,8125.919176,9522.596544,6850.825333
+1,All Population,5,Prevalence,44575,World Bank High Income,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,11591349.39,15506744.77,8394414.695
+1,All Population,5,Prevalence,44575,World Bank High Income,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3745.399063,5010.542379,2712.404905
+1,All Population,5,Prevalence,244,South Asia - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,43733631.63,51188596.98,37016912.59
+1,All Population,5,Prevalence,244,South Asia - WB,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,8448.754488,9888.954391,7151.17393
+1,All Population,5,Prevalence,244,South Asia - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,9897699.007,13313206.33,6945379.612
+1,All Population,5,Prevalence,244,South Asia - WB,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,1912.103473,2571.933946,1341.754732
+1,All Population,5,Prevalence,44576,World Bank Upper Middle Income,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,52739804.53,61401415.75,44487554.71
+1,All Population,5,Prevalence,44576,World Bank Upper Middle Income,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,7743.977967,9015.793953,6532.270011
+1,All Population,5,Prevalence,44576,World Bank Upper Middle Income,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,24932961.35,33589857.23,17923174.59
+1,All Population,5,Prevalence,44576,World Bank Upper Middle Income,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3660.997706,4932.12132,2631.725134
+1,All Population,5,Prevalence,243,Middle East & North Africa - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,13470266.99,15778309.87,11494391.34
+1,All Population,5,Prevalence,243,Middle East & North Africa - WB,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,10927.68855,12800.07711,9324.76905
+1,All Population,5,Prevalence,243,Middle East & North Africa - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,7317641.166,9804713.498,5176086.488
+1,All Population,5,Prevalence,243,Middle East & North Africa - WB,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,5936.400791,7954.026119,4199.074979
+1,All Population,5,Prevalence,263,Western Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,7379827.243,8630137.778,6244073.665
+1,All Population,5,Prevalence,263,Western Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,6432.735615,7522.587294,5442.739203
+1,All Population,5,Prevalence,263,Western Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,4991488.172,6535223.953,3570757.767
+1,All Population,5,Prevalence,263,Western Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,4350.904524,5696.52466,3112.503844
+1,All Population,5,Prevalence,44568,Western Pacific Region,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,15726486.07,21743391.44,11282960.47
+1,All Population,5,Prevalence,44568,Western Pacific Region,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3116.037124,4308.223377,2235.599455
+1,All Population,5,Prevalence,44536,Commonwealth Middle Income,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,51743336.63,60452113.24,43823883.1
+1,All Population,5,Prevalence,44536,Commonwealth Middle Income,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,7970.815815,9312.361584,6750.861527
+1,All Population,5,Prevalence,44536,Commonwealth Middle Income,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,15004445.9,20000883.67,10596519.43
+1,All Population,5,Prevalence,44536,Commonwealth Middle Income,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,2311.363791,3081.041352,1632.343605
+1,All Population,5,Prevalence,44577,World Bank Lower Middle Income,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,65840908.44,76867398.21,55850936.81
+1,All Population,5,Prevalence,44577,World Bank Lower Middle Income,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,8101.080616,9457.78247,6871.912194
+1,All Population,5,Prevalence,44577,World Bank Lower Middle Income,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,20886527.82,27736697.44,14692883.77
+1,All Population,5,Prevalence,44577,World Bank Lower Middle Income,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,2569.883218,3412.729674,1807.81582
+1,All Population,5,Prevalence,44564,Region of the Americas,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,29645016.73,33485262.47,25870676.29
+1,All Population,5,Prevalence,44564,Region of the Americas,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,11480.9433,12968.19642,10019.21403
+1,All Population,5,Prevalence,44564,Region of the Americas,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,9150404.785,12345699.34,6329570.109
+1,All Population,5,Prevalence,44564,Region of the Americas,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3543.775316,4781.251279,2451.320443
+1,All Population,5,Prevalence,44578,World Bank Low Income,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,5588856.849,7354427.377,3945810.758
+1,All Population,5,Prevalence,44578,World Bank Low Income,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3328.36274,4379.822693,2349.87044
+1,All Population,5,Prevalence,44565,South-East Asia Region,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,9509366.132,12834672.09,6716772.776
+1,All Population,5,Prevalence,44565,South-East Asia Region,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,1945.063164,2625.227334,1373.861005
+1,All Population,5,Prevalence,44568,Western Pacific Region,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,33529036.11,38998036.92,28238947.08
+1,All Population,5,Prevalence,44568,Western Pacific Region,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,6643.424395,7727.049146,5595.249124
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,19261738.78,26336568.34,13199144.53
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,976.4243076,1335.064596,669.0966845
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,6327941.588,9615110.865,3951781.949
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,320.7787237,487.4133157,200.3254222
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,1803043.866,2413253.093,1209848.027
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,584.408258,782.1911949,392.139754
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,1013831.1,1597624.84,626324.0435
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,328.60613,517.8271959,203.0061221
+1,All Population,5,Prevalence,6,China,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,15661919.03,18474484.4,12957909.6
+1,All Population,5,Prevalence,6,China,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,5076.390535,5988.008083,4199.95848
+1,All Population,5,Prevalence,6,China,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,9975205.87,13960134.74,7217844.367
+1,All Population,5,Prevalence,6,China,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3233.195151,4524.80285,2339.470454
+1,All Population,5,Prevalence,1,Global,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,170298603.3,197085072.6,145208244.4
+1,All Population,5,Prevalence,1,Global,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,8632.849695,9990.720861,7360.958483
+1,All Population,5,Prevalence,1,Global,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,63051844.04,84299071.87,45420989.08
+1,All Population,5,Prevalence,1,Global,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,3196.251068,4273.324636,2302.500221
+1,All Population,6,Incidence,6,China,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,7011513.563,8296255.303,5861903.338
+1,All Population,6,Incidence,6,China,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,2272.593864,2689.008404,1899.978577
+1,All Population,6,Incidence,6,China,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,2417208.863,3264495.813,1770037.437
+1,All Population,6,Incidence,6,China,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,783.4733515,1058.098667,573.7101102
+1,All Population,6,Incidence,1,Global,2,Female,24,15-49 years,630,Low back pain,1,Number,2023,72965727.72,84705425.6,61252585.99
+1,All Population,6,Incidence,1,Global,2,Female,24,15-49 years,630,Low back pain,3,Rate,2023,3698.809903,4293.923693,3105.042309
+1,All Population,6,Incidence,1,Global,2,Female,24,15-49 years,631,Neck pain,1,Number,2023,14266441.51,18889697.94,10532629.58
+1,All Population,6,Incidence,1,Global,2,Female,24,15-49 years,631,Neck pain,3,Rate,2023,723.20056,957.5646536,533.9245673

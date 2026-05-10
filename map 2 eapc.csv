@@ -1,0 +1,817 @@
+population_group_id,population_group_name,measure_id,measure_name,location_id,location_name,sex_id,sex_name,age_id,age_name,cause_id,cause_name,metric_id,metric_name,year_start,year_end,val,upper,lower
+1,All Population,3,YLDs (Years Lived with Disability),14,Maldives,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.2524021454820254,0.396680527502761,0.1223076372135619
+1,All Population,3,YLDs (Years Lived with Disability),49,North Macedonia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0727131450383436,0.1589957940581881,-0.0202248959619105
+1,All Population,3,YLDs (Years Lived with Disability),66,Brunei Darussalam,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0223682268742479,0.055589446693868,-0.1133931395241452
+1,All Population,3,YLDs (Years Lived with Disability),66,Brunei Darussalam,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1030981987588288,0.2854027845359028,-0.0265856036928959
+1,All Population,3,YLDs (Years Lived with Disability),49,North Macedonia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0639007513115145,0.1450064420393332,-0.0136351589288381
+1,All Population,3,YLDs (Years Lived with Disability),26,Papua New Guinea,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0589749690854824,0.173488846727624,-0.0390892143819153
+1,All Population,3,YLDs (Years Lived with Disability),26,Papua New Guinea,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0785396756184362,0.150984621551666,0.0039315421608771
+1,All Population,3,YLDs (Years Lived with Disability),60,Lithuania,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0548492524112061,0.156771836223221,-0.0351063098122289
+1,All Population,3,YLDs (Years Lived with Disability),60,Lithuania,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0512581328480785,0.1239492346616583,-0.021782925863167
+1,All Population,3,YLDs (Years Lived with Disability),33,Armenia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1475655585272087,0.2690611443946821,0.0502112243424622
+1,All Population,3,YLDs (Years Lived with Disability),33,Armenia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0965930355155911,0.2249543354309159,-0.0209083981041383
+1,All Population,3,YLDs (Years Lived with Disability),83,Iceland,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0397563458448796,0.0406168368006315,-0.1166402143291033
+1,All Population,3,YLDs (Years Lived with Disability),83,Iceland,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.050503616015598,0.1430460118085094,-0.0372477257123667
+1,All Population,3,YLDs (Years Lived with Disability),68,Republic of Korea,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0054728322268303,0.1189808460470458,-0.0868333365107864
+1,All Population,3,YLDs (Years Lived with Disability),37,Kyrgyzstan,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0672966393843116,0.1691038928009369,-0.0290448881195301
+1,All Population,3,YLDs (Years Lived with Disability),37,Kyrgyzstan,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0769472542041048,0.1651145338100763,-0.0135792664708532
+1,All Population,3,YLDs (Years Lived with Disability),43,Albania,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.12401410898354,0.2344293611809983,0.0339211779594041
+1,All Population,3,YLDs (Years Lived with Disability),43,Albania,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0988809929963147,0.2122628280292003,-0.0072988563584914
+1,All Population,3,YLDs (Years Lived with Disability),38,Mongolia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1534703676691093,0.2729881308220289,0.0133030451707421
+1,All Population,3,YLDs (Years Lived with Disability),38,Mongolia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1436213893057803,0.2868122072345658,-0.0014773410974634
+1,All Population,3,YLDs (Years Lived with Disability),15,Myanmar,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0900373982731256,0.2020191811798521,-0.0184534594625548
+1,All Population,3,YLDs (Years Lived with Disability),15,Myanmar,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1301873793763778,0.2313102676256409,0.0347832306450899
+1,All Population,3,YLDs (Years Lived with Disability),29,Tonga,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0696440342124554,0.134848900154714,-0.0029883159236883
+1,All Population,3,YLDs (Years Lived with Disability),89,Netherlands,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0162523315929403,0.1424334335122848,-0.0887942672046688
+1,All Population,3,YLDs (Years Lived with Disability),14,Maldives,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1493309099943051,0.2752453613637895,0.0383403552726876
+1,All Population,3,YLDs (Years Lived with Disability),50,Montenegro,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0763728766400104,0.1708193863830234,-0.0151046210799271
+1,All Population,3,YLDs (Years Lived with Disability),50,Montenegro,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0582359889710179,0.1377527085504671,-0.022515041219026
+1,All Population,3,YLDs (Years Lived with Disability),67,Japan,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0632536257497664,-0.03494317365647,-0.0913086176005438
+1,All Population,3,YLDs (Years Lived with Disability),67,Japan,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0510720505346629,0.1560894352941609,-0.0526752757013519
+1,All Population,3,YLDs (Years Lived with Disability),20,Viet Nam,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.2484936380147514,0.3966582418424688,0.1087926436260056
+1,All Population,3,YLDs (Years Lived with Disability),20,Viet Nam,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.2581027296840967,0.4054907320477016,0.1157201606617334
+1,All Population,3,YLDs (Years Lived with Disability),57,Belarus,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1137947408832146,0.2155263586029275,0.018506049702655
+1,All Population,3,YLDs (Years Lived with Disability),57,Belarus,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0794839423613107,0.1825805533153138,-0.026769575504441
+1,All Population,3,YLDs (Years Lived with Disability),61,Republic of Moldova,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1051715259952354,0.2238957181819618,0.00075126464718
+1,All Population,3,YLDs (Years Lived with Disability),61,Republic of Moldova,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0913674264041615,0.1946901465982589,-0.0055948269908914
+1,All Population,3,YLDs (Years Lived with Disability),72,New Zealand,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0413861698659466,0.0272247301947784,-0.1012992946747606
+1,All Population,3,YLDs (Years Lived with Disability),55,Slovenia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0693103260428009,0.1614326883153894,-0.0223686614611748
+1,All Population,3,YLDs (Years Lived with Disability),55,Slovenia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0656928278199745,0.1556285236630478,-0.0263286116654308
+1,All Population,3,YLDs (Years Lived with Disability),84,Ireland,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0345495567195681,0.1220072777474509,-0.0423100879480299
+1,All Population,3,YLDs (Years Lived with Disability),84,Ireland,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1074402450671938,0.2427355122989831,-0.0079748411686257
+1,All Population,3,YLDs (Years Lived with Disability),72,New Zealand,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0279260964291875,0.1589630584997696,-0.0763656048369135
+1,All Population,3,YLDs (Years Lived with Disability),44,Bosnia and Herzegovina,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0843006874553316,0.1834652359046912,-0.0073609421526209
+1,All Population,3,YLDs (Years Lived with Disability),44,Bosnia and Herzegovina,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1806490517853067,0.3123409765567078,0.0791381059076792
+1,All Population,3,YLDs (Years Lived with Disability),16,Philippines,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0043637278883536,0.0293993419571478,-0.0375314021135583
+1,All Population,3,YLDs (Years Lived with Disability),16,Philippines,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0771843049507918,0.1205167184913719,0.0348585136846058
+1,All Population,3,YLDs (Years Lived with Disability),112,Grenada,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1075151223530602,0.2194051729326723,-0.0208532381330445
+1,All Population,3,YLDs (Years Lived with Disability),112,Grenada,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1025644652150353,0.2055012507167826,-0.0038761328304872
+1,All Population,3,YLDs (Years Lived with Disability),34,Azerbaijan,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1944764960086493,0.3141502227679369,0.0577055959161716
+1,All Population,3,YLDs (Years Lived with Disability),34,Azerbaijan,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1111331349976145,0.2487419633385277,-0.0077307196798547
+1,All Population,3,YLDs (Years Lived with Disability),90,Norway,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0479630523564433,-0.0192052370502625,-0.0748925871730815
+1,All Population,3,YLDs (Years Lived with Disability),90,Norway,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1547712059979654,0.262324538405314,0.0224452852699028
+1,All Population,3,YLDs (Years Lived with Disability),39,Tajikistan,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0608355527394919,0.175063006465479,-0.0429060899781386
+1,All Population,3,YLDs (Years Lived with Disability),39,Tajikistan,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0717456487832332,0.1725645698414419,-0.0308445239600163
+1,All Population,3,YLDs (Years Lived with Disability),81,Germany,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0813931670180277,0.0045155591956815,-0.1567059300211873
+1,All Population,3,YLDs (Years Lived with Disability),81,Germany,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0457701263352775,0.1629065691613401,-0.0585209395394139
+1,All Population,3,YLDs (Years Lived with Disability),27,Samoa,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0244596177536462,0.1207163970735664,-0.0620913261865462
+1,All Population,3,YLDs (Years Lived with Disability),27,Samoa,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.107505026408375,0.1900704307128427,0.0122356709945558
+1,All Population,3,YLDs (Years Lived with Disability),141,Egypt,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0367635238393714,0.1316763238272117,-0.0437222077474577
+1,All Population,3,YLDs (Years Lived with Disability),47,Czechia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0392343736823111,0.1245379610922759,-0.054720407508484
+1,All Population,3,YLDs (Years Lived with Disability),47,Czechia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0562536845953277,0.1272444126337538,-0.0156845313309012
+1,All Population,3,YLDs (Years Lived with Disability),22,Fiji,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0115132478301242,0.1053671870750256,-0.0691750195289061
+1,All Population,3,YLDs (Years Lived with Disability),22,Fiji,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0704436190352371,0.1507309565201509,-0.004425155237842
+1,All Population,3,YLDs (Years Lived with Disability),141,Egypt,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0471968627350947,0.0931630769128303,-0.0061812928323649
+1,All Population,3,YLDs (Years Lived with Disability),10,Cambodia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0127434391604311,0.1131373659163357,-0.0787238793554485
+1,All Population,3,YLDs (Years Lived with Disability),10,Cambodia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1222792412542558,0.2159516807667094,0.0325984039600127
+1,All Population,3,YLDs (Years Lived with Disability),78,Denmark,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.1401652018663266,-0.0211301337444955,-0.2508707706924644
+1,All Population,3,YLDs (Years Lived with Disability),78,Denmark,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0051414265029934,0.114894811072178,-0.1043995913339597
+1,All Population,3,YLDs (Years Lived with Disability),102,United States of America,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0017532837296854,0.0786045772722595,-0.0908341452215398
+1,All Population,3,YLDs (Years Lived with Disability),40,Turkmenistan,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.089379856975114,0.1927988079604468,-0.0045231952385721
+1,All Population,3,YLDs (Years Lived with Disability),40,Turkmenistan,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0890166301835984,0.1823916705938773,0.0002788628989028
+1,All Population,3,YLDs (Years Lived with Disability),92,Spain,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0439823886660905,0.1773860605907777,-0.067291911431575
+1,All Population,3,YLDs (Years Lived with Disability),92,Spain,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.1845117540254014,0.0262737757798487,-0.3948032613545747
+1,All Population,3,YLDs (Years Lived with Disability),23,Kiribati,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0536076674789593,0.1539934110239361,-0.0557471815715451
+1,All Population,3,YLDs (Years Lived with Disability),23,Kiribati,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0314997867954143,0.0971431663365698,-0.0442812902973741
+1,All Population,3,YLDs (Years Lived with Disability),74,Andorra,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0290578465714376,0.1190894372608956,-0.070543456977248
+1,All Population,3,YLDs (Years Lived with Disability),91,Portugal,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0220739108693409,0.1140586193221032,-0.059166677249095
+1,All Population,3,YLDs (Years Lived with Disability),91,Portugal,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1113928146750142,0.2588477886848511,-0.0017247767363864
+1,All Population,3,YLDs (Years Lived with Disability),142,Iran (Islamic Republic of),2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0459131059774149,0.12950376813126,-0.0483796472193929
+1,All Population,3,YLDs (Years Lived with Disability),142,Iran (Islamic Republic of),2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.3019940845807736,0.4261393811990207,0.1613890897215349
+1,All Population,3,YLDs (Years Lived with Disability),62,Russian Federation,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0611931438018581,0.1232998283778805,0.0027103546183579
+1,All Population,3,YLDs (Years Lived with Disability),62,Russian Federation,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0743916765405786,0.157405573638999,-0.0066824398020222
+1,All Population,3,YLDs (Years Lived with Disability),101,Canada,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0681659300455359,0.0078576238313436,-0.1401913860037411
+1,All Population,3,YLDs (Years Lived with Disability),101,Canada,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0156629429985138,0.127006663999257,-0.0842733355632197
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.2173419027166712,-0.1601417881226508,-0.2662038378879883
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1763695503238716,0.3710177115187482,0.0252654071705099
+1,All Population,3,YLDs (Years Lived with Disability),89,Netherlands,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0604137253822933,0.0200888270994813,-0.1335372412598482
+1,All Population,3,YLDs (Years Lived with Disability),95,United Kingdom,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.05942150249581,-0.0363035514144742,-0.0853313767726882
+1,All Population,3,YLDs (Years Lived with Disability),135,Brazil,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0856094077377354,0.1450566886984592,0.0288377798435302
+1,All Population,3,YLDs (Years Lived with Disability),135,Brazil,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0706105570750708,0.14561002880633,-0.0153890590515337
+1,All Population,3,YLDs (Years Lived with Disability),95,United Kingdom,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0618284592929989,0.1579754263298076,-0.0299469481703248
+1,All Population,3,YLDs (Years Lived with Disability),58,Estonia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0844357184190855,0.1893559119072931,-0.0087508741441565
+1,All Population,3,YLDs (Years Lived with Disability),58,Estonia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0392298278475053,0.1051864642553667,-0.0290520354687713
+1,All Population,3,YLDs (Years Lived with Disability),118,Suriname,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0851643753685568,0.1853186960335895,-0.0231470000732177
+1,All Population,3,YLDs (Years Lived with Disability),79,Finland,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0536918773336344,0.0300974676562065,-0.1283047596258266
+1,All Population,3,YLDs (Years Lived with Disability),79,Finland,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0145877680212953,0.142596455776804,-0.0866777145485749
+1,All Population,3,YLDs (Years Lived with Disability),118,Suriname,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0617297461266001,0.1527430891828619,-0.0254691575025952
+1,All Population,3,YLDs (Years Lived with Disability),102,United States of America,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0741013427454612,0.0028677276616508,-0.1420509397387371
+1,All Population,3,YLDs (Years Lived with Disability),28,Solomon Islands,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1363699463256752,0.2303086310938178,0.0455652183755934
+1,All Population,3,YLDs (Years Lived with Disability),28,Solomon Islands,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0955201337612303,0.1824731824352647,0.0222237493752168
+1,All Population,3,YLDs (Years Lived with Disability),11,Indonesia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.097054697174101,0.1560218263542656,0.0409941451250919
+1,All Population,3,YLDs (Years Lived with Disability),11,Indonesia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1524637800634484,0.2307629392519518,0.0754477730224629
+1,All Population,3,YLDs (Years Lived with Disability),63,Ukraine,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0605038348511674,0.1739337717971563,-0.0248489678909471
+1,All Population,3,YLDs (Years Lived with Disability),63,Ukraine,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0811596884969753,0.1788086470204476,-0.0169724128904779
+1,All Population,3,YLDs (Years Lived with Disability),136,Paraguay,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0616859546643253,0.1672117682532687,-0.0284879824033506
+1,All Population,3,YLDs (Years Lived with Disability),136,Paraguay,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0388250044920458,0.1049092703582993,-0.0357917918411866
+1,All Population,3,YLDs (Years Lived with Disability),119,Trinidad and Tobago,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0844554442621324,0.1907262222508239,-0.0137701922610325
+1,All Population,3,YLDs (Years Lived with Disability),113,Guyana,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0125832434779089,0.1195876226076481,-0.0776934904811272
+1,All Population,3,YLDs (Years Lived with Disability),113,Guyana,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.025056727801287,0.1000706888684356,-0.0421614672704664
+1,All Population,3,YLDs (Years Lived with Disability),106,Bahamas,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0603373190922029,0.1667912475190839,-0.0390428560522592
+1,All Population,3,YLDs (Years Lived with Disability),106,Bahamas,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0507395918625209,0.1399476627670001,-0.0275358222385991
+1,All Population,3,YLDs (Years Lived with Disability),125,Colombia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0766246861469928,0.1816574609748253,-0.0107843882693641
+1,All Population,3,YLDs (Years Lived with Disability),125,Colombia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0620943446271971,0.1403280597747551,-0.0192486421654245
+1,All Population,3,YLDs (Years Lived with Disability),12,Lao People's Democratic Republic,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.047698785198364,0.1469423021480075,-0.0480808031206249
+1,All Population,3,YLDs (Years Lived with Disability),12,Lao People's Democratic Republic,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0933579682511062,0.1608716865317517,0.0203281420762536
+1,All Population,3,YLDs (Years Lived with Disability),149,Palestine,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0909388238072177,0.143937107748544,0.0243682887657099
+1,All Population,3,YLDs (Years Lived with Disability),68,Republic of Korea,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1524296019599123,0.340533001274419,-0.0091246596584879
+1,All Population,3,YLDs (Years Lived with Disability),129,Honduras,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0299372710212012,0.1107683263530425,-0.0524531354580466
+1,All Population,3,YLDs (Years Lived with Disability),129,Honduras,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0431443586559233,0.1069877617885576,-0.0213570644812666
+1,All Population,3,YLDs (Years Lived with Disability),17,Sri Lanka,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0813568950251266,0.1913615692791743,-0.0208335416959144
+1,All Population,3,YLDs (Years Lived with Disability),17,Sri Lanka,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1124357506014274,0.2143668161630123,0.0356548180815308
+1,All Population,3,YLDs (Years Lived with Disability),114,Haiti,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0397007244705476,0.1367937068525011,-0.0467543725081434
+1,All Population,3,YLDs (Years Lived with Disability),80,France,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0050866929875426,0.095502101244235,-0.08874520511999
+1,All Population,3,YLDs (Years Lived with Disability),80,France,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.045815695784252,0.1740495158353662,-0.0710943274734647
+1,All Population,3,YLDs (Years Lived with Disability),114,Haiti,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0446371687284047,0.1144229604440646,-0.0320175834358707
+1,All Population,3,YLDs (Years Lived with Disability),29,Tonga,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0164393866575298,0.1162071997915798,-0.0789576495933424
+1,All Population,3,YLDs (Years Lived with Disability),126,Costa Rica,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0040363573630269,0.1005242527165306,-0.0812978542703733
+1,All Population,3,YLDs (Years Lived with Disability),126,Costa Rica,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0559780316879214,0.1380549060278052,-0.0222635741325274
+1,All Population,3,YLDs (Years Lived with Disability),74,Andorra,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1254018878380495,0.2746092475047637,-0.0105485401854044
+1,All Population,3,YLDs (Years Lived with Disability),45,Bulgaria,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0454638885925587,0.1566300446277742,-0.0346921487125635
+1,All Population,3,YLDs (Years Lived with Disability),115,Jamaica,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0838235277502485,0.1844749416355802,-0.0109622763501454
+1,All Population,3,YLDs (Years Lived with Disability),115,Jamaica,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0771281574818093,0.1674898977306389,-0.0121636639461817
+1,All Population,3,YLDs (Years Lived with Disability),175,Burundi,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0660440704647801,0.0173990159602349,-0.1462048563173846
+1,All Population,3,YLDs (Years Lived with Disability),175,Burundi,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0212576296466699,0.0391566156194899,-0.0781033268997084
+1,All Population,3,YLDs (Years Lived with Disability),107,Barbados,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0622502232829314,0.1825664318807594,-0.0334766793218319
+1,All Population,3,YLDs (Years Lived with Disability),107,Barbados,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0523760270414431,0.1418028555654677,-0.0436119948985337
+1,All Population,3,YLDs (Years Lived with Disability),51,Poland,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0223750371424907,0.0773306482516865,-0.0251024881336552
+1,All Population,3,YLDs (Years Lived with Disability),51,Poland,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0707301915031103,0.1444524483095732,-4.77697189826e-05
+1,All Population,3,YLDs (Years Lived with Disability),35,Georgia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1005579519857636,0.2073808251618926,-0.0025940045914427
+1,All Population,3,YLDs (Years Lived with Disability),35,Georgia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0597632468179546,0.1585484845506044,-0.0235841549686233
+1,All Population,3,YLDs (Years Lived with Disability),147,Libya,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0890972408865646,0.2063589120189721,-0.0432267466023576
+1,All Population,3,YLDs (Years Lived with Disability),85,Israel,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0376528553866902,0.0454481520832471,-0.1254809591632287
+1,All Population,3,YLDs (Years Lived with Disability),85,Israel,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0352079476459359,0.1477585788390202,-0.051277663807351
+1,All Population,3,YLDs (Years Lived with Disability),119,Trinidad and Tobago,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0693039813818468,0.177784287226858,-0.0251388741240842
+1,All Population,3,YLDs (Years Lived with Disability),176,Comoros,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0363719470931585,0.1332606838680082,-0.0483144363884548
+1,All Population,3,YLDs (Years Lived with Disability),176,Comoros,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0633012970860842,0.1302417095823136,-0.0053714010630244
+1,All Population,3,YLDs (Years Lived with Disability),108,Belize,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0792277616260825,0.1996394656420018,-0.0226247559979484
+1,All Population,3,YLDs (Years Lived with Disability),108,Belize,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0717000376282569,0.1632229980732326,-0.0217665874953595
+1,All Population,3,YLDs (Years Lived with Disability),86,Italy,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0039298976448415,0.0465185942088363,-0.0531910831110013
+1,All Population,3,YLDs (Years Lived with Disability),86,Italy,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0777957720649982,0.1923134754239478,-0.0239600422451431
+1,All Population,3,YLDs (Years Lived with Disability),77,Cyprus,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0421909643014292,0.136462966427677,-0.0563392286554657
+1,All Population,3,YLDs (Years Lived with Disability),77,Cyprus,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1052492444863938,0.238834632030349,-0.004153980836265
+1,All Population,3,YLDs (Years Lived with Disability),177,Djibouti,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0371026822807402,0.1340855330028611,-0.0566841715602665
+1,All Population,3,YLDs (Years Lived with Disability),152,Saudi Arabia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0731698890242745,0.1775252394037773,-0.0145631119863916
+1,All Population,3,YLDs (Years Lived with Disability),152,Saudi Arabia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1479828135149132,0.2316337850442805,0.0684488915870031
+1,All Population,3,YLDs (Years Lived with Disability),87,Luxembourg,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0201702878590084,0.0569439707919792,-0.1014531753789717
+1,All Population,3,YLDs (Years Lived with Disability),130,Mexico,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0982253386979745,0.1649211713673904,0.036835473119832
+1,All Population,3,YLDs (Years Lived with Disability),130,Mexico,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0773477048036701,0.1533490636454406,-0.0072414074457304
+1,All Population,3,YLDs (Years Lived with Disability),147,Libya,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.3121106065568678,0.455663514536985,0.1710625803797096
+1,All Population,3,YLDs (Years Lived with Disability),36,Kazakhstan,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1380201620869796,0.2458750362789748,0.0351938265929486
+1,All Population,3,YLDs (Years Lived with Disability),36,Kazakhstan,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0668103929620033,0.1678157447548975,-0.0322606630831277
+1,All Population,3,YLDs (Years Lived with Disability),71,Australia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0899534259754986,0.0207420465478895,-0.1713319136750662
+1,All Population,3,YLDs (Years Lived with Disability),71,Australia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0198566051082191,0.1486074580006125,-0.1058295441949218
+1,All Population,3,YLDs (Years Lived with Disability),19,Timor-Leste,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.061640670337552,0.0254813604903546,-0.1389716479879539
+1,All Population,3,YLDs (Years Lived with Disability),19,Timor-Leste,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0212790320610561,0.0413865871739379,-0.0905817998292096
+1,All Population,3,YLDs (Years Lived with Disability),153,Syrian Arab Republic,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.016134992803138,0.1305621595737049,-0.0784560584980898
+1,All Population,3,YLDs (Years Lived with Disability),153,Syrian Arab Republic,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1628589077798179,0.2770645195803142,0.0589242620750051
+1,All Population,3,YLDs (Years Lived with Disability),132,Panama,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0444528631026168,0.1255981490410693,-0.0293337567694513
+1,All Population,3,YLDs (Years Lived with Disability),131,Nicaragua,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0579000858376694,0.1589550251834624,-0.0210115086019067
+1,All Population,3,YLDs (Years Lived with Disability),131,Nicaragua,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.086074705039501,0.1860739461126631,-0.0052764013847269
+1,All Population,3,YLDs (Years Lived with Disability),30,Vanuatu,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0621911870623766,0.1609873621454129,-0.0254441810498058
+1,All Population,3,YLDs (Years Lived with Disability),148,Morocco,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0204797604613929,0.111227757672626,-0.0724516825576411
+1,All Population,3,YLDs (Years Lived with Disability),148,Morocco,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1533465686198175,0.2191525515221457,0.0666459754220157
+1,All Population,3,YLDs (Years Lived with Disability),111,Dominican Republic,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1005548758571196,0.2140648890217138,-0.0046469128078796
+1,All Population,3,YLDs (Years Lived with Disability),111,Dominican Republic,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.061570979289048,0.1560944397543474,-0.0158552097551239
+1,All Population,3,YLDs (Years Lived with Disability),59,Latvia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0441808367635577,0.1256698039431265,-0.0309192761494881
+1,All Population,3,YLDs (Years Lived with Disability),171,Democratic Republic of the Congo,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0412784437409455,0.0469692147956888,-0.1254169016233584
+1,All Population,3,YLDs (Years Lived with Disability),171,Democratic Republic of the Congo,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0044507180582843,0.0459456468666206,-0.0612412346604983
+1,All Population,3,YLDs (Years Lived with Disability),154,Tunisia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1412870868542484,0.2707613246311331,0.0332573126390549
+1,All Population,3,YLDs (Years Lived with Disability),154,Tunisia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.2539543349350118,0.3634555332286429,0.1427814734787327
+1,All Population,3,YLDs (Years Lived with Disability),82,Greece,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0432687702248022,0.1412798591491713,-0.0476772355057908
+1,All Population,3,YLDs (Years Lived with Disability),82,Greece,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1036564781806282,0.2373212025402636,0.0023697910993501
+1,All Population,3,YLDs (Years Lived with Disability),87,Luxembourg,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0486057845887717,0.1804157532262932,-0.0509805447292434
+1,All Population,3,YLDs (Years Lived with Disability),164,Nepal,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0870089963000511,0.003828699594714,-0.1698068570538937
+1,All Population,3,YLDs (Years Lived with Disability),155,Türkiye,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1122152231038553,0.2492758668357991,-0.0085988785160405
+1,All Population,3,YLDs (Years Lived with Disability),155,Türkiye,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1835207413836156,0.2729404797790679,0.0979328609813783
+1,All Population,3,YLDs (Years Lived with Disability),172,Equatorial Guinea,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0497138645846773,0.0336403355108232,-0.127449638071321
+1,All Population,3,YLDs (Years Lived with Disability),172,Equatorial Guinea,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0031861058055721,0.0465412494691816,-0.0559144445807211
+1,All Population,3,YLDs (Years Lived with Disability),117,Saint Vincent and the Grenadines,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1031516072825765,0.2197486107402069,-0.0007274271209157
+1,All Population,3,YLDs (Years Lived with Disability),109,Cuba,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0771266515876515,0.170963985700155,-0.0134168864689029
+1,All Population,3,YLDs (Years Lived with Disability),109,Cuba,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0690544610807606,0.1552714005284784,-0.0170643423807679
+1,All Population,3,YLDs (Years Lived with Disability),160,Afghanistan,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0020783521847412,0.095774730987418,-0.1017645836686553
+1,All Population,3,YLDs (Years Lived with Disability),45,Bulgaria,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0627533374613262,0.1338161838874301,-0.0203045361560124
+1,All Population,3,YLDs (Years Lived with Disability),170,Congo,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0259801184940031,0.1124089196812165,-0.0548092674613275
+1,All Population,3,YLDs (Years Lived with Disability),170,Congo,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0517095564581298,0.1071441655668154,-0.0095237176883023
+1,All Population,3,YLDs (Years Lived with Disability),59,Latvia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0527296032794002,0.1424005717644475,-0.0309091909595343
+1,All Population,3,YLDs (Years Lived with Disability),149,Palestine,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.001024699455194,0.0876270759471568,-0.0814321939505047
+1,All Population,3,YLDs (Years Lived with Disability),132,Panama,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0326506147329636,0.1337386738378469,-0.0709846777269855
+1,All Population,3,YLDs (Years Lived with Disability),46,Croatia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0195530797858806,0.0760750678947776,-0.0937969358904261
+1,All Population,3,YLDs (Years Lived with Disability),46,Croatia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0425404562951748,0.1131588886210213,-0.0288847103982518
+1,All Population,3,YLDs (Years Lived with Disability),168,Angola,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0507639958620277,0.0258330006359384,-0.1229036101611987
+1,All Population,3,YLDs (Years Lived with Disability),194,Lesotho,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0631385531235076,0.0290027929444947,-0.140870293328166
+1,All Population,3,YLDs (Years Lived with Disability),139,Algeria,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0924690766663293,0.2334154349525253,-0.0137601943499909
+1,All Population,3,YLDs (Years Lived with Disability),139,Algeria,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.2851019337276776,0.3915713243192391,0.138495997158342
+1,All Population,3,YLDs (Years Lived with Disability),53,Serbia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0424741659042563,0.1327485766907417,-0.0313204218279942
+1,All Population,3,YLDs (Years Lived with Disability),53,Serbia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0336804968645913,0.1072786181937427,-0.0365855620566721
+1,All Population,3,YLDs (Years Lived with Disability),164,Nepal,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0786230321418056,0.1775652443060578,-0.0079236496350301
+1,All Population,3,YLDs (Years Lived with Disability),97,Argentina,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0234895589538693,0.056828070784461,-0.0909829251322195
+1,All Population,3,YLDs (Years Lived with Disability),97,Argentina,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0393073913037387,0.1676974827540748,-0.0717055862481943
+1,All Population,3,YLDs (Years Lived with Disability),156,United Arab Emirates,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.2232295682140184,0.4357178557267637,0.0460590078697207
+1,All Population,3,YLDs (Years Lived with Disability),179,Ethiopia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.006922450473626,0.0229366612445409,-0.0362660710562204
+1,All Population,3,YLDs (Years Lived with Disability),25,Micronesia (Federated States of),2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0748121269598444,0.1816041062754325,-0.0194330616240411
+1,All Population,3,YLDs (Years Lived with Disability),25,Micronesia (Federated States of),2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1025509641865634,0.1922327287055686,0.0217846852996281
+1,All Population,3,YLDs (Years Lived with Disability),162,Bhutan,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1717704840415114,0.3002121213126875,0.0434079071701332
+1,All Population,3,YLDs (Years Lived with Disability),145,Kuwait,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.07671259917616,0.178857717334566,-0.0435087820188534
+1,All Population,3,YLDs (Years Lived with Disability),145,Kuwait,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1849669563355882,0.3091815873470582,0.0808500754785212
+1,All Population,3,YLDs (Years Lived with Disability),165,Pakistan,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0980696578245322,0.1626385472525183,0.0351938935635363
+1,All Population,3,YLDs (Years Lived with Disability),165,Pakistan,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0142640738307882,0.0581643232584259,-0.0354552143126479
+1,All Population,3,YLDs (Years Lived with Disability),24,Marshall Islands,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0604931196838879,0.1690393323004155,-0.0309873619045981
+1,All Population,3,YLDs (Years Lived with Disability),24,Marshall Islands,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.124637718747658,0.2298969238476215,0.0120969583023622
+1,All Population,3,YLDs (Years Lived with Disability),69,Singapore,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0153807010353026,0.092588702936063,-0.1256608347650669
+1,All Population,3,YLDs (Years Lived with Disability),69,Singapore,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.143415327161331,0.3292909582965074,-0.009592795416817
+1,All Population,3,YLDs (Years Lived with Disability),127,El Salvador,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0636456093433929,0.1706489249590504,-0.0250070175236023
+1,All Population,3,YLDs (Years Lived with Disability),127,El Salvador,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0750167640425014,0.1550822641969554,-0.0110305748854859
+1,All Population,3,YLDs (Years Lived with Disability),143,Iraq,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0107634331181843,0.0841014098272809,-0.0658865146686912
+1,All Population,3,YLDs (Years Lived with Disability),143,Iraq,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.096387538089689,0.1588569267016679,0.0318558481457872
+1,All Population,3,YLDs (Years Lived with Disability),48,Hungary,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0085937087199468,0.1030572323664216,-0.0789225500214592
+1,All Population,3,YLDs (Years Lived with Disability),48,Hungary,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0524375942225215,0.1183634787539936,-0.0228842657522777
+1,All Population,3,YLDs (Years Lived with Disability),98,Chile,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0153643956814986,0.0965123482290688,-0.0609596782201206
+1,All Population,3,YLDs (Years Lived with Disability),98,Chile,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0739475329273526,0.211884876389374,-0.0431902751254088
+1,All Population,3,YLDs (Years Lived with Disability),13,Malaysia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0443486850030861,0.1444420116149289,-0.0508131830320242
+1,All Population,3,YLDs (Years Lived with Disability),13,Malaysia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1820391425168035,0.3464963109167721,0.0068231988515713
+1,All Population,3,YLDs (Years Lived with Disability),94,Switzerland,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.085677451253729,0.019258794075083,-0.1837234905772518
+1,All Population,3,YLDs (Years Lived with Disability),94,Switzerland,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0421507040404806,0.1624717492927515,-0.0619860263013032
+1,All Population,3,YLDs (Years Lived with Disability),184,Mozambique,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0819831071249322,-0.0025660043652761,-0.1667187094750265
+1,All Population,3,YLDs (Years Lived with Disability),184,Mozambique,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0805954198671611,-0.0009121894485064,-0.1371968002882816
+1,All Population,3,YLDs (Years Lived with Disability),105,Antigua and Barbuda,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0872475445726412,0.2018516875143603,-0.0129565419189088
+1,All Population,3,YLDs (Years Lived with Disability),105,Antigua and Barbuda,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0684445222750985,0.1691013627046593,-0.0164373582419363
+1,All Population,3,YLDs (Years Lived with Disability),160,Afghanistan,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0443300601483679,0.0377406536113293,-0.1108644435105834
+1,All Population,3,YLDs (Years Lived with Disability),177,Djibouti,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1468854108847486,0.2465607028906628,0.0479927506873353
+1,All Population,3,YLDs (Years Lived with Disability),41,Uzbekistan,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1592876069129372,0.2644885656226983,0.0580774151790213
+1,All Population,3,YLDs (Years Lived with Disability),41,Uzbekistan,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1281154991281616,0.2554516167453855,0.0097218272994304
+1,All Population,3,YLDs (Years Lived with Disability),122,Ecuador,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0261660606476101,0.0912311413985989,-0.1248497848523298
+1,All Population,3,YLDs (Years Lived with Disability),122,Ecuador,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0607502503461645,0.1406812816916911,-0.0268205061728837
+1,All Population,3,YLDs (Years Lived with Disability),150,Oman,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.059276652782292,0.1846586939008135,-0.0400069461872923
+1,All Population,3,YLDs (Years Lived with Disability),150,Oman,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.2022411114928794,0.2920725044090824,0.0913970785976155
+1,All Population,3,YLDs (Years Lived with Disability),173,Gabon,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0524465638111556,0.161113342799323,-0.0398362527575056
+1,All Population,3,YLDs (Years Lived with Disability),173,Gabon,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0857364154104884,0.1590017752708477,0.0136777720259932
+1,All Population,3,YLDs (Years Lived with Disability),182,Malawi,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0347261665229959,0.057605101406372,-0.119220786024844
+1,All Population,3,YLDs (Years Lived with Disability),182,Malawi,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0105024989240292,0.0629092141347905,-0.0792343441562032
+1,All Population,3,YLDs (Years Lived with Disability),181,Madagascar,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.084425464175218,-0.0121139167271515,-0.1569211278156146
+1,All Population,3,YLDs (Years Lived with Disability),181,Madagascar,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0075987055515099,0.0704074974496526,-0.0550937145684952
+1,All Population,3,YLDs (Years Lived with Disability),169,Central African Republic,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0282239003632182,0.0572677669963524,-0.1065819742892584
+1,All Population,3,YLDs (Years Lived with Disability),169,Central African Republic,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0048329277185897,0.0521097716747452,-0.058779639951265
+1,All Population,3,YLDs (Years Lived with Disability),93,Sweden,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.456108688841889,0.6532920827078821,0.2741054890789312
+1,All Population,3,YLDs (Years Lived with Disability),93,Sweden,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0107408702085946,0.1177945370788291,-0.0923704886646657
+1,All Population,3,YLDs (Years Lived with Disability),7,Democratic People's Republic of Korea,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0163268116158103,0.1176587296354262,-0.076449315817747
+1,All Population,3,YLDs (Years Lived with Disability),205,Côte d'Ivoire,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0022631755366904,0.0917397758184556,-0.0868970844257303
+1,All Population,3,YLDs (Years Lived with Disability),205,Côte d'Ivoire,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0371873478249691,0.0898710884768207,-0.0155925955421801
+1,All Population,3,YLDs (Years Lived with Disability),208,Guinea,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0528637340198333,-0.0038289802932269,-0.1003452679883292
+1,All Population,3,YLDs (Years Lived with Disability),200,Benin,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.058653746312042,0.0183177087418226,-0.1392070959989767
+1,All Population,3,YLDs (Years Lived with Disability),200,Benin,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0102378112015447,0.0360262883760871,-0.0614200608345653
+1,All Population,3,YLDs (Years Lived with Disability),187,Somalia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0432427160921097,0.0468359035905885,-0.1216537960292351
+1,All Population,3,YLDs (Years Lived with Disability),187,Somalia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0467039496831888,0.0158778905391432,-0.1073763833681478
+1,All Population,3,YLDs (Years Lived with Disability),88,Malta,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0108467582026714,0.0715385271803709,-0.0804764000032135
+1,All Population,3,YLDs (Years Lived with Disability),88,Malta,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0431654065317966,0.162939590522315,-0.0441914935344379
+1,All Population,3,YLDs (Years Lived with Disability),183,Mauritius,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0247809025119277,0.1459996011571614,-0.0837532716001343
+1,All Population,3,YLDs (Years Lived with Disability),183,Mauritius,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1406925414814668,0.2482025555741909,0.0350359162930654
+1,All Population,3,YLDs (Years Lived with Disability),116,Saint Lucia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1039148927616951,0.2297358671068362,-0.0273745726056053
+1,All Population,3,YLDs (Years Lived with Disability),116,Saint Lucia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1270877687037014,0.2657110343736026,-0.007328210899783
+1,All Population,3,YLDs (Years Lived with Disability),128,Guatemala,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0289458363505425,0.0621958520354378,-0.1110227512688651
+1,All Population,3,YLDs (Years Lived with Disability),128,Guatemala,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0423530704247591,0.1053127403630147,-0.0119970442455257
+1,All Population,3,YLDs (Years Lived with Disability),211,Mali,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0019009931592324,0.0921416526565886,-0.0796435701140041
+1,All Population,3,YLDs (Years Lived with Disability),211,Mali,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0477938514994351,0.0019621087863522,-0.0877259018679191
+1,All Population,3,YLDs (Years Lived with Disability),121,Bolivia (Plurinational State of),2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0567615831740237,0.1495269134704587,-0.0265674480951691
+1,All Population,3,YLDs (Years Lived with Disability),121,Bolivia (Plurinational State of),2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.052638151175617,0.118859516554427,-0.0320774724452614
+1,All Population,3,YLDs (Years Lived with Disability),8,Taiwan,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1394543115667148,0.2490842951370253,0.0486568935681498
+1,All Population,3,YLDs (Years Lived with Disability),8,Taiwan,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.2501551561535022,0.3842418072874308,0.1135401291057631
+1,All Population,3,YLDs (Years Lived with Disability),140,Bahrain,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0543213753430533,0.1623763157799074,-0.0398661773355811
+1,All Population,3,YLDs (Years Lived with Disability),140,Bahrain,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1868201865771816,0.3262963837541475,0.0602029282141877
+1,All Population,3,YLDs (Years Lived with Disability),186,Seychelles,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1266014533271026,0.2847125450030252,0.0074278051061878
+1,All Population,3,YLDs (Years Lived with Disability),186,Seychelles,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.2231449995726711,0.3620006473560685,0.0912973322158853
+1,All Population,3,YLDs (Years Lived with Disability),193,Botswana,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1678293446217333,0.2700514389710517,0.0506143525871613
+1,All Population,3,YLDs (Years Lived with Disability),54,Slovakia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0573821670999919,0.1534122291667324,-0.0375185400929372
+1,All Population,3,YLDs (Years Lived with Disability),54,Slovakia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0886503050125191,0.189679607876869,-0.0016563767665825
+1,All Population,3,YLDs (Years Lived with Disability),351,Guam,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0496360214196103,0.1415290840293527,-0.0413097713844514
+1,All Population,3,YLDs (Years Lived with Disability),99,Uruguay,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0770155488860912,0.1639067644961973,-0.003867959116329
+1,All Population,3,YLDs (Years Lived with Disability),217,Sierra Leone,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0753109965164752,0.0136688551874222,-0.1417005990143019
+1,All Population,3,YLDs (Years Lived with Disability),217,Sierra Leone,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0173638593071303,0.035086425852867,-0.0624079697742261
+1,All Population,3,YLDs (Years Lived with Disability),18,Thailand,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.2557333851957302,0.4353001402862256,0.1175383652373524
+1,All Population,3,YLDs (Years Lived with Disability),18,Thailand,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.2355252094748968,0.3773335689013081,0.092734478311895
+1,All Population,3,YLDs (Years Lived with Disability),30,Vanuatu,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0716072021607751,0.1428473620274171,0.0048621416675176
+1,All Population,3,YLDs (Years Lived with Disability),168,Angola,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0181214074499905,0.0672672807343417,-0.039451306592483
+1,All Population,3,YLDs (Years Lived with Disability),218,Togo,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0103416158147607,0.0682168999807021,-0.0891258710895474
+1,All Population,3,YLDs (Years Lived with Disability),218,Togo,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0763961466134503,0.1437836001294828,0.0117962445715438
+1,All Population,3,YLDs (Years Lived with Disability),178,Eritrea,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.036003477051589,0.134365249511152,-0.0489184999368575
+1,All Population,3,YLDs (Years Lived with Disability),178,Eritrea,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0306766088841735,0.0961525788037675,-0.0317707351936554
+1,All Population,3,YLDs (Years Lived with Disability),195,Namibia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0931279968857696,0.1778198410834286,0.0245130715197726
+1,All Population,3,YLDs (Years Lived with Disability),161,Bangladesh,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0310852093753369,0.0687270994660729,-0.117450135870073
+1,All Population,3,YLDs (Years Lived with Disability),161,Bangladesh,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.105791863685372,0.2192767312364377,0.0089647885234745
+1,All Population,3,YLDs (Years Lived with Disability),204,Chad,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.1355335046461916,-0.050000206998889,-0.2072581843464207
+1,All Population,3,YLDs (Years Lived with Disability),204,Chad,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0510073368758282,0.0013618814468147,-0.0933590923024594
+1,All Population,3,YLDs (Years Lived with Disability),213,Niger,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0141029670614826,0.0902962194476378,-0.0936793747014795
+1,All Population,3,YLDs (Years Lived with Disability),75,Austria,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0445813800349955,0.0420839979869663,-0.1364321968495566
+1,All Population,3,YLDs (Years Lived with Disability),75,Austria,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0615353976482791,0.1757829803004249,-0.0425671008206827
+1,All Population,3,YLDs (Years Lived with Disability),194,Lesotho,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0186543025125436,0.0382436098931933,-0.0679780915267234
+1,All Population,3,YLDs (Years Lived with Disability),179,Ethiopia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0690834920520704,-0.0300725879626321,-0.1086120296593957
+1,All Population,3,YLDs (Years Lived with Disability),151,Qatar,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0794614939617395,0.1931802189182591,-0.0147506551920889
+1,All Population,3,YLDs (Years Lived with Disability),151,Qatar,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1547400386131805,0.2257144399668595,0.0790571507671813
+1,All Population,3,YLDs (Years Lived with Disability),162,Bhutan,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1139261493127814,0.2231293535427632,0.0124075309824242
+1,All Population,3,YLDs (Years Lived with Disability),202,Cameroon,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0417295974501656,0.054675153271029,-0.1223982947346906
+1,All Population,3,YLDs (Years Lived with Disability),202,Cameroon,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0149050276198491,0.072702401815173,-0.0298266292231666
+1,All Population,3,YLDs (Years Lived with Disability),117,Saint Vincent and the Grenadines,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1147692514127579,0.2301040523112608,-0.0076596632175208
+1,All Population,3,YLDs (Years Lived with Disability),163,India,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.1212374222582718,-0.0807809059811699,-0.1522409095465811
+1,All Population,3,YLDs (Years Lived with Disability),163,India,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0440307961158415,0.0797692726454439,0.0045628110472106
+1,All Population,3,YLDs (Years Lived with Disability),298,American Samoa,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0723356327124994,0.2094863535755334,-0.0256541089466237
+1,All Population,3,YLDs (Years Lived with Disability),52,Romania,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0174308646535047,0.109732588174472,-0.072463062147813
+1,All Population,3,YLDs (Years Lived with Disability),52,Romania,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0783129566252643,0.1598832559696804,-0.0138345605405707
+1,All Population,3,YLDs (Years Lived with Disability),180,Kenya,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0204825353287543,0.0078831942981472,-0.048009938005408
+1,All Population,3,YLDs (Years Lived with Disability),180,Kenya,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0708359397434236,0.1082718272908836,0.0240269655743481
+1,All Population,3,YLDs (Years Lived with Disability),146,Lebanon,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0613258585018218,0.1712161061953271,-0.0391468725093376
+1,All Population,3,YLDs (Years Lived with Disability),146,Lebanon,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1610476619520085,0.248138744911341,0.0902154190739447
+1,All Population,3,YLDs (Years Lived with Disability),156,United Arab Emirates,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.4492959744321726,0.713945966961236,0.1873047428983849
+1,All Population,3,YLDs (Years Lived with Disability),320,Cook Islands,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1035700131495287,0.2274822777463666,0.0016312224467864
+1,All Population,3,YLDs (Years Lived with Disability),320,Cook Islands,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1284090709437932,0.2298194483844158,0.0307597241343086
+1,All Population,3,YLDs (Years Lived with Disability),110,Dominica,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0520879508843229,0.157569838714086,-0.0296767020719375
+1,All Population,3,YLDs (Years Lived with Disability),110,Dominica,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0630804694471866,0.1456648873864687,-0.035081292355356
+1,All Population,3,YLDs (Years Lived with Disability),369,Nauru,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.021414814546252,0.1225271826799278,-0.0647442592842292
+1,All Population,3,YLDs (Years Lived with Disability),369,Nauru,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.024345693491699,0.083153594390329,-0.0410067173129989
+1,All Population,3,YLDs (Years Lived with Disability),144,Jordan,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0439212862798452,0.1485070007053743,-0.0522664921331583
+1,All Population,3,YLDs (Years Lived with Disability),144,Jordan,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1687041110565648,0.2610979065043106,0.0713359879906645
+1,All Population,3,YLDs (Years Lived with Disability),99,Uruguay,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0389122508001138,0.1714769431975484,-0.0801580021115515
+1,All Population,3,YLDs (Years Lived with Disability),393,Saint Kitts and Nevis,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1159891184342341,0.2451467496919277,1.49582414471e-05
+1,All Population,3,YLDs (Years Lived with Disability),393,Saint Kitts and Nevis,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1219040575121681,0.2541334405014025,0.0038430936978915
+1,All Population,3,YLDs (Years Lived with Disability),189,United Republic of Tanzania,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0198172253681057,0.0591489165664293,-0.1010541304393181
+1,All Population,3,YLDs (Years Lived with Disability),189,United Republic of Tanzania,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0478023420846401,0.1122678968973991,-0.0219012258410424
+1,All Population,3,YLDs (Years Lived with Disability),206,Gambia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0203390751671124,0.0728365044132819,-0.1022381924937741
+1,All Population,3,YLDs (Years Lived with Disability),206,Gambia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0278299862041364,0.0831702960554026,-0.034423155539765
+1,All Population,3,YLDs (Years Lived with Disability),185,Rwanda,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0013555320557323,0.0934659756146537,-0.0842576741533026
+1,All Population,3,YLDs (Years Lived with Disability),185,Rwanda,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0713909413910248,0.1488994496705058,-0.0144744099693969
+1,All Population,3,YLDs (Years Lived with Disability),133,Venezuela (Bolivarian Republic of),2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0411400183766683,0.1431978538419779,-0.0618080379738623
+1,All Population,3,YLDs (Years Lived with Disability),133,Venezuela (Bolivarian Republic of),2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1124031244637703,0.2432324623644864,0.0070353325946674
+1,All Population,3,YLDs (Years Lived with Disability),215,Sao Tome and Principe,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0400497686790203,0.1455052614250665,-0.0469484480519841
+1,All Population,3,YLDs (Years Lived with Disability),215,Sao Tome and Principe,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0850795858745733,0.1459084832106315,0.025632792596961
+1,All Population,3,YLDs (Years Lived with Disability),374,Niue,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0221734130757874,0.1130657449994197,-0.0571858546791471
+1,All Population,3,YLDs (Years Lived with Disability),374,Niue,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0359689014273379,0.1030455762548218,-0.0256865028831402
+1,All Population,3,YLDs (Years Lived with Disability),367,Monaco,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0520309661088889,0.0285655463949422,-0.1298919551725263
+1,All Population,3,YLDs (Years Lived with Disability),367,Monaco,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0129933533423853,0.0957049104632705,-0.1090613856244006
+1,All Population,3,YLDs (Years Lived with Disability),76,Belgium,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0101939396991408,0.0694870259379065,-0.0881440574945062
+1,All Population,3,YLDs (Years Lived with Disability),7,Democratic People's Republic of Korea,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0904093023866139,0.1685184347209903,0.0154475449576597
+1,All Population,3,YLDs (Years Lived with Disability),413,Tokelau,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0530822774585461,0.1591046588248983,-0.0379106359707424
+1,All Population,3,YLDs (Years Lived with Disability),413,Tokelau,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0734070358550782,0.1525158502810298,-0.0062501010569662
+1,All Population,3,YLDs (Years Lived with Disability),196,South Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0107965489528929,0.0595610949028266,-0.036687891379772
+1,All Population,3,YLDs (Years Lived with Disability),196,South Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1020732827970046,0.158689609690262,0.032902329570202
+1,All Population,3,YLDs (Years Lived with Disability),123,Peru,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1077172420436967,0.2282773344719376,0.0151776739997811
+1,All Population,3,YLDs (Years Lived with Disability),123,Peru,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0710981170394356,0.1548544538795632,-0.0266587460359511
+1,All Population,3,YLDs (Years Lived with Disability),435,South Sudan,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0132735715146486,0.1163137906263838,-0.0853407012405024
+1,All Population,3,YLDs (Years Lived with Disability),435,South Sudan,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0868074817984252,0.1677541019914356,0.0101486622692436
+1,All Population,3,YLDs (Years Lived with Disability),197,Eswatini,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0465393838724631,0.1627885186065479,-0.0446544055421674
+1,All Population,3,YLDs (Years Lived with Disability),197,Eswatini,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0668070928991173,0.1371899685332336,-0.0030050314970667
+1,All Population,3,YLDs (Years Lived with Disability),351,Guam,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.095917649594184,0.1932872417306824,7.35053619258e-05
+1,All Population,3,YLDs (Years Lived with Disability),209,Guinea-Bissau,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0170763957603077,0.06714662749503,-0.1101255388086733
+1,All Population,3,YLDs (Years Lived with Disability),191,Zambia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1387859462873721,0.2433912115639824,0.0333067272567292
+1,All Population,3,YLDs (Years Lived with Disability),191,Zambia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0349323492393516,0.1105415959027346,-0.0395058507529388
+1,All Population,3,YLDs (Years Lived with Disability),422,United States Virgin Islands,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0266874772111405,0.1087043182900971,-0.0578294073894668
+1,All Population,3,YLDs (Years Lived with Disability),422,United States Virgin Islands,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.025423792220895,0.0734183857149387,-0.0295363287195879
+1,All Population,3,YLDs (Years Lived with Disability),198,Zimbabwe,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1710625839652668,0.2761595799697924,0.069912401316862
+1,All Population,3,YLDs (Years Lived with Disability),198,Zimbabwe,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1035368041136716,0.1869775748278287,0.0259532231063773
+1,All Population,3,YLDs (Years Lived with Disability),380,Palau,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1239093559926874,0.2316415512363372,0.0107912490016763
+1,All Population,3,YLDs (Years Lived with Disability),380,Palau,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1650686083400443,0.2692039528469954,0.0594123111119262
+1,All Population,3,YLDs (Years Lived with Disability),76,Belgium,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0276395164648632,0.1352203530492803,-0.0814187283447707
+1,All Population,3,YLDs (Years Lived with Disability),213,Niger,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0378396281055556,0.0133080827264259,-0.0829157845044143
+1,All Population,3,YLDs (Years Lived with Disability),195,Namibia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0913896112620551,0.185621613523227,-0.0134835222888135
+1,All Population,3,YLDs (Years Lived with Disability),416,Tuvalu,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0631741759215082,0.0227862397207826,-0.1485498132821285
+1,All Population,3,YLDs (Years Lived with Disability),416,Tuvalu,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.084825300833581,-0.0160385450328958,-0.1559047144326004
+1,All Population,3,YLDs (Years Lived with Disability),212,Mauritania,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0400145860024681,0.0444643917383059,-0.1237243176265372
+1,All Population,3,YLDs (Years Lived with Disability),212,Mauritania,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0005596033921634,0.0459142328330571,-0.0428947656300802
+1,All Population,3,YLDs (Years Lived with Disability),209,Guinea-Bissau,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0128876821173322,0.0591589891701451,-0.0374746919336134
+1,All Population,3,YLDs (Years Lived with Disability),522,Sudan,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0067015595470369,0.1014255451998815,-0.0654120906524749
+1,All Population,3,YLDs (Years Lived with Disability),522,Sudan,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0384987769593551,0.0873752565479478,-0.011231936990116
+1,All Population,3,YLDs (Years Lived with Disability),157,Yemen,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0256780741018508,0.0729656083992729,-0.0930115547861028
+1,All Population,3,YLDs (Years Lived with Disability),157,Yemen,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0575215347660172,0.1131253325088235,-0.0037899519943864
+1,All Population,3,YLDs (Years Lived with Disability),201,Burkina Faso,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.009424319289717,0.0839906784123279,-0.0842543667702075
+1,All Population,3,YLDs (Years Lived with Disability),201,Burkina Faso,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0214038484455608,0.0223256317496297,-0.0704282492971674
+1,All Population,3,YLDs (Years Lived with Disability),396,San Marino,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0225895328497448,0.1231944487915865,-0.0510861907401548
+1,All Population,3,YLDs (Years Lived with Disability),396,San Marino,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1156042557788977,0.2567509263853338,-0.0026520842249591
+1,All Population,3,YLDs (Years Lived with Disability),216,Senegal,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0037383588546921,0.0953328886935705,-0.0839727821759556
+1,All Population,3,YLDs (Years Lived with Disability),216,Senegal,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0266141875641621,0.0703076843768563,-0.0193979615130172
+1,All Population,3,YLDs (Years Lived with Disability),207,Ghana,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0538448390480649,0.032550707128603,-0.1424455790065693
+1,All Population,3,YLDs (Years Lived with Disability),207,Ghana,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0418404480932349,0.0955876797456684,-0.0106361544510632
+1,All Population,3,YLDs (Years Lived with Disability),298,American Samoa,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1253745259712819,0.2482863134169538,0.0168183017019288
+1,All Population,3,YLDs (Years Lived with Disability),203,Cabo Verde,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0970411134158521,0.2070678206938668,-0.0056907915186091
+1,All Population,3,YLDs (Years Lived with Disability),203,Cabo Verde,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1912419616671469,0.3011660010060277,0.0657494213829684
+1,All Population,3,YLDs (Years Lived with Disability),190,Uganda,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0310931111574029,0.0688427417098071,-0.1020815324482947
+1,All Population,3,YLDs (Years Lived with Disability),349,Greenland,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.01339312847628,0.0773169605192798,-0.0966052307556683
+1,All Population,3,YLDs (Years Lived with Disability),349,Greenland,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0232303257250749,0.1470913984776641,-0.0866028266064921
+1,All Population,3,YLDs (Years Lived with Disability),193,Botswana,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1266699332664333,0.24617257312111,0.0212144597939188
+1,All Population,3,YLDs (Years Lived with Disability),214,Nigeria,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0346562373546627,-0.0141869923296862,-0.0569515477384841
+1,All Population,3,YLDs (Years Lived with Disability),214,Nigeria,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0225641306141197,0.0465146645985215,-0.0026552423995798
+1,All Population,3,YLDs (Years Lived with Disability),376,Northern Mariana Islands,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1198472757873736,0.2854531148255822,-0.0155092799200255
+1,All Population,3,YLDs (Years Lived with Disability),376,Northern Mariana Islands,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.2103326308720721,0.4259001395808458,0.0420888238121088
+1,All Population,3,YLDs (Years Lived with Disability),208,Guinea,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.060239417454444,0.029961317016377,-0.1393212225197498
+1,All Population,3,YLDs (Years Lived with Disability),210,Liberia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0178332512038935,0.0995015590687071,-0.0706036457994534
+1,All Population,3,YLDs (Years Lived with Disability),210,Liberia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0648598491212722,0.1323135022482735,0.0027825759394464
+1,All Population,3,YLDs (Years Lived with Disability),190,Uganda,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0282238711923293,0.1078044916998269,-0.0381929491912067
+1,All Population,3,YLDs (Years Lived with Disability),385,Puerto Rico,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0495907930000464,0.1451509157887919,-0.03177691581279
+1,All Population,3,YLDs (Years Lived with Disability),385,Puerto Rico,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0439975798204489,0.1147922504877526,-0.0275525767756625
+1,All Population,3,YLDs (Years Lived with Disability),305,Bermuda,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0534555998607369,0.1713292319028941,-0.04898200151408
+1,All Population,3,YLDs (Years Lived with Disability),305,Bermuda,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0393920901384566,0.1278933653481311,-0.0449736993572424
+1,All Population,6,Incidence,43,Albania,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1077911938880791,0.2038622882690354,0.0325452447431874
+1,All Population,6,Incidence,43,Albania,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0645236309791537,0.2139117528142942,-0.0338415587839856
+1,All Population,6,Incidence,50,Montenegro,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0671528082706335,0.1385564028053426,6.30144066114e-05
+1,All Population,6,Incidence,50,Montenegro,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0365248675245397,0.1227396803920091,-0.0332405709317205
+1,All Population,6,Incidence,23,Kiribati,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0470077981533837,0.1097799714552552,-0.0236062815882953
+1,All Population,6,Incidence,23,Kiribati,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0238654279669028,0.0552049829791775,-0.0087700318673143
+1,All Population,6,Incidence,36,Kazakhstan,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1209122810333028,0.2178858725581799,0.0359984200672467
+1,All Population,6,Incidence,30,Vanuatu,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0515423397383403,0.1177997255725144,-0.0044348423214913
+1,All Population,6,Incidence,30,Vanuatu,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0503525717210953,0.1121921018406476,0.0046796031998355
+1,All Population,6,Incidence,16,Philippines,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0108285571760311,0.0166039937573904,-0.0347180105491387
+1,All Population,6,Incidence,16,Philippines,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0560323291551978,0.1079053630525497,0.0148145107852277
+1,All Population,6,Incidence,36,Kazakhstan,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.043589888011336,0.1446598009169661,-0.0320584843310702
+1,All Population,6,Incidence,89,Netherlands,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0471851721406968,0.0250522637608835,-0.1107255770543291
+1,All Population,6,Incidence,89,Netherlands,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0023217340499734,0.0810458352141533,-0.0741487266970647
+1,All Population,6,Incidence,11,Indonesia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0776820594963515,0.1280738456351226,0.0257666443798111
+1,All Population,6,Incidence,11,Indonesia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1191057504506889,0.2191716321117645,0.0436987113045275
+1,All Population,6,Incidence,57,Belarus,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1099306159671029,0.1881269923079492,0.0346947758430286
+1,All Population,6,Incidence,57,Belarus,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0573480820864302,0.1713081835678656,-0.0331520801484066
+1,All Population,6,Incidence,51,Poland,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0250677150004939,0.0817460937473921,-0.0166595417400801
+1,All Population,6,Incidence,51,Poland,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0476083734362507,0.1433144922760129,-0.0295215155013163
+1,All Population,6,Incidence,83,Iceland,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0339305241816437,0.0362376397325994,-0.0910267721976354
+1,All Population,6,Incidence,44,Bosnia and Herzegovina,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1506609058786644,0.2550437458037656,0.062936974523325
+1,All Population,6,Incidence,44,Bosnia and Herzegovina,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0546028001252794,0.1777725725451736,-0.0443773951655619
+1,All Population,6,Incidence,76,Belgium,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0112311801291832,0.0651793419017798,-0.0774638889239755
+1,All Population,6,Incidence,76,Belgium,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0211104669497386,0.1078314266741083,-0.0552340568214064
+1,All Population,6,Incidence,12,Lao People's Democratic Republic,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0316817106138338,0.1023023993970495,-0.0444113397766191
+1,All Population,6,Incidence,83,Iceland,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0347319745759919,0.1188332224639107,-0.0491513562321906
+1,All Population,6,Incidence,90,Norway,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0407894379788265,-0.0158221966395207,-0.0605814114709745
+1,All Population,6,Incidence,90,Norway,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1154793661411803,0.208468133673366,0.0216171352514192
+1,All Population,6,Incidence,12,Lao People's Democratic Republic,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0665596480982059,0.116661269415684,0.0104127388263099
+1,All Population,6,Incidence,37,Kyrgyzstan,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0670536370332091,0.1355684309452353,-0.0202873579854348
+1,All Population,6,Incidence,37,Kyrgyzstan,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0433677696188555,0.1465285744658744,-0.0221632174957046
+1,All Population,6,Incidence,58,Estonia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0789177169077923,0.1655723370996628,0.0080984250383392
+1,All Population,6,Incidence,58,Estonia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0242693827003172,0.0777488962740072,-0.0194557905440521
+1,All Population,6,Incidence,18,Thailand,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.2183636696871987,0.3759310593651048,0.1004568302434414
+1,All Population,6,Incidence,18,Thailand,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1674031427453647,0.331566602796728,0.037900776134815
+1,All Population,6,Incidence,71,Australia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0772973654319406,-0.0201986449371641,-0.1266630287141962
+1,All Population,6,Incidence,97,Argentina,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0303222820527282,0.0388128090153358,-0.0932817638404176
+1,All Population,6,Incidence,97,Argentina,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0163702046222208,0.1071902342679141,-0.0573272323766837
+1,All Population,6,Incidence,19,Timor-Leste,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0644748967946888,-0.0125708801380388,-0.1176952766626942
+1,All Population,6,Incidence,19,Timor-Leste,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0206173521788283,-0.0021598948088277,-0.0340305300377151
+1,All Population,6,Incidence,143,Iraq,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0147700300929191,0.0789295963600795,-0.0392715856260472
+1,All Population,6,Incidence,75,Austria,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0490626867755903,0.0170814753767262,-0.1118794387656661
+1,All Population,6,Incidence,75,Austria,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0501684434396441,0.1653275265882927,-0.0501008338098644
+1,All Population,6,Incidence,117,Saint Vincent and the Grenadines,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1005381629475519,0.1977440611525182,-0.0011234309501379
+1,All Population,6,Incidence,25,Micronesia (Federated States of),2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0685305952006885,0.1575411194088354,0.0017969147025934
+1,All Population,6,Incidence,143,Iraq,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0577066805315305,0.1140527682231024,0.0109912341428517
+1,All Population,6,Incidence,136,Paraguay,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0460997793204557,0.1164090809442338,-0.0249223345152406
+1,All Population,6,Incidence,136,Paraguay,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0114334590007081,0.0764484302355605,-0.0362251318584413
+1,All Population,6,Incidence,150,Oman,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0597719523666176,0.1395166595802102,-0.0138150089281087
+1,All Population,6,Incidence,150,Oman,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1423134314426053,0.2519305106204992,0.0441566370726145
+1,All Population,6,Incidence,156,United Arab Emirates,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.2001714720724627,0.397455027702732,0.0262682403186978
+1,All Population,6,Incidence,79,Finland,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0534053413304098,-0.0003430970170886,-0.1071094018380278
+1,All Population,6,Incidence,79,Finland,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.007646859548895,0.0747002297571139,-0.075175823413475
+1,All Population,6,Incidence,110,Dominica,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0522096980420872,0.121691498299496,-0.0314817080875096
+1,All Population,6,Incidence,111,Dominican Republic,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0919689208613807,0.1759583457904853,0.0120044083613479
+1,All Population,6,Incidence,111,Dominican Republic,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0242246995206996,0.1149450745837774,-0.0473690937909871
+1,All Population,6,Incidence,24,Marshall Islands,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0579605012801103,0.1357934281948958,-0.0183966189267427
+1,All Population,6,Incidence,157,Yemen,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0098851000959491,0.0533380978339858,-0.0750085310946556
+1,All Population,6,Incidence,157,Yemen,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0359495346557395,0.0808543611666321,0.0012202963713391
+1,All Population,6,Incidence,84,Ireland,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0245125238741563,0.0916441477842709,-0.0336609748544805
+1,All Population,6,Incidence,71,Australia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0213141577260882,0.1043489560922033,-0.0712595279914161
+1,All Population,6,Incidence,77,Cyprus,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0316281389931599,0.1071397252630794,-0.0395529679103159
+1,All Population,6,Incidence,77,Cyprus,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0821062579543965,0.1901436816251561,-0.0394813539364994
+1,All Population,6,Incidence,10,Cambodia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0096192213163334,0.0718005314401281,-0.0588241531985619
+1,All Population,6,Incidence,10,Cambodia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0839848614118255,0.1573880617292916,0.0201873507981879
+1,All Population,6,Incidence,17,Sri Lanka,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0649387808656142,0.1425554401165998,-0.0072873519748619
+1,All Population,6,Incidence,17,Sri Lanka,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0805327969345157,0.1632899994228487,0.0165739679076103
+1,All Population,6,Incidence,63,Ukraine,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0645842182454979,0.1581436958607632,-0.0079149692937633
+1,All Population,6,Incidence,63,Ukraine,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0702021626064461,0.1853198189104066,-0.0210830899330367
+1,All Population,6,Incidence,91,Portugal,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0138304558607597,0.0864689054215807,-0.0511707470566727
+1,All Population,6,Incidence,91,Portugal,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0669423512408675,0.1877843883196668,-0.0294825197919186
+1,All Population,6,Incidence,45,Bulgaria,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0514342033500465,0.127483600084312,-0.0174437278298931
+1,All Population,6,Incidence,45,Bulgaria,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.034468967874814,0.1123410307653668,-0.0307830769715853
+1,All Population,6,Incidence,72,New Zealand,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0469488706692366,0.0019420701438244,-0.0885512388515599
+1,All Population,6,Incidence,86,Italy,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0002971965509808,0.0471957133518172,-0.043231092230624
+1,All Population,6,Incidence,86,Italy,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0503649882078882,0.1760277123331136,-0.053615665185098
+1,All Population,6,Incidence,29,Tonga,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0204826527396324,0.0975317520349292,-0.0502810695358624
+1,All Population,6,Incidence,29,Tonga,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0495709344316206,0.0955538498631754,0.0113582986393627
+1,All Population,6,Incidence,92,Spain,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0447085820810943,0.1685488966239146,-0.0602020165803134
+1,All Population,6,Incidence,92,Spain,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.1686640084002739,0.011726208364296,-0.3251585676994775
+1,All Population,6,Incidence,6,China,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.2087922793162102,-0.150020009184683,-0.2635858881093432
+1,All Population,6,Incidence,6,China,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1355180182753194,0.3392884063693848,-0.00492218213608
+1,All Population,6,Incidence,22,Fiji,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0214354527200672,0.092519465565608,-0.0473314042039962
+1,All Population,6,Incidence,22,Fiji,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0568391599743676,0.1220994987342195,0.0061031215178898
+1,All Population,6,Incidence,112,Grenada,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.099727717282461,0.1922764561342758,0.0099979888344165
+1,All Population,6,Incidence,112,Grenada,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0424890229119004,0.1710266290150468,-0.06834630640516
+1,All Population,6,Incidence,78,Denmark,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.1232910780985282,0.0068984492947656,-0.239703354353268
+1,All Population,6,Incidence,78,Denmark,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0184964060593848,0.0507926130566806,-0.0957456224874603
+1,All Population,6,Incidence,82,Greece,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0317472337290404,0.1087825113713254,-0.0432851719774556
+1,All Population,6,Incidence,82,Greece,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0696467799542554,0.220089428652315,-0.0609275473386279
+1,All Population,6,Incidence,38,Mongolia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1544948457925919,0.2579012241807936,0.0484599537987621
+1,All Population,6,Incidence,38,Mongolia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0858249458385564,0.2539685739495724,-0.0307289180931129
+1,All Population,6,Incidence,149,Palestine,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0106437854465321,0.0778909974324725,-0.0449477272156639
+1,All Population,6,Incidence,149,Palestine,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0605174545830084,0.1098552424181647,0.0111519916426417
+1,All Population,6,Incidence,107,Barbados,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0595808468238815,0.1487792848800092,-0.0328190872835976
+1,All Population,6,Incidence,163,India,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.1071650647675747,-0.0727375741417809,-0.1362908179252578
+1,All Population,6,Incidence,24,Marshall Islands,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0910992656620423,0.2129936617094321,0.00278086494791
+1,All Population,6,Incidence,164,Nepal,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0625345254621519,0.0048385734124891,-0.1302817833790334
+1,All Population,6,Incidence,164,Nepal,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0457845483718197,0.0902477275485675,0.0054268114288519
+1,All Population,6,Incidence,142,Iran (Islamic Republic of),2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0447659483947427,0.1320111545258906,-0.0330641244230223
+1,All Population,6,Incidence,142,Iran (Islamic Republic of),2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.2313641159800555,0.4113594302615936,0.0841948582147025
+1,All Population,6,Incidence,59,Latvia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0510279598402452,0.1245270732514433,-0.0188333612260595
+1,All Population,6,Incidence,27,Samoa,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0357341593746733,0.1079561610555118,-0.0229676227490476
+1,All Population,6,Incidence,27,Samoa,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0837768757368679,0.1610931072942461,0.0274764140436117
+1,All Population,6,Incidence,26,Papua New Guinea,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0531081254101441,0.1326014415480802,-0.0127830191866708
+1,All Population,6,Incidence,26,Papua New Guinea,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0558400291434318,0.1045162244461188,0.0160095707091869
+1,All Population,6,Incidence,118,Suriname,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0797553103992134,0.1665402110577138,-0.0029489090143344
+1,All Population,6,Incidence,118,Suriname,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.02937126175893,0.1205555819186454,-0.0421085407883384
+1,All Population,6,Incidence,105,Antigua and Barbuda,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0812425215573973,0.1576200024996751,0.0098883372092949
+1,All Population,6,Incidence,105,Antigua and Barbuda,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0334659370799429,0.1384085242148332,-0.0329230899205449
+1,All Population,6,Incidence,93,Sweden,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.4830474861149905,0.6427916267276899,0.3355862234947728
+1,All Population,6,Incidence,93,Sweden,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0048665513918865,0.0840212446116599,-0.0603676903076114
+1,All Population,6,Incidence,156,United Arab Emirates,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.302878211063274,0.6750691413346019,0.002194326784283
+1,All Population,6,Incidence,171,Democratic Republic of the Congo,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.053687707822406,0.0102719370123842,-0.1138946893895046
+1,All Population,6,Incidence,171,Democratic Republic of the Congo,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0155199617795005,-0.0058286616012638,-0.0243281171394533
+1,All Population,6,Incidence,47,Czechia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0402279633411283,0.1222314175862937,-0.0265337224125175
+1,All Population,6,Incidence,47,Czechia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.025868333396203,0.0889895496339721,-0.0252080662065993
+1,All Population,6,Incidence,54,Slovakia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0603063706408123,0.1364920628007869,-0.01301989053454
+1,All Population,6,Incidence,54,Slovakia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0528297873355802,0.1532670868983397,-0.0251656526457495
+1,All Population,6,Incidence,110,Dominica,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0274771766124306,0.1096418179657468,-0.0568845558532687
+1,All Population,6,Incidence,84,Ireland,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0740554261434743,0.1825946990091926,-0.0204394495229288
+1,All Population,6,Incidence,25,Micronesia (Federated States of),2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0758260780895321,0.1597083177720206,0.0100364528384719
+1,All Population,6,Incidence,125,Colombia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.046044288030634,0.1140294929189938,-0.0188118920956365
+1,All Population,6,Incidence,125,Colombia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0234619980834798,0.1122111744100867,-0.0476283816854585
+1,All Population,6,Incidence,72,New Zealand,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0245822803431164,0.0901647203991461,-0.0376639330267007
+1,All Population,6,Incidence,162,Bhutan,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0966670619115727,0.1695171193521911,0.013897911894472
+1,All Population,6,Incidence,162,Bhutan,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1350822829990176,0.2494228804962527,0.037172612779998
+1,All Population,6,Incidence,85,Israel,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0402100057203963,0.0219901791467416,-0.0993778027365029
+1,All Population,6,Incidence,85,Israel,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0120991628987015,0.0962108550928058,-0.0742875654021806
+1,All Population,6,Incidence,39,Tajikistan,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0678414240480587,0.1474699087601691,-0.0050718182175719
+1,All Population,6,Incidence,39,Tajikistan,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0435865396368154,0.1475439479846288,-0.0215463974137517
+1,All Population,6,Incidence,130,Mexico,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0917582018802781,0.1496822933302523,0.0359995066946384
+1,All Population,6,Incidence,130,Mexico,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0405742256289731,0.1545950683974791,-0.0412906335429333
+1,All Population,6,Incidence,116,Saint Lucia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0970212064548359,0.1998036074019183,0.0040927893118057
+1,All Population,6,Incidence,116,Saint Lucia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0580652103905801,0.2237641344433918,-0.0640167418519442
+1,All Population,6,Incidence,123,Peru,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0947961690798116,0.1708387747229079,0.0267883432685819
+1,All Population,6,Incidence,123,Peru,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0281893292902546,0.1281516861199059,-0.0511399929883964
+1,All Population,6,Incidence,98,Chile,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0051621734415923,0.0774857199889118,-0.0533389213408418
+1,All Population,6,Incidence,98,Chile,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.038811694374112,0.1439147607424043,-0.0394218236218967
+1,All Population,6,Incidence,41,Uzbekistan,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.141376782095038,0.2331405198012186,0.0408851841773535
+1,All Population,6,Incidence,13,Malaysia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0412542780602429,0.1315783625166856,-0.041823615971015
+1,All Population,6,Incidence,46,Croatia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0019470220279435,0.0765116722062411,-0.060450647167255
+1,All Population,6,Incidence,46,Croatia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0256433909209798,0.101486061110158,-0.0359513683684959
+1,All Population,6,Incidence,99,Uruguay,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0439391347619231,0.1096066013719622,-0.0170546283778229
+1,All Population,6,Incidence,99,Uruguay,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0180369870329415,0.1160141042224899,-0.0612512371356422
+1,All Population,6,Incidence,66,Brunei Darussalam,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0238277258380398,0.0597581893503188,-0.0936648973052366
+1,All Population,6,Incidence,66,Brunei Darussalam,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0549340058758799,0.2289716660140113,-0.0737341778361428
+1,All Population,6,Incidence,40,Turkmenistan,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0873132737026016,0.1816329352535836,0.001490799350151
+1,All Population,6,Incidence,40,Turkmenistan,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.054368889381802,0.1796722123502788,-0.0228583020047283
+1,All Population,6,Incidence,132,Panama,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0247274733708405,0.0947956017318182,-0.0466269254175926
+1,All Population,6,Incidence,132,Panama,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0160799348042296,0.0980400374682664,-0.0457425619034386
+1,All Population,6,Incidence,33,Armenia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1348493588909767,0.244093549245458,0.049101855038285
+1,All Population,6,Incidence,33,Armenia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0661771147676603,0.2238827197668938,-0.0399740039229788
+1,All Population,6,Incidence,131,Nicaragua,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0412705279330873,0.1083260197472622,-0.041795675694505
+1,All Population,6,Incidence,178,Eritrea,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0106911679651725,0.0670476320879084,-0.0466323561780729
+1,All Population,6,Incidence,131,Nicaragua,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0344537547411556,0.1427775891006446,-0.0636106506556391
+1,All Population,6,Incidence,87,Luxembourg,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0186706930959256,0.0471085151248448,-0.0700620953958939
+1,All Population,6,Incidence,52,Romania,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0300023995014719,0.1056269441842229,-0.0358482527225868
+1,All Population,6,Incidence,52,Romania,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0433304447042619,0.1487716468802594,-0.0381084475385218
+1,All Population,6,Incidence,94,Switzerland,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0587575671484722,0.0135919070371563,-0.1239811043706617
+1,All Population,6,Incidence,144,Jordan,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0566138754110061,0.1344653958796869,-0.0128345696953702
+1,All Population,6,Incidence,144,Jordan,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1156894524319009,0.2153263080636172,0.035990465586189
+1,All Population,6,Incidence,117,Saint Vincent and the Grenadines,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.047624875290532,0.2032628142243177,-0.0569890617587464
+1,All Population,6,Incidence,163,India,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0325013224108354,0.0725786199623405,0.0028343791467802
+1,All Population,6,Incidence,55,Slovenia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.066918539959139,0.1508771847799817,-0.0070114298649278
+1,All Population,6,Incidence,145,Kuwait,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0763793499509959,0.1654591150262904,-0.0162149976665225
+1,All Population,6,Incidence,145,Kuwait,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1101474700255552,0.2677734309284712,-0.0051189593713947
+1,All Population,6,Incidence,48,Hungary,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0158610678704802,0.0812346437388056,-0.0435849740282634
+1,All Population,6,Incidence,176,Comoros,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.02413710427342,0.0941909882431313,-0.0399009898013561
+1,All Population,6,Incidence,176,Comoros,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.044412790678265,0.0822757217423464,0.0107389220860083
+1,All Population,6,Incidence,170,Congo,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0215171963354607,0.0896922835039945,-0.0427471138339901
+1,All Population,6,Incidence,170,Congo,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0353861236324498,0.0737226406268384,0.0001352266481319
+1,All Population,6,Incidence,15,Myanmar,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0732312069300579,0.1499908957976467,0.0016274448107378
+1,All Population,6,Incidence,15,Myanmar,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0923623079637358,0.1785244999359923,0.027141494905015
+1,All Population,6,Incidence,101,Canada,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.060574524246899,-0.0005063555136355,-0.112204622103772
+1,All Population,6,Incidence,101,Canada,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0152248254725225,0.1118573293033665,-0.0604135021914782
+1,All Population,6,Incidence,8,Taiwan,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1201060180981587,0.2922345613433998,-0.0279258408879002
+1,All Population,6,Incidence,8,Taiwan,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1845153093243011,0.3862719135267609,0.0272276717896956
+1,All Population,6,Incidence,177,Djibouti,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0307672038584161,0.1115088590319366,-0.0454571364268372
+1,All Population,6,Incidence,177,Djibouti,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.114693508508998,0.1974009227989721,0.0302126688966457
+1,All Population,6,Incidence,211,Mali,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0098056611962766,0.0473631875322398,-0.0821337017356734
+1,All Population,6,Incidence,211,Mali,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0401863341422822,-0.0265150940217896,-0.0594789873440006
+1,All Population,6,Incidence,193,Botswana,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1226066194462317,0.2068474324422782,0.0456651246909866
+1,All Population,6,Incidence,193,Botswana,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1291940518645837,0.2517585209681849,0.0282334447081341
+1,All Population,6,Incidence,169,Central African Republic,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0279314546934289,0.0300854200624861,-0.0834608099880059
+1,All Population,6,Incidence,169,Central African Republic,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0075118682085669,0.0146790642961021,-0.032681111383719
+1,All Population,6,Incidence,61,Republic of Moldova,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0987222521229533,0.1871964147514058,0.0081784646744646
+1,All Population,6,Incidence,61,Republic of Moldova,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0599570661608664,0.1790917965521317,-0.0295877682359112
+1,All Population,6,Incidence,74,Andorra,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0281008670952442,0.1079552938148294,-0.0565721316139014
+1,All Population,6,Incidence,74,Andorra,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.080301876694515,0.2339365966671503,-0.0348103635811392
+1,All Population,6,Incidence,204,Chad,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.1175552806489923,-0.063017644137294,-0.1703203760362669
+1,All Population,6,Incidence,204,Chad,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0421022601891069,-0.016231369180523,-0.0629336439508535
+1,All Population,6,Incidence,106,Bahamas,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0567714727426647,0.1484936289012059,-0.0141560027765529
+1,All Population,6,Incidence,106,Bahamas,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0258596008011872,0.1191647781294893,-0.03471879084765
+1,All Population,6,Incidence,151,Qatar,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0734868733534171,0.1580413616647882,-0.0116046200780655
+1,All Population,6,Incidence,151,Qatar,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1062433224345572,0.1983562043690794,0.0401860373339686
+1,All Population,6,Incidence,67,Japan,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0560269952071042,-0.0295985994058394,-0.0812299079434356
+1,All Population,6,Incidence,67,Japan,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0123535984345914,0.0883460025807626,-0.0554804049291059
+1,All Population,6,Incidence,59,Latvia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.028617124569185,0.09146389704437,-0.0321715658765906
+1,All Population,6,Incidence,53,Serbia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0424239916622978,0.0998470742845827,-0.0188372591635467
+1,All Population,6,Incidence,53,Serbia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0224677904939543,0.0788601600697832,-0.0252178452092272
+1,All Population,6,Incidence,119,Trinidad and Tobago,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0777626413112512,0.1660097632943291,-0.0057491161287713
+1,All Population,6,Incidence,185,Rwanda,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0065436905434861,0.0563895890300775,-0.0641348828324012
+1,All Population,6,Incidence,185,Rwanda,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0492989876903364,0.1158559802407187,0.0019308385554263
+1,All Population,6,Incidence,80,France,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0025709668441186,0.0696501054526191,-0.0709706865042969
+1,All Population,6,Incidence,80,France,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0232165298036069,0.138306956187646,-0.0676176890284109
+1,All Population,6,Incidence,210,Liberia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0004046082728829,0.0635387452125135,-0.0601538172608258
+1,All Population,6,Incidence,152,Saudi Arabia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0761145325382003,0.1656298319401959,0.0014396539782689
+1,All Population,6,Incidence,152,Saudi Arabia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1102125662903436,0.1849789777451879,0.0240070887897896
+1,All Population,6,Incidence,197,Eswatini,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0533707983402166,0.1277930051974638,-0.0259724661273674
+1,All Population,6,Incidence,197,Eswatini,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0639202490658921,0.1260017952189527,0.0061111281980942
+1,All Population,6,Incidence,183,Mauritius,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0307033203018517,0.1232597932686592,-0.0536895068709681
+1,All Population,6,Incidence,183,Mauritius,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1033257974578164,0.2226184365173561,0.0145341119941079
+1,All Population,6,Incidence,155,Türkiye,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0938613510488804,0.2149700342163934,-0.0025482983427363
+1,All Population,6,Incidence,155,Türkiye,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1158789574675689,0.2353652090889743,0.0263990821031021
+1,All Population,6,Incidence,191,Zambia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1031486097844475,0.1914316383231543,0.0269882250423043
+1,All Population,6,Incidence,198,Zimbabwe,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1372243368056088,0.2122891494224374,0.0612848807026931
+1,All Population,6,Incidence,198,Zimbabwe,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0744904776768522,0.1530690067217687,0.0164258872352203
+1,All Population,6,Incidence,191,Zambia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0297587578061337,0.0614832670790718,-0.0090490532780403
+1,All Population,6,Incidence,184,Mozambique,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.073464032200671,-0.0039568396748311,-0.1266447168334089
+1,All Population,6,Incidence,184,Mozambique,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0587268474562634,-0.0278933863624288,-0.0905500393042289
+1,All Population,6,Incidence,95,United Kingdom,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0437349822676605,-0.0223542177592475,-0.0653559342655644
+1,All Population,6,Incidence,102,United States of America,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0713447041896687,-0.000114231589243,-0.1262598308126347
+1,All Population,6,Incidence,102,United States of America,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.000508821020408,0.0769935420251236,-0.0755846487874351
+1,All Population,6,Incidence,178,Eritrea,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0229563235981794,0.0448923141234068,-0.0020001594280391
+1,All Population,6,Incidence,87,Luxembourg,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0339896281883832,0.1108886894233731,-0.0515001465640136
+1,All Population,6,Incidence,179,Ethiopia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0122969717711737,-0.0047415805563913,-0.0226019695528845
+1,All Population,6,Incidence,94,Switzerland,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0351357702366248,0.1134734885245467,-0.0498842594136364
+1,All Population,6,Incidence,140,Bahrain,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0623095280738896,0.1617098421366601,-0.0304761604069068
+1,All Population,6,Incidence,126,Costa Rica,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0053032005218456,0.0915194927936843,-0.0599297635326543
+1,All Population,6,Incidence,126,Costa Rica,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0227215733508746,0.1200922581725036,-0.0469926013582427
+1,All Population,6,Incidence,133,Venezuela (Bolivarian Republic of),2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0418639214515807,0.1435903565771605,-0.0449115512482267
+1,All Population,6,Incidence,34,Azerbaijan,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1807068013249684,0.2789502891247808,0.0699730397483915
+1,All Population,6,Incidence,34,Azerbaijan,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0721624135244846,0.2344699932922739,-0.037223978137788
+1,All Population,6,Incidence,114,Haiti,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0380708783440159,0.0926290138024109,-0.0249369026830229
+1,All Population,6,Incidence,114,Haiti,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0207723504061207,0.0791876033892773,-0.0268642900630809
+1,All Population,6,Incidence,60,Lithuania,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0576062221944246,0.1180279026813739,-0.0086760592401949
+1,All Population,6,Incidence,186,Seychelles,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1090572340088038,0.2410741471130238,0.0219125064057108
+1,All Population,6,Incidence,179,Ethiopia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0701701713840488,-0.0412180297629545,-0.0984274299633626
+1,All Population,6,Incidence,181,Madagascar,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.081315811648325,-0.0216524186477345,-0.1370037356465736
+1,All Population,6,Incidence,181,Madagascar,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0048400185066874,0.022568878070598,-0.0296521392395732
+1,All Population,6,Incidence,41,Uzbekistan,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0747002930322024,0.2345068610733704,-0.0263184264418685
+1,All Population,6,Incidence,146,Lebanon,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0637680109791869,0.133007437048715,-0.0104933385651096
+1,All Population,6,Incidence,146,Lebanon,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1151521340600381,0.1958916705334578,0.0389862995271587
+1,All Population,6,Incidence,153,Syrian Arab Republic,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.032417828779278,0.1243734846955415,-0.0487637797224963
+1,All Population,6,Incidence,153,Syrian Arab Republic,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1047455321750083,0.2415877617223886,-0.0070771303774268
+1,All Population,6,Incidence,139,Algeria,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0950968920075125,0.2011279963542685,0.0038323215609305
+1,All Population,6,Incidence,139,Algeria,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1973515240906029,0.3636439013888335,0.066477541956014
+1,All Population,6,Incidence,200,Benin,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0627432389604381,0.0007338325756899,-0.1268678627303634
+1,All Population,6,Incidence,200,Benin,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0160898998659501,0.0089600787821794,-0.0397255158734161
+1,All Population,6,Incidence,186,Seychelles,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.166038493639959,0.3342360672354498,0.0426702007158115
+1,All Population,6,Incidence,212,Mauritania,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0485253292270386,0.0136535061739114,-0.1044101339174237
+1,All Population,6,Incidence,212,Mauritania,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0112385744931462,0.0079502501524639,-0.0267453345414461
+1,All Population,6,Incidence,205,Côte d'Ivoire,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0140166591363764,0.0594054442204661,-0.0731282516744216
+1,All Population,6,Incidence,205,Côte d'Ivoire,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0177965241624614,0.0495836048398874,-0.0156260021959418
+1,All Population,6,Incidence,107,Barbados,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0290779742307469,0.1341120355257134,-0.0432063112482783
+1,All Population,6,Incidence,119,Trinidad and Tobago,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0392489382443452,0.1591300261892681,-0.0419454141098745
+1,All Population,6,Incidence,213,Niger,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0254144958579806,0.0303041382521348,-0.0834913748994247
+1,All Population,6,Incidence,213,Niger,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.032832404316995,-0.0145053304325958,-0.0485072558455332
+1,All Population,6,Incidence,172,Equatorial Guinea,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0524035334222417,0.0097257499798068,-0.1150313795802887
+1,All Population,6,Incidence,172,Equatorial Guinea,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0062444338073881,0.0102709731832349,-0.0289740052360472
+1,All Population,6,Incidence,206,Gambia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0234551815062423,0.0357306885125226,-0.0835561989518878
+1,All Population,6,Incidence,206,Gambia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0135978971257667,0.0479081987213186,-0.015646308706137
+1,All Population,6,Incidence,202,Cameroon,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0420254098310527,0.0152753086659957,-0.0973090547217374
+1,All Population,6,Incidence,160,Afghanistan,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0068344840208096,0.0760837418176516,-0.074792882493327
+1,All Population,6,Incidence,160,Afghanistan,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0354012426954745,0.0613102669365081,-0.1189255163706951
+1,All Population,6,Incidence,196,South Africa,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0253141044710148,0.0660625655440231,-0.0146392143663421
+1,All Population,6,Incidence,196,South Africa,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0965917284140632,0.1748728574697021,0.0117630293023115
+1,All Population,6,Incidence,165,Pakistan,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0885624385507935,0.1288752576812292,0.0513665518347672
+1,All Population,6,Incidence,165,Pakistan,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0134193691656969,0.0385813810163312,-0.0157309790285838
+1,All Population,6,Incidence,217,Sierra Leone,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0685546032638142,-0.0103273233645684,-0.126664358623901
+1,All Population,6,Incidence,217,Sierra Leone,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0158825615745434,-0.0071374848383812,-0.0256742437785076
+1,All Population,6,Incidence,20,Viet Nam,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1891786446646328,0.3069109775864078,0.0738862971856162
+1,All Population,6,Incidence,20,Viet Nam,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1827434177821024,0.3504582126190989,0.0605793737282706
+1,All Population,6,Incidence,127,El Salvador,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0433384609854383,0.1146970887492215,-0.0361050973150353
+1,All Population,6,Incidence,127,El Salvador,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0273128512072045,0.11853106063658,-0.0630232095512175
+1,All Population,6,Incidence,113,Guyana,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.002329503145794,0.0786675532668263,-0.0613227667116685
+1,All Population,6,Incidence,113,Guyana,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0120028054506396,0.0575210129638179,-0.0719605339733331
+1,All Population,6,Incidence,121,Bolivia (Plurinational State of),2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0526366275522097,0.1219603509878668,-0.0233984015696643
+1,All Population,6,Incidence,121,Bolivia (Plurinational State of),2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0208554765421144,0.0895152874680233,-0.0457127954161815
+1,All Population,6,Incidence,207,Ghana,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0498605637920412,0.0124134447129155,-0.1024424969614301
+1,All Population,6,Incidence,207,Ghana,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0264758923525356,0.0592071328449105,0.0001309938120451
+1,All Population,6,Incidence,214,Nigeria,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0419660352860978,-0.025536395217347,-0.0581923768783315
+1,All Population,6,Incidence,28,Solomon Islands,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1146050800691506,0.1936737348386681,0.0404037130851321
+1,All Population,6,Incidence,28,Solomon Islands,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0733592867008127,0.136416093084021,0.0201206208825601
+1,All Population,6,Incidence,7,Democratic People's Republic of Korea,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0163492269675705,0.089298403321115,-0.0495164687752256
+1,All Population,6,Incidence,7,Democratic People's Republic of Korea,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0723391351337994,0.1234983390695937,0.0142094253857556
+1,All Population,6,Incidence,13,Malaysia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1435269702182424,0.2764956385071316,0.0251824059290831
+1,All Population,6,Incidence,95,United Kingdom,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.060147279920155,0.1404460756092437,-0.0065168383704047
+1,All Population,6,Incidence,148,Morocco,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0299149599448746,0.1084970345280224,-0.0394181575771778
+1,All Population,6,Incidence,148,Morocco,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0986264835067578,0.1978770901783856,0.0275769182039109
+1,All Population,6,Incidence,189,United Republic of Tanzania,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.030125675203042,0.0359178351644979,-0.0825650922637376
+1,All Population,6,Incidence,189,United Republic of Tanzania,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0266888664332351,0.0610462614225211,0.0001543865000381
+1,All Population,6,Incidence,218,Togo,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.011637617764534,0.0581213579282071,-0.0759411080891439
+1,All Population,6,Incidence,218,Togo,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0513491339269694,0.1086292456377432,0.0076321009523034
+1,All Population,6,Incidence,68,Republic of Korea,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0123322242478868,0.0821939018224557,-0.0952294789179786
+1,All Population,6,Incidence,68,Republic of Korea,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0748123216542101,0.2916510013759749,-0.0737554484586618
+1,All Population,6,Incidence,376,Northern Mariana Islands,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.124889853287482,0.2721505369255345,0.010906574564669
+1,All Population,6,Incidence,14,Maldives,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1172450055407029,0.2291591102856488,0.0188213287648509
+1,All Population,6,Incidence,14,Maldives,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1817912192237729,0.3325907340230121,0.0471633399331975
+1,All Population,6,Incidence,81,Germany,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0669954987766959,0.0010551324070638,-0.1301578131776079
+1,All Population,6,Incidence,81,Germany,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0376016958378034,0.115847573854916,-0.0504427073450066
+1,All Population,6,Incidence,48,Hungary,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0242509726736092,0.0931785453314753,-0.0463826917575418
+1,All Population,6,Incidence,367,Monaco,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0468636371619346,0.0042213395656937,-0.0968693804332687
+1,All Population,6,Incidence,367,Monaco,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0070153213894732,0.0643791575302477,-0.0953055065982635
+1,All Population,6,Incidence,147,Libya,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1010007991646111,0.2055582083498874,-0.0003313887008077
+1,All Population,6,Incidence,147,Libya,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.2127272634548702,0.3824273000799978,0.075918750267822
+1,All Population,6,Incidence,55,Slovenia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0458974531783409,0.14992607055764,-0.0384058429097987
+1,All Population,6,Incidence,140,Bahrain,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.110918813355405,0.2927299635069797,-0.0131566616048086
+1,All Population,6,Incidence,298,American Samoa,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0748264575245201,0.1786042046298241,-0.0139949017046083
+1,All Population,6,Incidence,298,American Samoa,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0936045861016058,0.2443200242948692,-0.0099211457681157
+1,All Population,6,Incidence,216,Senegal,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0054560942634202,0.0651703657048194,-0.0679123388301577
+1,All Population,6,Incidence,216,Senegal,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0085444718467678,0.0272380874087555,-0.016193235889507
+1,All Population,6,Incidence,88,Malta,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.013066430936805,0.0478755017260014,-0.0705764241257337
+1,All Population,6,Incidence,88,Malta,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0299144727538213,0.1252986180119863,-0.0564918284584208
+1,All Population,6,Incidence,202,Cameroon,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0057321445091843,0.0267530854908762,-0.0168485681183341
+1,All Population,6,Incidence,209,Guinea-Bissau,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0205634901300196,0.0374338064729923,-0.0768912158892595
+1,All Population,6,Incidence,209,Guinea-Bissau,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0078212362535804,0.0242299528459772,-0.0146234665273248
+1,All Population,6,Incidence,60,Lithuania,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0329499877880184,0.1040593672688862,-0.0257323609368505
+1,All Population,6,Incidence,109,Cuba,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0693085740990506,0.1488020352578635,-0.0022429868342596
+1,All Population,6,Incidence,109,Cuba,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0264987337421224,0.1187153388262886,-0.0538784158204678
+1,All Population,6,Incidence,141,Egypt,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0306142406055548,0.0980744375937446,-0.0335002014884483
+1,All Population,6,Incidence,141,Egypt,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0289508197077186,0.0641816131262531,-0.0030152684629669
+1,All Population,6,Incidence,305,Bermuda,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0551937489456478,0.1434859781496083,-0.0316085530879861
+1,All Population,6,Incidence,49,North Macedonia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0678138099878472,0.1602684557892474,-0.0008599452347001
+1,All Population,6,Incidence,49,North Macedonia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0385310386334953,0.1215801632908634,-0.024796763780381
+1,All Population,6,Incidence,195,Namibia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0789782439215346,0.1573578545189415,0.0158185438316683
+1,All Population,6,Incidence,195,Namibia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0727871552069089,0.1356132530276576,0.0118915850077319
+1,All Population,6,Incidence,194,Lesotho,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0410594776890118,0.0160232804859809,-0.1008882499066718
+1,All Population,6,Incidence,194,Lesotho,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.000374835278975,0.0131991805383596,-0.0168516438184277
+1,All Population,6,Incidence,201,Burkina Faso,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0243669146162423,0.0464027328850541,-0.0773890910144671
+1,All Population,6,Incidence,201,Burkina Faso,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0209475853992496,-0.0085268130451343,-0.0354725221953743
+1,All Population,6,Incidence,435,South Sudan,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0030424543191227,0.0700457586427007,-0.0624865542414901
+1,All Population,6,Incidence,435,South Sudan,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0604096007884222,0.1390747699880106,0.0006358524969139
+1,All Population,6,Incidence,422,United States Virgin Islands,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0266856417808618,0.0917225893494169,-0.0330632937533331
+1,All Population,6,Incidence,128,Guatemala,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0269841635710457,0.0370748108959736,-0.0827592928553819
+1,All Population,6,Incidence,128,Guatemala,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0108030662014463,0.0546687289853621,-0.0409746708529812
+1,All Population,6,Incidence,214,Nigeria,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0105184146024023,0.0405752017573265,-0.0108846509337796
+1,All Population,6,Incidence,115,Jamaica,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0762100371932567,0.1470989846015523,-0.0066807846974854
+1,All Population,6,Incidence,115,Jamaica,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0329152188964489,0.1311267788745275,-0.058237525723715
+1,All Population,6,Incidence,208,Guinea,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0609910496640635,-0.0037854924246902,-0.1190868986283185
+1,All Population,6,Incidence,208,Guinea,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0444190603320272,-0.0287601443748185,-0.0626246119029197
+1,All Population,6,Incidence,135,Brazil,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0662891585553464,0.1253359681524651,0.0190721516630829
+1,All Population,6,Incidence,135,Brazil,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0359882657389937,0.1491013690499484,-0.0410450038098922
+1,All Population,6,Incidence,108,Belize,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0753272418797889,0.1626783298556863,-0.0124207324115745
+1,All Population,6,Incidence,108,Belize,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0307197347847373,0.135823802781262,-0.0526075295898632
+1,All Population,6,Incidence,175,Burundi,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0608230672936305,0.0023243632731626,-0.1135085565812787
+1,All Population,6,Incidence,175,Burundi,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0126570832252601,0.00441614949638,-0.0334610421390518
+1,All Population,6,Incidence,349,Greenland,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0182411540296844,0.0459338634456553,-0.0878862340583732
+1,All Population,6,Incidence,349,Greenland,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0204515404901996,0.1361462221967964,-0.0703355634660494
+1,All Population,6,Incidence,168,Angola,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0471722911341586,0.0053373072926024,-0.1016285376708748
+1,All Population,6,Incidence,168,Angola,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0044854215196034,0.0341032152093532,-0.0173179770667146
+1,All Population,6,Incidence,396,San Marino,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0218759324455659,0.0913374815113858,-0.0617062033210219
+1,All Population,6,Incidence,396,San Marino,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.067677735447434,0.2018340107663667,-0.0386145446982292
+1,All Population,6,Incidence,522,Sudan,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.008450806804047,0.0826085304337702,-0.056129723684031
+1,All Population,6,Incidence,133,Venezuela (Bolivarian Republic of),2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.066864537677306,0.2196756065747551,-0.0332851987763885
+1,All Population,6,Incidence,522,Sudan,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0213518425463369,0.0471015506186131,-0.0021327208083521
+1,All Population,6,Incidence,374,Niue,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0250577270013012,0.1064896311376087,-0.0370236551086901
+1,All Population,6,Incidence,374,Niue,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0297258891709535,0.0644736957761485,-0.0003073627513241
+1,All Population,6,Incidence,35,Georgia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0961154648325963,0.1735720546170968,0.0227397357563137
+1,All Population,6,Incidence,35,Georgia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0382816931582534,0.1351200978154813,-0.0364534806114256
+1,All Population,6,Incidence,416,Tuvalu,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0632221129945986,0.003636762949247,-0.1311727132037496
+1,All Population,6,Incidence,416,Tuvalu,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0666009244217422,-0.0209746082547386,-0.1245269017298834
+1,All Population,6,Incidence,203,Cabo Verde,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1400470183206124,0.2700237889693039,0.0297594146663069
+1,All Population,6,Incidence,122,Ecuador,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0084549882743439,0.0743052287624233,-0.0881889294492136
+1,All Population,6,Incidence,122,Ecuador,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0241361911422219,0.1093659353609768,-0.0402290526385096
+1,All Population,6,Incidence,380,Palau,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1161731535249234,0.1989483102865642,0.0496055358892627
+1,All Population,6,Incidence,380,Palau,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1297445354123141,0.2528787580665432,0.0322282585169068
+1,All Population,6,Incidence,215,Sao Tome and Principe,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0328241824247303,0.1155389088180997,-0.0402497526830506
+1,All Population,6,Incidence,215,Sao Tome and Principe,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0592216368853106,0.1202910626283594,0.0114655802518483
+1,All Population,6,Incidence,180,Kenya,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0240791512606532,0.0060381603322977,-0.0469395091832571
+1,All Population,6,Incidence,180,Kenya,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.056055227656476,0.1087243648585261,0.0065119501983858
+1,All Population,6,Incidence,305,Bermuda,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0239003936363251,0.1319011256412706,-0.0537913262155881
+1,All Population,6,Incidence,187,Somalia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0545610400053301,0.007378860171563,-0.1108054172345846
+1,All Population,6,Incidence,187,Somalia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0510671972561837,-0.006241644169963,-0.0947677461786903
+1,All Population,6,Incidence,173,Gabon,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0362231306056986,0.1032341528666386,-0.0277049153404845
+1,All Population,6,Incidence,173,Gabon,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0605014563589588,0.1343969690813757,0.0013029803996125
+1,All Population,6,Incidence,385,Puerto Rico,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0488797640603181,0.1329920401552287,-0.0181191129737845
+1,All Population,6,Incidence,385,Puerto Rico,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0226483967529325,0.1077219093239497,-0.0437584516069229
+1,All Population,6,Incidence,351,Guam,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0518825281750347,0.1389696882939532,-0.0220761242725858
+1,All Population,6,Incidence,351,Guam,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0639146177887038,0.17216106546163,-0.0096224986185719
+1,All Population,6,Incidence,369,Nauru,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0164847064725437,0.0675772320549919,-0.0367885503155728
+1,All Population,6,Incidence,369,Nauru,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0190038367616335,0.0539952411017321,-0.0069933777712882
+1,All Population,6,Incidence,422,United States Virgin Islands,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0083891156823642,0.0412703792606578,-0.0198172716281295
+1,All Population,6,Incidence,320,Cook Islands,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1086617920373231,0.1988885162141195,0.032354268046433
+1,All Population,6,Incidence,320,Cook Islands,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1018094557755422,0.2139714929197748,0.0118321744141319
+1,All Population,6,Incidence,210,Liberia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0396888058400634,0.0942329773875354,-0.0020455257007823
+1,All Population,6,Incidence,129,Honduras,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0213393835001789,0.0847117948697589,-0.0531169015344441
+1,All Population,6,Incidence,129,Honduras,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0153161214151467,0.0700058334069904,-0.0430536340439239
+1,All Population,6,Incidence,62,Russian Federation,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0608141869303432,0.1265795418720836,0.0005101905065317
+1,All Population,6,Incidence,62,Russian Federation,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0624415432568155,0.1768943868988179,-0.0242446270122648
+1,All Population,6,Incidence,203,Cabo Verde,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.085643469339415,0.1796211225704118,-0.00271020805824
+1,All Population,6,Incidence,413,Tokelau,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.0424541500116163,0.1198410701107247,-0.0239061770669127
+1,All Population,6,Incidence,413,Tokelau,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0559795532185885,0.1164822681370276,0.0110048641534723
+1,All Population,6,Incidence,190,Uganda,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0459544211392899,0.0161630411393265,-0.0988840127284716
+1,All Population,6,Incidence,376,Northern Mariana Islands,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1408994316052786,0.3908441126462768,-0.0140620485494326
+1,All Population,6,Incidence,161,Bangladesh,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.0237354099419118,0.0501691926491314,-0.0923122713576377
+1,All Population,6,Incidence,161,Bangladesh,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.071726455870756,0.1455853586594463,0.0038005134425621
+1,All Population,6,Incidence,154,Tunisia,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1213479459257925,0.2388021043370198,0.0239987667595062
+1,All Population,6,Incidence,182,Malawi,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.043536768041693,0.016867163143098,-0.0965507763114998
+1,All Population,6,Incidence,182,Malawi,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,-0.0139569581493219,0.0023348598376789,-0.0293063056451124
+1,All Population,6,Incidence,393,Saint Kitts and Nevis,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.1035285303529047,0.2169152034470774,0.015937742019869
+1,All Population,6,Incidence,393,Saint Kitts and Nevis,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0577348294208109,0.226682354159464,-0.0503458090621805
+1,All Population,6,Incidence,69,Singapore,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.02309720081926,0.0737075348587651,-0.1143843391288294
+1,All Population,6,Incidence,69,Singapore,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0793760270515064,0.2879997641426576,-0.0665003696850572
+1,All Population,6,Incidence,154,Tunisia,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.1734589228847163,0.3359587191172539,0.0605548683692299
+1,All Population,6,Incidence,190,Uganda,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.0090948907607139,0.0321909391506547,-0.0128604643121738

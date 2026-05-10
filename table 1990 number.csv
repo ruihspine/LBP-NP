@@ -1,0 +1,193 @@
+population_group_id,population_group_name,measure_id,measure_name,location_id,location_name,sex_id,sex_name,age_id,age_name,cause_id,cause_name,metric_id,metric_name,year,val,upper,lower
+1,All Population,3,YLDs (Years Lived with Disability),32,Central Asia,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,172644.78110564483,236546.85432233708,118358.46261262374
+1,All Population,3,YLDs (Years Lived with Disability),32,Central Asia,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,48803.5312671317,75941.65514108623,29241.535317514616
+1,All Population,3,YLDs (Years Lived with Disability),21,Oceania,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,11265.84689766986,15635.20766778162,7703.587595305456
+1,All Population,3,YLDs (Years Lived with Disability),21,Oceania,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,3877.587062442568,5868.751217127219,2402.2535188011907
+1,All Population,3,YLDs (Years Lived with Disability),73,Western Europe,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,1234953.7404978373,1679462.9099611912,858527.2813138941
+1,All Population,3,YLDs (Years Lived with Disability),73,Western Europe,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,392156.1971762617,585162.686120327,249773.71308144412
+1,All Population,3,YLDs (Years Lived with Disability),243,Middle East & North Africa - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,694906.5117486019,947919.7684482592,486111.6164412184
+1,All Population,3,YLDs (Years Lived with Disability),192,Southern Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,90709.99113328046,122009.2584825402,61675.82330368292
+1,All Population,3,YLDs (Years Lived with Disability),192,Southern Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,49303.070509902114,73361.23681789036,30852.106660187408
+1,All Population,3,YLDs (Years Lived with Disability),100,High-income North America,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,1156473.3400441918,1569809.2812547274,804972.55782774
+1,All Population,3,YLDs (Years Lived with Disability),100,High-income North America,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,256900.33604578796,387233.27894994966,158627.6967722075
+1,All Population,3,YLDs (Years Lived with Disability),254,Northern Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,333118.9823460332,462040.319254473,230002.2396134348
+1,All Population,3,YLDs (Years Lived with Disability),254,Northern Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,144667.62099464991,219872.9266722749,90768.88038011268
+1,All Population,3,YLDs (Years Lived with Disability),244,South Asia - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,2713972.638210134,3712768.325638064,1843063.5011818733
+1,All Population,3,YLDs (Years Lived with Disability),244,South Asia - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,475484.65403163055,742118.587149325,299116.1315504746
+1,All Population,3,YLDs (Years Lived with Disability),120,Andean Latin America,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,65165.23533228527,88839.69455812579,45044.9541908148
+1,All Population,3,YLDs (Years Lived with Disability),120,Andean Latin America,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,29779.44804459928,45308.97541326167,18053.57932873281
+1,All Population,3,YLDs (Years Lived with Disability),9,Southeast Asia,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,889372.1417121404,1220212.4096160792,602991.8053114731
+1,All Population,3,YLDs (Years Lived with Disability),9,Southeast Asia,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,306728.7338519753,467072.05195155984,190290.9814039379
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,13979455.90286256,19135814.861606896,9534303.881547134
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,3996888.8929767194,6126222.201710481,2482081.4553348767
+1,All Population,3,YLDs (Years Lived with Disability),96,Southern Latin America,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,191511.3169210316,260500.0488471698,127858.47147616593
+1,All Population,3,YLDs (Years Lived with Disability),96,Southern Latin America,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,34224.35503949621,52134.817054153,21122.956328918423
+1,All Population,3,YLDs (Years Lived with Disability),65,High-income Asia Pacific,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,793802.7905228096,1082724.6498145086,542833.6869650043
+1,All Population,3,YLDs (Years Lived with Disability),65,High-income Asia Pacific,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,134753.30364891517,206971.80489741196,82626.95530845976
+1,All Population,3,YLDs (Years Lived with Disability),239,East Asia & Pacific - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,4279514.785565408,5834151.780139299,2917317.346876378
+1,All Population,3,YLDs (Years Lived with Disability),239,East Asia & Pacific - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,1376287.2585365786,2151359.9472345915,845123.5206263836
+1,All Population,3,YLDs (Years Lived with Disability),261,Southern Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,166673.4964806166,225919.1808690667,113061.96304231366
+1,All Population,3,YLDs (Years Lived with Disability),261,Southern Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,73231.46115440333,106972.77115388236,45529.76258234223
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,2412330.727177105,3302460.632533715,1642966.6253070806
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,902452.7520034638,1424367.7344356105,552850.6429713287
+1,All Population,3,YLDs (Years Lived with Disability),243,Middle East & North Africa - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,296682.95293381694,448766.28146286623,186229.02084281456
+1,All Population,3,YLDs (Years Lived with Disability),138,North Africa and Middle East,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,905180.3924005151,1210535.876561287,637936.590291929
+1,All Population,3,YLDs (Years Lived with Disability),138,North Africa and Middle East,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,398830.1977324264,606548.3806216319,251203.89203999037
+1,All Population,3,YLDs (Years Lived with Disability),104,Caribbean,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,74423.23334852993,101785.55734148232,50031.38667851071
+1,All Population,3,YLDs (Years Lived with Disability),104,Caribbean,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,29742.92998796636,45282.94178382296,17950.32523056915
+1,All Population,3,YLDs (Years Lived with Disability),248,Eastern Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,344309.1859800409,473774.7820933528,238139.21300167695
+1,All Population,3,YLDs (Years Lived with Disability),248,Eastern Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,106906.3773569986,160369.98857871242,66281.80463020234
+1,All Population,3,YLDs (Years Lived with Disability),42,Central Europe,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,551016.740662978,754723.7427497986,378302.3295834138
+1,All Population,3,YLDs (Years Lived with Disability),42,Central Europe,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,102664.6117789223,156111.09222488126,62969.512663326896
+1,All Population,3,YLDs (Years Lived with Disability),134,Tropical Latin America,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,498699.9025750104,681230.6995024324,341692.0175615727
+1,All Population,3,YLDs (Years Lived with Disability),134,Tropical Latin America,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,146273.2284685167,218924.38359221563,86924.44433211772
+1,All Population,3,YLDs (Years Lived with Disability),5,East Asia,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,2503495.3005602043,3419147.790889818,1707715.7333284095
+1,All Population,3,YLDs (Years Lived with Disability),5,East Asia,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,933626.5045248184,1474002.8091526334,571821.7483082035
+1,All Population,3,YLDs (Years Lived with Disability),70,Australasia,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,113459.18116976584,156173.86257506334,77296.50376379154
+1,All Population,3,YLDs (Years Lived with Disability),70,Australasia,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,8821.138398843896,13323.447787247957,5366.169316461405
+1,All Population,3,YLDs (Years Lived with Disability),159,South Asia,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,2656894.8922622856,3635929.930029633,1804399.145862755
+1,All Population,3,YLDs (Years Lived with Disability),159,South Asia,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,452784.2237247694,707780.4632003595,285021.089205378
+1,All Population,3,YLDs (Years Lived with Disability),174,Eastern Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,357122.6709370341,488680.94369375776,244590.08476563825
+1,All Population,3,YLDs (Years Lived with Disability),174,Eastern Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,102609.99369343193,156604.1932404192,62475.169205147206
+1,All Population,3,YLDs (Years Lived with Disability),56,Eastern Europe,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,815748.6356711504,1129564.0171898897,564528.1254636834
+1,All Population,3,YLDs (Years Lived with Disability),56,Eastern Europe,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,198841.09432435827,302888.99352894386,122112.15433072584
+1,All Population,3,YLDs (Years Lived with Disability),124,Central Latin America,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,470188.5662590366,644326.9222079039,319023.7959906366
+1,All Population,3,YLDs (Years Lived with Disability),124,Central Latin America,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,140701.760452745,214301.6133544935,85172.0426176464
+1,All Population,3,YLDs (Years Lived with Disability),241,Latin America & Caribbean - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,1297319.1893017057,1768805.5246423916,881759.4670681005
+1,All Population,3,YLDs (Years Lived with Disability),241,Latin America & Caribbean - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,379657.8068898955,570964.6820080103,232099.0556266899
+1,All Population,3,YLDs (Years Lived with Disability),199,Western Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,326830.255575726,444775.2000857052,222161.4814884556
+1,All Population,3,YLDs (Years Lived with Disability),199,Western Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,185632.60615102935,278000.37912846927,113317.89038507851
+1,All Population,3,YLDs (Years Lived with Disability),167,Central Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,100496.94727342796,139077.24043036927,67806.72127813463
+1,All Population,3,YLDs (Years Lived with Disability),167,Central Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,39834.04109237913,58637.42730444863,24774.612079104496
+1,All Population,3,YLDs (Years Lived with Disability),44564,Region of the Americas,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,2445342.778535169,3349360.7533520446,1682044.1126131108
+1,All Population,3,YLDs (Years Lived with Disability),44564,Region of the Americas,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,633187.3123943321,951746.6400188054,388961.9183622766
+1,All Population,3,YLDs (Years Lived with Disability),242,Sub-Saharan Africa - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,929074.557513908,1266578.232021672,637077.1061972906
+1,All Population,3,YLDs (Years Lived with Disability),242,Sub-Saharan Africa - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,400829.4714002069,597578.038266906,246990.96684636403
+1,All Population,3,YLDs (Years Lived with Disability),94365,Central Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,123365.06054550484,170679.55653590098,84414.92559501214
+1,All Population,3,YLDs (Years Lived with Disability),94365,Central Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,50466.24630571297,73677.03928595314,31096.80243493257
+1,All Population,3,YLDs (Years Lived with Disability),44638,North America,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,1156411.031097186,1569734.1661548144,804931.7759106169
+1,All Population,3,YLDs (Years Lived with Disability),44638,North America,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,256910.30220362803,387247.733311909,158632.19857422268
+1,All Population,3,YLDs (Years Lived with Disability),240,Europe & Central Asia - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,2893061.9855368314,3952287.617493224,1995700.3713223524
+1,All Population,3,YLDs (Years Lived with Disability),240,Europe & Central Asia - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,807059.9718551232,1208634.399240782,509227.3438705413
+1,All Population,3,YLDs (Years Lived with Disability),44536,Commonwealth Middle Income,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,3050198.8240388166,4175444.985421887,2070240.4422220248
+1,All Population,3,YLDs (Years Lived with Disability),44536,Commonwealth Middle Income,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,660863.6379205458,1008469.8269405998,415751.11244798376
+1,All Population,3,YLDs (Years Lived with Disability),44568,Western Pacific Region,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,4029300.85461903,5505502.23635527,2742240.03363837
+1,All Population,3,YLDs (Years Lived with Disability),44568,Western Pacific Region,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,1281437.56059393,2007137.53051639,788878.288265714
+1,All Population,3,YLDs (Years Lived with Disability),44567,Eastern Mediterranean Region,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,932143.938030808,1278659.793709836,644137.7808807695
+1,All Population,3,YLDs (Years Lived with Disability),44567,Eastern Mediterranean Region,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,342076.1019785995,515494.9209342144,216388.5125279365
+1,All Population,3,YLDs (Years Lived with Disability),44563,African Region,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,926521.1295513428,1263596.1193607843,634991.0135676849
+1,All Population,3,YLDs (Years Lived with Disability),44563,African Region,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,401683.2239810956,598864.285001169,246773.48532798752
+1,All Population,3,YLDs (Years Lived with Disability),263,Western Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,292034.5584221358,397730.09730503545,197896.4444510056
+1,All Population,3,YLDs (Years Lived with Disability),263,Western Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,168505.28188658593,253460.73061968945,103183.70251055605
+1,All Population,3,YLDs (Years Lived with Disability),44575,World Bank High Income,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,4503914.232050591,6139412.768288523,3108325.827736998
+1,All Population,3,YLDs (Years Lived with Disability),44575,World Bank High Income,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,1081615.1662819458,1629310.6777196547,682484.7715902084
+1,All Population,3,YLDs (Years Lived with Disability),44576,World Bank Upper Middle Income,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,5053707.20288989,6869966.609569689,3428540.5328523573
+1,All Population,3,YLDs (Years Lived with Disability),44576,World Bank Upper Middle Income,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,1763275.359186272,2727850.6862355946,1076685.9191431862
+1,All Population,3,YLDs (Years Lived with Disability),44535,Commonwealth High Income,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,429958.9640526554,586495.4619687428,300227.5427776682
+1,All Population,3,YLDs (Years Lived with Disability),44566,European Region,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,2909876.141475115,3975427.277519238,2007309.5363119831
+1,All Population,3,YLDs (Years Lived with Disability),44566,European Region,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,812084.8764734133,1215991.3058210958,512284.0292570293
+1,All Population,3,YLDs (Years Lived with Disability),44577,World Bank Lower Middle Income,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,3825613.725096579,5258927.335316302,2598377.543673524
+1,All Population,3,YLDs (Years Lived with Disability),44577,World Bank Lower Middle Income,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,930438.6391955912,1414080.473565072,580497.1678640792
+1,All Population,3,YLDs (Years Lived with Disability),44565,South-East Asia Region,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,2660279.82520412,3640735.10990362,1813721.83197386
+1,All Population,3,YLDs (Years Lived with Disability),44578,World Bank Low Income,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,581025.5389367156,795443.2907289634,398526.4307710212
+1,All Population,3,YLDs (Years Lived with Disability),44578,World Bank Low Income,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,217583.25318707168,326183.4020267181,135308.98633037938
+1,All Population,3,YLDs (Years Lived with Disability),44535,Commonwealth High Income,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,103788.13347114554,155645.69088497228,64513.05406027636
+1,All Population,3,YLDs (Years Lived with Disability),44537,Commonwealth Low Income,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,106262.97544717709,145152.64713795233,72633.11491378718
+1,All Population,3,YLDs (Years Lived with Disability),44537,Commonwealth Low Income,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,32845.34607565163,50062.30546790914,20143.26106084631
+1,All Population,3,YLDs (Years Lived with Disability),44565,South-East Asia Region,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,500554.773095891,772413.213756663,314306.072068991
+1,All Population,6,Incidence,1,Global,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,52720146.70927807,60861398.74973006,44293009.961019605
+1,All Population,6,Incidence,1,Global,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,9119762.65297931,12063772.011735452,6594336.486293433
+1,All Population,6,Incidence,5,East Asia,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,9623999.97559378,11207238.37200486,7972168.440629035
+1,All Population,6,Incidence,5,East Asia,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,2297924.7932783016,3055663.9175508823,1640886.2182119808
+1,All Population,6,Incidence,21,Oceania,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,43509.0142034519,50534.55458682488,36764.09296001568
+1,All Population,6,Incidence,21,Oceania,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,9149.701822350602,12128.629585530283,6578.305054519561
+1,All Population,6,Incidence,6,China,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,9279485.568413967,10815281.51904496,7676478.635954939
+1,All Population,6,Incidence,6,China,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,2229065.276906662,2964024.7197732697,1591114.8453053157
+1,All Population,6,Incidence,9,Southeast Asia,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,745350.1939833171,974998.339469673,538710.6865396968
+1,All Population,6,Incidence,70,Australasia,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,406992.6123205117,469694.8535382906,346716.0036952953
+1,All Population,6,Incidence,70,Australasia,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,18318.487811021103,24609.5008231232,13130.95125169391
+1,All Population,6,Incidence,65,High-income Asia Pacific,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,2847725.441375534,3294583.8060678616,2397453.8774798373
+1,All Population,6,Incidence,65,High-income Asia Pacific,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,286423.45745533524,384089.7163997256,207194.5555609408
+1,All Population,6,Incidence,56,Eastern Europe,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,3014056.470280295,3542201.038789396,2556672.03494153
+1,All Population,6,Incidence,56,Eastern Europe,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,453117.0822325372,608249.1196597451,328056.4209416441
+1,All Population,6,Incidence,73,Western Europe,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,4623890.257949422,5313299.522867368,3878167.88752582
+1,All Population,6,Incidence,73,Western Europe,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,672782.409836958,893899.3878269598,493615.5776560244
+1,All Population,6,Incidence,254,Northern Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,1193093.619709397,1379856.3242154424,997486.5673043204
+1,All Population,6,Incidence,254,Northern Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,316890.8984281612,421478.4691950617,225392.8005240817
+1,All Population,6,Incidence,261,Southern Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,653701.7412452669,754852.791959989,547590.4724456383
+1,All Population,6,Incidence,261,Southern Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,174319.34130440225,230904.38118647356,124187.09959644623
+1,All Population,6,Incidence,32,Central Asia,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,660447.1486757977,762483.8562545911,556781.0950668122
+1,All Population,6,Incidence,32,Central Asia,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,106763.40497155796,143118.51464826762,73838.72106548604
+1,All Population,6,Incidence,239,East Asia & Pacific - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,16198146.149503084,18752422.61047348,13502818.00652268
+1,All Population,6,Incidence,239,East Asia & Pacific - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,3330247.0678203213,4390212.014737097,2399504.35460269
+1,All Population,6,Incidence,100,High-income North America,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,4399671.835895093,5093312.972246846,3703080.194645824
+1,All Population,6,Incidence,100,High-income North America,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,531921.4085468844,716905.442418918,374445.8100148708
+1,All Population,6,Incidence,240,Europe & Central Asia - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,10667269.693510037,12312727.211636592,9035624.941002466
+1,All Population,6,Incidence,240,Europe & Central Asia - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,1601456.7184052663,2118493.137642093,1156799.1947457169
+1,All Population,6,Incidence,42,Central Europe,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,1929579.2209006865,2247861.8563560355,1622232.971432191
+1,All Population,6,Incidence,42,Central Europe,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,224742.9014512525,298356.5121106439,160724.61616808828
+1,All Population,6,Incidence,241,Latin America & Caribbean - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,4863952.485934397,5645213.179861349,4094302.723185901
+1,All Population,6,Incidence,263,Western Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,1153542.9435246491,1340991.45249286,968577.5742749647
+1,All Population,6,Incidence,241,Latin America & Caribbean - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,858630.6906255569,1140723.5699935858,612207.3615894194
+1,All Population,6,Incidence,263,Western Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,393544.09300090326,512857.3475841578,278598.3882695545
+1,All Population,6,Incidence,242,Sub-Saharan Africa - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,3618719.865854348,4180943.292934924,3045033.049554409
+1,All Population,6,Incidence,242,Sub-Saharan Africa - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,942845.5495492328,1227965.8062306645,669189.1296288187
+1,All Population,6,Incidence,9,Southeast Asia,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,3399015.875536586,3945588.409694518,2849547.224342563
+1,All Population,6,Incidence,104,Caribbean,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,287184.8178755485,331085.17879758193,240229.12042326207
+1,All Population,6,Incidence,104,Caribbean,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,64582.1583897008,84263.90904871996,46838.60984315464
+1,All Population,6,Incidence,124,Central Latin America,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,1750070.0826978693,2033127.43315162,1462128.1919452492
+1,All Population,6,Incidence,124,Central Latin America,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,322642.06847597647,426895.57420276746,230611.1557307572
+1,All Population,6,Incidence,96,Southern Latin America,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,723292.722995694,844235.6489718423,607765.4134056326
+1,All Population,6,Incidence,96,Southern Latin America,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,67686.95962659542,91235.4475715278,47938.32095750918
+1,All Population,6,Incidence,120,Andean Latin America,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,253883.5133786311,297314.2611558804,211247.92739374825
+1,All Population,6,Incidence,120,Andean Latin America,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,65170.75654003096,85580.709692305,46911.36209711603
+1,All Population,6,Incidence,138,North Africa and Middle East,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,3274801.577531465,3777605.16864028,2757634.49199174
+1,All Population,6,Incidence,138,North Africa and Middle East,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,895960.9745285052,1186314.790672057,636276.2621179001
+1,All Population,6,Incidence,192,Southern Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,357726.41100181465,411819.03027379,298063.7816250384
+1,All Population,6,Incidence,192,Southern Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,118308.00939714532,156191.1574373055,83766.25074186022
+1,All Population,6,Incidence,167,Central Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,395794.0638410248,462615.7129735984,333290.14966307697
+1,All Population,6,Incidence,167,Central Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,91627.12096755693,121778.3998809534,65326.712608923575
+1,All Population,6,Incidence,159,South Asia,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,10199719.272547852,11756819.727253728,8522682.693741944
+1,All Population,6,Incidence,159,South Asia,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,1125572.579721041,1461561.693189723,820540.899860276
+1,All Population,6,Incidence,199,Western Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,1286202.4153243236,1494411.8206708562,1078925.2161655186
+1,All Population,6,Incidence,199,Western Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,431284.8884939753,561620.7794587442,304789.94520116766
+1,All Population,6,Incidence,44536,Commonwealth Middle Income,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,11770510.112251204,13556609.621148234,9840250.599838328
+1,All Population,6,Incidence,44536,Commonwealth Middle Income,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,1623936.2949066616,2126590.379623928,1185045.0925834633
+1,All Population,6,Incidence,243,Middle East & North Africa - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,2500115.559811234,2889444.122843952,2091310.1626469148
+1,All Population,6,Incidence,243,Middle East & North Africa - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,668847.871915092,884435.480281421,475567.525146747
+1,All Population,6,Incidence,44578,World Bank Low Income,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,2225808.40398288,2567887.4662286816,1874498.0797373636
+1,All Population,6,Incidence,44578,World Bank Low Income,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,500607.52926413534,654445.2738352662,356909.316725371
+1,All Population,6,Incidence,134,Tropical Latin America,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,1859810.0489376949,2168161.4342269823,1567918.8745665797
+1,All Population,6,Incidence,134,Tropical Latin America,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,340851.96317917854,456192.4545190749,239307.2747199441
+1,All Population,6,Incidence,44638,North America,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,4399414.518870304,5092998.367505761,3702863.565416313
+1,All Population,6,Incidence,44638,North America,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,531952.0163400071,716937.2161404635,374475.9730162472
+1,All Population,6,Incidence,174,Eastern Sub-Saharan Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,1382773.930414989,1596755.2280188806,1159011.8759677135
+1,All Population,6,Incidence,174,Eastern Sub-Saharan Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,249581.3322700884,330100.82729116257,178844.29463161557
+1,All Population,6,Incidence,244,South Asia - WB,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,10417334.664418532,12012364.107267415,8704662.376459578
+1,All Population,6,Incidence,244,South Asia - WB,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,1177069.914770249,1530200.3486842904,857961.5006771556
+1,All Population,6,Incidence,248,Eastern Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,1319414.4147899444,1520118.6713341426,1107917.3889974027
+1,All Population,6,Incidence,248,Eastern Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,256408.82714299223,337633.5851857294,183079.1335070269
+1,All Population,6,Incidence,44566,European Region,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,10730433.992326949,12386552.33138112,9088236.299979247
+1,All Population,6,Incidence,44566,European Region,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,1609638.6652253098,2129476.863424362,1162511.708790597
+1,All Population,6,Incidence,44535,Commonwealth High Income,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,1600993.9655265391,1850784.7746784703,1340962.721907534
+1,All Population,6,Incidence,44535,Commonwealth High Income,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,194547.34137682943,262337.2302512859,140087.96320815594
+1,All Population,6,Incidence,44565,South-East Asia Region,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,1229269.10733192,1606877.01690991,890904.731162919
+1,All Population,6,Incidence,44575,World Bank High Income,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,16674745.332131073,19257018.178141654,14061824.861891352
+1,All Population,6,Incidence,44575,World Bank High Income,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,2156565.4931752807,2874571.1695508384,1550014.9700258754
+1,All Population,6,Incidence,44537,Commonwealth Low Income,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,411021.5432565615,473825.951348383,343034.226584342
+1,All Population,6,Incidence,44537,Commonwealth Low Income,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,76539.62195110788,102249.03165448496,54471.891005527184
+1,All Population,6,Incidence,44567,Eastern Mediterranean Region,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,3430587.278326537,3965685.542408916,2868656.647091696
+1,All Population,6,Incidence,44576,World Bank Upper Middle Income,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,19117178.41617727,22152499.82916273,15981166.698048938
+1,All Population,6,Incidence,44576,World Bank Upper Middle Income,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,4221280.174755581,5560575.770415421,3050220.9544087336
+1,All Population,6,Incidence,44563,African Region,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,3604762.31199388,4166406.279319424,3035860.839257437
+1,All Population,6,Incidence,44563,African Region,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,944390.8722903784,1229867.5986164983,670584.6018911942
+1,All Population,6,Incidence,44568,Western Pacific Region,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,15221977.9850373,17641339.3921943,12666659.8618372
+1,All Population,6,Incidence,94365,Central Africa,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,481376.72200208897,560509.0490492631,402647.4729222716
+1,All Population,6,Incidence,94365,Central Africa,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,114821.92991442893,151693.8332263518,81198.26139372314
+1,All Population,6,Incidence,44568,Western Pacific Region,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,3112567.19482581,4105020.98383928,2241781.69624012
+1,All Population,6,Incidence,44567,Eastern Mediterranean Region,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,783865.4522027064,1029306.0231717993,561877.0699760336
+1,All Population,6,Incidence,44564,Region of the Americas,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,9231192.702495243,10684323.644845985,7786572.832898677
+1,All Population,6,Incidence,44564,Region of the Americas,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,1383428.2297151098,1838139.03963418,972045.6177320164
+1,All Population,6,Incidence,44577,World Bank Lower Middle Income,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,14647220.785610717,16875760.027968876,12269408.786563784
+1,All Population,6,Incidence,44577,World Bank Lower Middle Income,2,Female,24,15-49 years,631,Neck pain,1,Number,1990,2232596.6322307293,2935723.686797314,1607497.9063051348
+1,All Population,6,Incidence,44565,South-East Asia Region,2,Female,24,15-49 years,630,Low back pain,1,Number,1990,10217611.7808042,11764577.6719214,8564197.12882333

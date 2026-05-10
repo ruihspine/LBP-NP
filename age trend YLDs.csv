@@ -1,0 +1,57 @@
+population_group_id,population_group_name,measure_id,measure_name,location_id,location_name,sex_id,sex_name,age_id,age_name,cause_id,cause_name,metric_id,metric_name,year,val,upper,lower
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,8,15-19 years,630,Low back pain,1,Number,2023,1660082.4859130236,2448528.213749189,994726.9726697176
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,8,15-19 years,630,Low back pain,3,Rate,2023,528.5227872233701,779.54135840066,316.69262014563003
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,9,20-24 years,630,Low back pain,1,Number,2023,1971073.5818634413,3018371.7800520714,1215419.2107635648
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,9,20-24 years,630,Low back pain,3,Rate,2023,664.76785075248,1017.9815403442301,409.91448717948003
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,10,25-29 years,630,Low back pain,1,Number,2023,2301668.015646188,3325795.637918673,1427090.8005234897
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,10,25-29 years,630,Low back pain,3,Rate,2023,794.74036161935,1148.36023700381,492.75857819715
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,11,30-34 years,630,Low back pain,1,Number,2023,2752784.106698171,4058166.123601584,1617427.321456904
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,11,30-34 years,630,Low back pain,3,Rate,2023,935.00120362093,1378.3827801201498,549.36981387382
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,12,35-39 years,630,Low back pain,1,Number,2023,3290284.8993682847,4904031.278263359,2003834.434449466
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,12,35-39 years,630,Low back pain,3,Rate,2023,1141.34924170018,1701.13304832494,695.09935528401
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,13,40-44 years,630,Low back pain,1,Number,2023,3515801.8586153267,5076319.757504417,2110860.167703729
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,13,40-44 years,630,Low back pain,3,Rate,2023,1377.9179496654301,1989.51829295108,827.2912499848001
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,14,45-49 years,630,Low back pain,1,Number,2023,3770043.8363266727,5605109.185491761,2300457.972345012
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,14,45-49 years,630,Low back pain,3,Rate,2023,1606.8998325231998,2389.05683924799,980.52056977927
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,8,15-19 years,631,Neck pain,1,Number,2023,373928.49406377407,689807.6744299169,176025.29464660824
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,8,15-19 years,631,Neck pain,3,Rate,2023,119.04813862073,219.6150358982,56.0414197113
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,9,20-24 years,631,Neck pain,1,Number,2023,568898.5106693133,1031521.7193815132,290302.8112446864
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,9,20-24 years,631,Neck pain,3,Rate,2023,191.86774340326,347.89288573868,97.90805258323999
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,10,25-29 years,631,Neck pain,1,Number,2023,723338.7951598476,1263142.3120278956,351790.694407534
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,10,25-29 years,631,Neck pain,3,Rate,2023,249.76083941334,436.14898891312,121.46941339377
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,11,30-34 years,631,Neck pain,1,Number,2023,902691.5579319954,1525864.1064655413,482575.0390794582
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,11,30-34 years,631,Neck pain,3,Rate,2023,306.60511701995,518.26976646508,163.90978183824998
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,12,35-39 years,631,Neck pain,1,Number,2023,1106417.8554639153,1940923.667437088,564698.3975705265
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,12,35-39 years,631,Neck pain,3,Rate,2023,383.79934229394996,673.2765774941199,195.88519157723002
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,13,40-44 years,631,Neck pain,1,Number,2023,1273222.5836872775,2108661.506141334,713274.2672738838
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,13,40-44 years,631,Neck pain,3,Rate,2023,499.00316415244004,826.4295474902,279.5474419307
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,14,45-49 years,631,Neck pain,1,Number,2023,1379443.791239689,2403362.217340828,750583.042795001
+1,All Population,3,YLDs (Years Lived with Disability),1,Global,2,Female,14,45-49 years,631,Neck pain,3,Rate,2023,587.9581493879899,1024.3812836671,319.9198253719
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,8,15-19 years,630,Low back pain,1,Number,2023,151190.0922731764,224584.10805653423,88852.29501289202
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,8,15-19 years,630,Low back pain,3,Rate,2023,403.50122168431,599.3776484239299,237.13200414203
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,9,20-24 years,630,Low back pain,1,Number,2023,155950.71048688111,243554.37524141447,92461.60856742394
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,9,20-24 years,630,Low back pain,3,Rate,2023,473.34654703860997,739.24397123134,280.64240946634
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,10,25-29 years,630,Low back pain,1,Number,2023,155672.65038713234,229452.7758469544,94405.41983331618
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,10,25-29 years,630,Low back pain,3,Rate,2023,427.35256243882003,629.89376408151,259.16176010076003
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,11,30-34 years,630,Low back pain,1,Number,2023,217683.26058595267,320588.3728668514,127139.06511419074
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,11,30-34 years,630,Low back pain,3,Rate,2023,426.89916162731,628.70662280569,249.33272389081
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,12,35-39 years,630,Low back pain,1,Number,2023,323005.814531903,484431.1160908046,195359.6450981576
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,12,35-39 years,630,Low back pain,3,Rate,2023,562.6357147953099,843.8183927612299,340.29205858492
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,13,40-44 years,630,Low back pain,1,Number,2023,320467.9653227555,479351.4939258628,186214.78551154523
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,13,40-44 years,630,Low back pain,3,Rate,2023,724.55710262915,1083.78236567291,421.01944673648
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,14,45-49 years,630,Low back pain,1,Number,2023,479073.3725082726,717151.3244589539,282995.49044317706
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,14,45-49 years,630,Low back pain,3,Rate,2023,976.6863039465701,1462.05553606323,576.94256340603
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,8,15-19 years,631,Neck pain,1,Number,2023,30581.66393405948,55276.63121221338,13972.162019650845
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,8,15-19 years,631,Neck pain,3,Rate,2023,81.61737699211,147.52413924333,37.28937762875
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,9,20-24 years,631,Neck pain,1,Number,2023,51419.06069748262,94885.05594157791,23732.995432749656
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,9,20-24 years,631,Neck pain,3,Rate,2023,156.06876529857,287.99813386735997,72.03514112826001
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,10,25-29 years,631,Neck pain,1,Number,2023,80703.702457267,137974.59201820678,39949.79054734593
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,10,25-29 years,631,Neck pain,3,Rate,2023,221.54780533154002,378.7678523093,109.67016567679
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,11,30-34 years,631,Neck pain,1,Number,2023,142085.96220205617,237192.8629694229,74303.0194955476
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,11,30-34 years,631,Neck pain,3,Rate,2023,278.64511942625,465.15948940247995,145.71582878557
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,12,35-39 years,631,Neck pain,1,Number,2023,202200.59784086584,367888.181384519,100349.59074265152
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,12,35-39 years,631,Neck pain,3,Rate,2023,352.20814233051,640.8151822220001,174.79643144731
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,13,40-44 years,631,Neck pain,1,Number,2023,209991.32923642,359416.68933001405,114480.5080001288
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,13,40-44 years,631,Neck pain,3,Rate,2023,474.77665649215993,812.61761934688,258.83293857639
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,14,45-49 years,631,Neck pain,1,Number,2023,296848.7837541083,530387.783678471,156373.45558778034
+1,All Population,3,YLDs (Years Lived with Disability),6,China,2,Female,14,45-49 years,631,Neck pain,3,Rate,2023,605.1852556903,1081.3009318116399,318.79837439877997

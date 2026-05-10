@@ -1,0 +1,57 @@
+population_group_id,population_group_name,measure_id,measure_name,location_id,location_name,sex_id,sex_name,age_id,age_name,cause_id,cause_name,metric_id,metric_name,year_start,year_end,val,upper,lower,val_pct,upper_pct,lower_pct,formatted
+1,All Population,5,Prevalence,1,Global,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.063973422,-0.037533482,-0.08712635,-6.4,-3.8,-8.7,"-6.4%
+(-8.7 to -3.8)"
+1,All Population,5,Prevalence,6,China,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.221714363,-0.169430575,-0.270427331,-22.2,-16.9,-27,"-22.2%
+(-27 to -16.9)"
+1,All Population,5,Prevalence,44634,High-middle SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.003311887,0.04157357,-0.043689073,-0.3,4.2,-4.4,"-0.3%
+(-4.4 to 4.2)"
+1,All Population,5,Prevalence,44635,High SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.054573368,-0.017188982,-0.084958916,-5.5,-1.7,-8.5,"-5.5%
+(-8.5 to -1.7)"
+1,All Population,5,Prevalence,44636,Low-middle SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.054954717,-0.022901202,-0.087030996,-5.5,-2.3,-8.7,"-5.5%
+(-8.7 to -2.3)"
+1,All Population,5,Prevalence,44637,Low SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.088720615,-0.069768759,-0.10883142,-8.9,-7,-10.9,"-8.9%
+(-10.9 to -7)"
+1,All Population,5,Prevalence,44639,Middle SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.056993337,0.09869777,0.018916655,5.7,9.9,1.9,"5.7%
+(1.9 to 9.9)"
+1,All Population,5,Prevalence,1,Global,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.077945197,0.13724138,0.02590727,7.8,13.7,2.6,"7.8%
+(2.6 to 13.7)"
+1,All Population,5,Prevalence,6,China,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.175476304,0.375840779,0.029648563,17.5,37.6,3,"17.5%
+(3 to 37.6)"
+1,All Population,5,Prevalence,44634,High-middle SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.12569122,0.223614438,0.041968562,12.6,22.4,4.2,"12.6%
+(4.2 to 22.4)"
+1,All Population,5,Prevalence,44635,High SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.106163914,0.183132527,0.041105517,10.6,18.3,4.1,"10.6%
+(4.1 to 18.3)"
+1,All Population,5,Prevalence,44636,Low-middle SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.087648747,0.117726331,0.052114468,8.8,11.8,5.2,"8.8%
+(5.2 to 11.8)"
+1,All Population,5,Prevalence,44637,Low SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.07692626,0.09034553,0.062566857,7.7,9,6.3,"7.7%
+(6.3 to 9)"
+1,All Population,5,Prevalence,44639,Middle SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.189035466,0.25437799,0.115522589,18.9,25.4,11.6,"18.9%
+(11.6 to 25.4)"
+1,All Population,6,Incidence,1,Global,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.060228141,-0.033475855,-0.08101218,-6,-3.3,-8.1,"-6%
+(-8.1 to -3.3)"
+1,All Population,6,Incidence,6,China,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.208792279,-0.150020009,-0.263585888,-20.9,-15,-26.4,"-20.9%
+(-26.4 to -15)"
+1,All Population,6,Incidence,44634,High-middle SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.000161414,0.050768152,-0.041243785,0,5.1,-4.1,"0%
+(-4.1 to 5.1)"
+1,All Population,6,Incidence,44635,High SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.053455438,-0.020521573,-0.085146299,-5.3,-2.1,-8.5,"-5.3%
+(-8.5 to -2.1)"
+1,All Population,6,Incidence,44636,Low-middle SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.047869918,-0.019846231,-0.076026211,-4.8,-2,-7.6,"-4.8%
+(-7.6 to -2)"
+1,All Population,6,Incidence,44637,Low SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,-0.077669861,-0.059871507,-0.092881105,-7.8,-6,-9.3,"-7.8%
+(-9.3 to -6)"
+1,All Population,6,Incidence,44639,Middle SDI,2,Female,24,15-49 years,630,Low back pain,3,Rate,1990,2023,0.046520256,0.090388244,0.008933129,4.7,9,0.9,"4.7%
+(0.9 to 9)"
+1,All Population,6,Incidence,1,Global,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.062214566,0.139266841,0.005103979,6.2,13.9,0.5,"6.2%
+(0.5 to 13.9)"
+1,All Population,6,Incidence,6,China,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.135518018,0.339288406,-0.004922182,13.6,33.9,-0.5,"13.6%
+(-0.5 to 33.9)"
+1,All Population,6,Incidence,44634,High-middle SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.083021863,0.207193985,-0.007127144,8.3,20.7,-0.7,"8.3%
+(-0.7 to 20.7)"
+1,All Population,6,Incidence,44635,High SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.085077054,0.184772648,0.012492788,8.5,18.5,1.2,"8.5%
+(1.2 to 18.5)"
+1,All Population,6,Incidence,44636,Low-middle SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.068402277,0.112372073,0.033397304,6.8,11.2,3.3,"6.8%
+(3.3 to 11.2)"
+1,All Population,6,Incidence,44637,Low SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.06575865,0.082916816,0.05166847,6.6,8.3,5.2,"6.6%
+(5.2 to 8.3)"
+1,All Population,6,Incidence,44639,Middle SDI,2,Female,24,15-49 years,631,Neck pain,3,Rate,1990,2023,0.139259637,0.235414434,0.066454955,13.9,23.5,6.6,"13.9%
+(6.6 to 23.5)"

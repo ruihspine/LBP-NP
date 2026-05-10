@@ -1,0 +1,47 @@
+"population_group_id","population_group_name","measure_id","measure_name","location_id","location_name","sex_id","sex_name","age_id","age_name","cause_id","cause_name","metric_id","metric_name","year","val","upper","lower","formatted"
+1,"All Population",6,"Incidence",1,"Global",2,"Female",24,"15-49 years",631,"Neck pain",1,"Number",1990,9119763,12063772,6594336,"9119763
+(6594336 to 12063772)"
+1,"All Population",6,"Incidence",5,"East Asia",2,"Female",24,"15-49 years",631,"Neck pain",1,"Number",1990,2297925,3055664,1640886,"2297925
+(1640886 to 3055664)"
+1,"All Population",6,"Incidence",6,"China",2,"Female",24,"15-49 years",631,"Neck pain",1,"Number",1990,2229065,2964025,1591115,"2229065
+(1591115 to 2964025)"
+1,"All Population",6,"Incidence",9,"Southeast Asia",2,"Female",24,"15-49 years",631,"Neck pain",1,"Number",1990,745350,974998,538711,"745350
+(538711 to 974998)"
+1,"All Population",6,"Incidence",21,"Oceania",2,"Female",24,"15-49 years",631,"Neck pain",1,"Number",1990,9150,12129,6578,"9150
+(6578 to 12129)"
+1,"All Population",6,"Incidence",32,"Central Asia",2,"Female",24,"15-49 years",631,"Neck pain",1,"Number",1990,106763,143119,73839,"106763
+(73839 to 143119)"
+1,"All Population",6,"Incidence",42,"Central Europe",2,"Female",24,"15-49 years",631,"Neck pain",1,"Number",1990,224743,298357,160725,"224743
+(160725 to 298357)"
+1,"All Population",6,"Incidence",56,"Eastern Europe",2,"Female",24,"15-49 years",631,"Neck pain",1,"Number",1990,453117,608249,328056,"453117
+(328056 to 608249)"
+1,"All Population",6,"Incidence",65,"High-income Asia Pacific",2,"Female",24,"15-49 years",631,"Neck pain",1,"Number",1990,286423,384090,207195,"286423
+(207195 to 384090)"
+1,"All Population",6,"Incidence",70,"Australasia",2,"Female",24,"15-49 years",631,"Neck pain",1,"Number",1990,18318,24610,13131,"18318
+(13131 to 24610)"
+1,"All Population",6,"Incidence",73,"Western Europe",2,"Female",24,"15-49 years",631,"Neck pain",1,"Number",1990,672782,893899,493616,"672782
+(493616 to 893899)"
+1,"All Population",6,"Incidence",96,"Southern Latin America",2,"Female",24,"15-49 years",631,"Neck pain",1,"Number",1990,67687,91235,47938,"67687
+(47938 to 91235)"
+1,"All Population",6,"Incidence",100,"High-income North America",2,"Female",24,"15-49 years",631,"Neck pain",1,"Number",1990,531921,716905,374446,"531921
+(374446 to 716905)"
+1,"All Population",6,"Incidence",104,"Caribbean",2,"Female",24,"15-49 years",631,"Neck pain",1,"Number",1990,64582,84264,46839,"64582
+(46839 to 84264)"
+1,"All Population",6,"Incidence",120,"Andean Latin America",2,"Female",24,"15-49 years",631,"Neck pain",1,"Number",1990,65171,85581,46911,"65171
+(46911 to 85581)"
+1,"All Population",6,"Incidence",124,"Central Latin America",2,"Female",24,"15-49 years",631,"Neck pain",1,"Number",1990,322642,426896,230611,"322642
+(230611 to 426896)"
+1,"All Population",6,"Incidence",134,"Tropical Latin America",2,"Female",24,"15-49 years",631,"Neck pain",1,"Number",1990,340852,456192,239307,"340852
+(239307 to 456192)"
+1,"All Population",6,"Incidence",138,"North Africa and Middle East",2,"Female",24,"15-49 years",631,"Neck pain",1,"Number",1990,895961,1186315,636276,"895961
+(636276 to 1186315)"
+1,"All Population",6,"Incidence",159,"South Asia",2,"Female",24,"15-49 years",631,"Neck pain",1,"Number",1990,1125573,1461562,820541,"1125573
+(820541 to 1461562)"
+1,"All Population",6,"Incidence",167,"Central Sub-Saharan Africa",2,"Female",24,"15-49 years",631,"Neck pain",1,"Number",1990,91627,121778,65327,"91627
+(65327 to 121778)"
+1,"All Population",6,"Incidence",174,"Eastern Sub-Saharan Africa",2,"Female",24,"15-49 years",631,"Neck pain",1,"Number",1990,249581,330101,178844,"249581
+(178844 to 330101)"
+1,"All Population",6,"Incidence",192,"Southern Sub-Saharan Africa",2,"Female",24,"15-49 years",631,"Neck pain",1,"Number",1990,118308,156191,83766,"118308
+(83766 to 156191)"
+1,"All Population",6,"Incidence",199,"Western Sub-Saharan Africa",2,"Female",24,"15-49 years",631,"Neck pain",1,"Number",1990,431285,561621,304790,"431285
+(304790 to 561621)"
